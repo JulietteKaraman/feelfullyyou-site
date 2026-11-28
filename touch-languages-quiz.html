@@ -634,7 +634,8 @@ try{if(localStorage.getItem('ffy-consent')==='yes')ffyLoadPixel();}catch(e){}
   var STATE_TAG={'Braced':24122590,'The Fade':24122591,'Reaching':24122592,'Melted':24122593};
   var READY_TAG={'ready-good':24122594,'ready-wrongkind':24122595,'ready-stuck':24122596,
                  'ready-sad':24122597,'ready-yes':24122598,'ready-now':24122599};
-  var STATE_SEQ={'Braced':2910584,'The Fade':2910585,'Reaching':2910587,'Melted':2910588};
+  /* 28 Nov 2026: the quiz only TAGS. The Kit automations "Free gift welcome: Quiz <result>" start the result welcome, one welcome at a time. Do not add sequenceIds back here. */
+  var WELCOME_TAG={'Braced':26553561,'The Fade':26553562,'Reaching':26553563,'Melted':26553564};
   var PATTERN_SEQ={Holder:2821038,Operator:2882951,Wanderer:2882953};
   var PLEASURE_TAG={Sensual:20944034,Sexual:20944035,Energetic:20944036,Kinky:20944037,Shapeshifter:20944038};
   var ORI_TAG={Leads:20994542,Receives:20994543,Switches:20994544};
@@ -1284,9 +1285,9 @@ try{if(localStorage.getItem('ffy-consent')==='yes')ffyLoadPixel();}catch(e){}
     if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){msg.className='msg err';msg.textContent='Please enter a valid email.';return;}
     var btn=$('sendBtn');btn.disabled=true;btn.textContent='Revealing…';
     var audTag=(AUD[audience]||{}).tag;
-    var tags=[STATE_TAG[result.state],PLEASURE_TAG[result.pleasure],PATTERN_TAG[result.pattern],audTag,ID_TAG[identity],READY_TAG[result.ready]].filter(function(t){return t;});
+    var tags=[STATE_TAG[result.state],WELCOME_TAG[result.state],PLEASURE_TAG[result.pleasure],PATTERN_TAG[result.pattern],audTag,ID_TAG[identity],READY_TAG[result.ready]].filter(function(t){return t;});
     var stackFields={touch_pleasure:result.pleasure,touch_pattern:result.pattern,touch_state:result.state,touch_want:result.gap||'',touch_ready:result.ready||''};
-    var payload=JSON.stringify({email:email,tagIds:tags,sequenceIds:[STATE_SEQ[result.state]].filter(Boolean),fields:stackFields,hp_field:$('capForm').hp_field.value});
+    var payload=JSON.stringify({email:email,tagIds:tags,fields:stackFields,hp_field:$('capForm').hp_field.value});
     function attempt(n){
       return fetch('/.netlify/functions/subscribe',{method:'POST',headers:{'Content-Type':'application/json'},body:payload})
         .then(function(r){return r.json().catch(function(){return {};});})
