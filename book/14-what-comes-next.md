@@ -20,11 +20,17 @@ It is open to women and men. The first seven days are free, and the Holiday Surv
 
 > **[Design note, not book text]** QR code and link here to Scrumptious Confessions. File: `book/assets/qr-scrumptious-confessions.png` (opens feelfullyyou.com/scrumptious-confessions).
 
-## If you are a woman, and you want the whole of this held
+## If you are a woman in a relationship, and you want the whole of this held
 
-The Scrumptious Touch Reset is for women. Recorded modules, with live support. It runs in four stages: Recognise, Discern, Discover, Ask and Receive. You have already taken the first steps of the first.
+The Scrumptious Touch Reset is for women in a long-term relationship where the Touch has gone quiet. The love is there. You live like roommates. He has stopped asking, and part of you wishes he would lead.
 
-I open it in January.
+Eight modules over twelve weeks, with a call with me every week. It runs in four stages: Recognise, Discern, Discover, Ask and Receive. Every week starts with you, on your own, with what turns you on. Once a week there is a practice that invites him in.
+
+You have already taken the first steps of the first stage.
+
+A new group starts every month. The first one begins on 18 January 2027, with ten places.
+
+On your phone? Tap: feelfullyyou.com/scrumptious-touch-reset
 
 ## If you are doing this together
 
