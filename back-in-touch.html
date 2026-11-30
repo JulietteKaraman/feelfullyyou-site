@@ -687,110 +687,152 @@ try{if(localStorage.getItem('ffy-consent')==='yes')ffyLoadPixel();}catch(e){}
 
 <div class="bx">
 
-<header class="bx-open">
-  <img class="door l" src="media/beg-door-left.jpg" alt="">
-  <img class="door r" src="media/beg-door-right.jpg" alt="">
-  <div class="bx-open-in">
-    <p class="bx-kick">Back in Touch · For couples · By application</p>
-    <h1>You love each other. <em>You still get stuck.</em></h1>
-    <p class="bx-lede">Your way back, for the two of you.</p>
-    <div class="bx-btns"><a href="/touch-audit" class="bx-btn">Apply</a><a href="#how" class="bx-btn line">How it works</a></div>
-  </div>
-</header>
-
-<section class="bx-sec bx-light blue">
-  <div class="bx-in">
-    <p class="bx-kick">Where are you stuck?</p>
-    <h2>Good together. <em>Still something missing.</em></h2>
-    <div class="bx-rows">
-      <div class="bx-row"><span class="n">01</span><p>You have the same conversation again and again, and it ends in the same place.</p></div>
-      <div class="bx-row"><span class="n">02</span><p>Touch has gone quiet. You're kind, you're busy, and you don't actually touch.</p></div>
-      <div class="bx-row"><span class="n">03</span><p>Or it's good, and you both know there's more: more aliveness, more pleasure, <b>more play.</b></p></div>
-    </div>
-  </div>
+<style>
+.bit{--ink:#fbf7f1;--night:#0d0c0b;--gold:#ddc98e;--copper:#d0906f;--cream:#f7f1e8;font-family:Inter,system-ui,sans-serif}
+.bit h1,.bit h2,.bit h3{font-family:Poppins,system-ui,sans-serif;font-weight:700;letter-spacing:-.01em;line-height:1.05;margin:0}
+.bit .kick{font-family:Inter,sans-serif;font-weight:600;font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+.bit .btn{display:inline-block;background:var(--gold);color:var(--night);font-weight:600;font-size:15px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;padding:18px 34px;border-radius:2px}
+.bit .btn:hover{background:#ecdcaa}
+.bit .photo{position:relative;overflow:hidden;color:var(--ink)}
+.bit .photo>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.bit .photo::before{content:"";position:absolute;inset:0;z-index:1;background:var(--scrim)}
+.bit .photo .in{position:relative;z-index:2;max-width:1180px;margin:0 auto;padding:clamp(90px,12vw,160px) 24px}
+.bit .hero{min-height:min(96vh,940px);display:flex;align-items:center}
+.bit .hero .in{width:100%}
+.bit .hero .tx{max-width:560px}
+.bit .hero h1{font-size:clamp(2.8rem,6.4vw,5.4rem);margin:18px 0 22px}
+.bit .hero .sub{font-family:Poppins,sans-serif;font-style:italic;font-weight:500;font-size:clamp(1.3rem,2.2vw,1.8rem);color:var(--gold);margin:0 0 18px}
+.bit .hero p{font-size:clamp(1.05rem,1.4vw,1.25rem);line-height:1.65;color:#ece6dc}
+.bit .light{background:var(--cream);color:#2b2420}
+.bit .light .kick{color:#8a5e10}
+.bit .sec{padding:clamp(80px,10vw,130px) 24px}
+.bit .wrap{max-width:1180px;margin:0 auto}
+.bit .split{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(32px,6vw,80px);align-items:center}
+.bit .split img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%}
+.bit .split h2{font-size:clamp(2.1rem,4vw,3.3rem);margin:14px 0 26px;color:#1c1714}
+.bit .light p{font-size:1.12rem;line-height:1.7;margin:0 0 16px;color:#2b2420!important}
+.bit .light .me .cu{color:#b8693f!important}
+.bit .stuck{list-style:none;padding:0;margin:0 0 34px}
+.bit .stuck li{padding:16px 0 16px 34px;border-bottom:1px solid #e3dccf;position:relative;font-size:1.12rem;line-height:1.55}
+.bit .stuck li::before{content:"";position:absolute;left:0;top:26px;width:12px;height:12px;border-radius:50%;background:var(--copper)}
+.bit .me{margin-top:34px;padding-top:30px;border-top:2px solid #1c1714}
+.bit .me .cu{color:#b8693f;font-weight:700}
+.bit .band h2{font-size:clamp(2.2rem,4.6vw,3.8rem);max-width:15ch;margin:16px 0 30px}
+.bit .steps{list-style:none;padding:0;margin:0 0 30px;max-width:620px;counter-reset:s}
+.bit .steps li{counter-increment:s;position:relative;padding:14px 0 14px 58px;font-size:1.15rem;line-height:1.6;color:#ece6dc}
+.bit .steps li::before{content:"0" counter(s);position:absolute;left:0;top:10px;font-family:Poppins,sans-serif;font-weight:700;font-size:1.6rem;color:var(--gold)}
+.bit .note{color:var(--gold);font-weight:600;margin:0 0 28px}
+.bit .quotes{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:40px}
+.bit .quotes img{width:100%;border-radius:8px;box-shadow:0 10px 30px rgba(13,12,11,.15)}
+.bit .center{text-align:center}
+.bit .center h2{font-size:clamp(2.1rem,4vw,3.3rem);margin:14px auto 18px;color:#1c1714}
+.bit .dark{background:var(--night);color:var(--ink)}
+.bit .fit{display:grid;grid-template-columns:1fr 1fr;gap:22px;max-width:900px;margin:40px auto 0;text-align:left}
+.bit .fit div{border:1px solid rgba(221,201,142,.3);padding:28px}
+.bit .fit h3{font-size:1.2rem;color:var(--gold);margin-bottom:14px}
+.bit .fit ul{margin:0;padding-left:18px;line-height:1.8;color:#ece6dc}
+.bit .card{max-width:560px;margin:56px auto 0;border:1.5px solid var(--gold);padding:clamp(30px,5vw,50px);text-align:center;background:#151311}
+.bit .card .price{font-family:Poppins,sans-serif;font-weight:700;font-size:clamp(3rem,7vw,4.6rem);color:var(--ink);margin:10px 0}
+.bit .card p{color:#ece6dc;line-height:1.6;margin:0 0 12px}
+.bit .card .credit{color:var(--copper);font-weight:600}
+.bit .faq{max-width:760px;margin:0 auto}
+.bit .faq h3{font-size:1.2rem;color:#1c1714;margin:28px 0 8px}
+.bit .faq p{margin:0}
+@media(max-width:860px){.bit .split{grid-template-columns:1fr}.bit .quotes{grid-template-columns:1fr 1fr}.bit .fit{grid-template-columns:1fr}}
+</style>
+<main class="bit">
+<section class="photo hero" style="--scrim:linear-gradient(90deg,rgba(13,12,11,.88) 0%,rgba(13,12,11,.6) 45%,rgba(13,12,11,.1) 80%)">
+  <img src="media/bit/couple-bw-embrace.jpg" alt="A couple holding each other in the wind" style="object-position:62% 40%">
+  <div class="in"><div class="tx">
+    <span class="kick">Back in Touch · for couples</span>
+    <h1>You love each other. You still get stuck.</h1>
+    <p class="sub">Your way back, for the two of you.</p>
+    <p>You're best friends. You'd still choose each other. Touch has gone quiet, or it's good and you both know there's more.</p>
+    <p style="margin:30px 0 0"><a class="btn" href="/touch-audit">Apply</a></p>
+  </div></div>
 </section>
 
-<section class="bx-sec bx-light">
-  <div class="bx-in bx-split">
-    <div class="bx-ph"><img src="media/beg-budapest-arches.jpg" alt="Juliette and Alex under the stone arches in Budapest" loading="lazy" style="object-position:center 40%"></div>
+<section class="sec light">
+  <div class="wrap split">
     <div>
-      <p class="bx-kick">Why it helps</p>
-      <h2>From inside, <em>you only see your side.</em></h2>
-      <p style="margin-top:22px">Most couples who come to me are very capable. You run businesses, families, whole lives. You've read the books and talked about it a hundred times.</p>
-      <p>Your relationship isn't something you can fix on your own. It's a pattern the two of you keep running together.</p>
-      <p><b>I see it from the outside, so you don't have to keep guessing.</b></p>
+      <span class="kick">Where do you get stuck?</span>
+      <h2>Good together. Still something missing.</h2>
+      <ul class="stuck">
+        <li>You have the same conversation again and again, and it ends in the same place.</li>
+        <li>You're kind, you're busy, and you don't actually touch.</li>
+        <li>One of you reaches, and the other one braces.</li>
+        <li>Or it's good, and you want more aliveness, more pleasure, more play.</li>
+      </ul>
+      <p>Most couples who come to me are very capable. You run businesses, families, whole lives. You've read the books and talked about it a hundred times. From inside, you only ever see your side of it.</p>
+      <div class="me">
+        <span class="kick">Who you'll be working with</span>
+        <p style="margin-top:12px">I'm Juliette Karaman, intimacy and touch expert. You may have seen me on ITV with a celebrity couple. I have been working with trauma and the body for well over 15 years.</p>
+        <p>Every Sunday morning, Alex and I have our Touch Date. <span class="cu">I do this work for a living, and our days still go sideways.</span> So I know exactly what it takes to find each other again.</p>
+      </div>
     </div>
+    <img src="Juliette_KingsX_theroom.jpg" alt="Juliette Karaman in a cream blazer against a brick wall, smiling" loading="lazy">
   </div>
 </section>
 
-<section class="bx-sec bx-light blue" id="how">
-  <div class="bx-in">
-    <p class="bx-kick">Back in Touch</p>
-    <h2>About two hours. <em>Both of you.</em></h2>
-    <ul class="bx-steps">
-      <li><span>01</span>I listen to both of you: what each of you feels, what you miss, and what keeps happening between you that neither of you wants.</li>
-      <li><span>02</span>I show you the pattern. Where you brace, where you pull away, where Touch stops landing.</li>
-      <li><span>03</span>You get a real taste of what it's like to work with me.</li>
-      <li><span>04</span>I tell you what it will take. If six months together is right, I'll say so. If something else is, I'll tell you that too.</li>
+<section class="photo band" style="--scrim:linear-gradient(90deg,rgba(13,12,11,.9) 0%,rgba(13,12,11,.72) 50%,rgba(13,12,11,.35) 100%)">
+  <img src="media/bit/couple-bw-hands.jpg" alt="Two people holding hands, a ring on her finger" loading="lazy" style="object-position:50% 55%">
+  <div class="in">
+    <span class="kick">About two hours, both of you</span>
+    <h2>I'll show you what's really happening between you.</h2>
+    <ul class="steps">
+      <li>I listen to both of you: what each of you feels, what you miss, and what keeps happening that neither of you wants.</li>
+      <li>I show you the pattern. Where you brace, where you pull away, where Touch stops landing.</li>
+      <li>You get a real taste of what it's like to work with me.</li>
+      <li>I tell you what it will take. If six months together is right, I'll say so. If something else is, I'll tell you that too.</li>
     </ul>
-    <p class="bx-small">About two hours, up to two and a half. Online, wherever you live.</p>
+    <p class="note">About two hours, up to two and a half. Online, wherever you live.</p>
+    <a class="btn" href="/touch-audit">Apply</a>
   </div>
 </section>
 
-<section class="bx-sec bx-light">
-  <div class="bx-in bx-center">
-    <p class="bx-pull">"For the first time in years, I knew what she needed."</p><cite>Ben</cite>
-    <div class="bx-wall">
+<section class="sec light">
+  <div class="wrap center">
+    <span class="kick">In their words</span>
+    <h2>Couples who found each other again.</h2>
+    <div class="quotes">
       <img src="media/testimonials/beginning-john-anise.jpg" alt="Message from John and Anise: Juliette saved us from the brink of divorce" loading="lazy">
-      <img src="media/testimonials/beginning-tammy-john.jpg" alt="Message from Tammy and John: a reflection on Juliette" loading="lazy">
-      <img src="media/testimonials/beginning-amber.jpg" alt="Message from Amber about the programme Juliette took her and her partner through" loading="lazy">
+      <img src="media/testimonials/beginning-tammy-john.jpg" alt="Message from Tammy and John" loading="lazy">
+      <img src="media/testimonials/beginning-amber.jpg" alt="Message from Amber about the work she and her partner did with Juliette" loading="lazy">
       <img src="media/testimonials/beginning-lucy-ben-2.jpg" alt="Message from Lucy about the guided experience she and her husband did with Juliette" loading="lazy">
     </div>
   </div>
 </section>
 
-<section class="bx-sec bx-light blue">
-  <div class="bx-in">
-    <p class="bx-kick bx-c">Is it for you?</p>
-    <h2 class="bx-c">No crisis needed. <em>Just honesty.</em></h2>
-    <div class="fit2">
-      <div class="fit-yes"><h3>Yes, if</h3><ul><li>You both want this</li><li>You're willing to look at your own part, with curiosity</li><li>You want to know what it will really take</li></ul></div>
-      <div class="fit-no"><h3>Not if</h3><ul><li>Only one of you wants this</li><li>There is abuse in the relationship</li><li>One of you believes the other is the only one to blame</li></ul></div>
+<section class="sec dark">
+  <div class="wrap center">
+    <span class="kick">Is Back in Touch right for you?</span>
+    <h2 style="color:var(--ink)">No crisis needed. Just honesty.</h2>
+    <div class="fit">
+      <div><h3>Yes, if</h3><ul><li>You both want this</li><li>You're willing to look at your own part, with curiosity</li><li>You want to know what it will really take</li></ul></div>
+      <div><h3>Not if</h3><ul><li>Only one of you wants this</li><li>There is abuse in the relationship</li><li>One of you believes the other is the only one to blame</li></ul></div>
+    </div>
+    <div class="card" id="price">
+      <span class="kick">Back in Touch</span>
+      <p style="margin-top:10px">About two hours, online, for the two of you.</p>
+      <div class="price">£1,111</div>
+      <p class="credit">If you go on to The Beginning or a couples VIP day, the full £1,111 comes off.</p>
+      <p>By application. Tell me about the two of you, and if we're a fit, I'll send you the link to book.</p>
+      <p style="margin:24px 0 0"><a class="btn" href="/touch-audit">Apply</a></p>
     </div>
   </div>
 </section>
 
-<section class="bx-sec bx-green" id="price">
-  <div class="bx-in">
-    <div class="bx-card">
-      <p class="bx-kick">Back in Touch</p>
-      <p style="margin:0">About two hours, online, for the two of you.</p>
-      <p class="bx-price">£1,111</p>
-      <p style="margin:0 0 10px;opacity:.85">If you go on to The Beginning or a couples VIP day, the full £1,111 comes off.</p>
-      <p style="margin:0">By application. Tell me about the two of you, and if we're a fit, I'll send you the link to book.</p>
-      <div class="bx-btns" style="justify-content:center"><a href="/touch-audit" class="bx-btn">Apply</a></div>
-    </div>
+<section class="sec light">
+  <div class="faq">
+    <span class="kick">Questions</span>
+    <h3>Do you work with same-sex couples?</h3><p>Yes. I work with straight, same-sex and LGBTQ+ couples.</p>
+    <h3>Is it online?</h3><p>Yes, wherever you live.</p>
+    <h3>What if one of us has trauma?</h3><p>Nothing is forced, and we go at the pace of your bodies. Saying no, or stop, is often exactly what's hard, so it becomes part of the work.</p>
+    <h3>I have a question before I apply.</h3><p>Send me a DM on Instagram, <a href="https://www.instagram.com/juliettekaraman/" style="text-decoration:underline">@juliettekaraman</a>.</p>
+    <p style="margin-top:36px"><a class="btn" href="/touch-audit">Apply</a></p>
   </div>
 </section>
-
-<section class="bx-sec bx-light">
-  <div class="bx-in">
-    <div class="bx-faq">
-      <p class="bx-kick">Questions</p>
-      <h3>Do you work with same-sex couples?</h3>
-      <p>Yes. I work with straight, same-sex and LGBTQ+ couples.</p>
-      <h3>Is it online?</h3>
-      <p>Yes, wherever you live.</p>
-      <h3>What if one of us has trauma?</h3>
-      <p>I have been working with trauma and the body for well over 15 years, and I know it deeply in my own body too. Nothing is forced, and we go at the pace of your bodies.</p>
-      <h3>I have a question before I apply.</h3>
-      <p>Send me a DM on Instagram, <a href="https://www.instagram.com/juliettekaraman/" style="text-decoration:underline">@juliettekaraman</a>.</p>
-      <h3>Is it private?</h3>
-      <p>Completely.</p>
-      <div class="bx-btns"><a href="/touch-audit" class="bx-btn">Apply</a></div>
-    </div>
-  </div>
-</section>
+</main>
 
 <footer style="background:#a88538;color:#fff;padding:22px 32px;font-size:13px">
   <div style="max-width:1140px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px">
