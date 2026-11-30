@@ -240,6 +240,10 @@ const LAST_RESORT_LABEL_BY_PENCE = {
 };
 
 const PAYMENT_LINK_LABELS = {
+  // THE SCRUMPTIOUS TOUCH RESET (30 Nov 2026, links made by Juliette)
+  'plink_1UhUxfCCw18geY15RuFYtJfq': 'The Scrumptious Touch Reset £1,497 (pay in full)',
+  'plink_1UhV3vCCw18geY15ik08XgDG': 'The Scrumptious Touch Reset £550 x 3 (payment plan: CANCEL after the 3rd payment)',
+  'plink_1UhVAHCCw18geY15OQlQKDq7': 'The Scrumptious Touch Reset VIP Half Day £1,000',
   'plink_1ULQ4yCCw18geY15H3JjWZcy': '31 Touch Points £27 (app)',
   'plink_1Udy8MCCw18geY155vpQ03Qe': 'The Trace £17 (own checkout)',
   'plink_1UdyCJCCw18geY15RxaHNJ56': '45-Minute Connection Ritual £27 (own checkout)',
@@ -273,6 +277,28 @@ const PAYMENT_LINK_LABELS = {
 // reliable key. Consulted only when PRODUCT_MAP misses, so it can never
 // override an existing metadata-tagged product.
 const PAYMENT_LINK_PRODUCTS = {
+  // THE SCRUMPTIOUS TOUCH RESET (30 Nov 2026). Waitlist -> /scrumptious-touch-reset-invite ->
+  // these links. Tag "Bought: The Scrumptious Touch Reset" 26631335, sequence
+  // "Scrumptious Touch Reset: Welcome" 2992477. The VIP Half Day is a £1,000 add-on: its own
+  // link (thank-you page) AND a Stripe cross-sell on the pay-in-full link (handled below by
+  // amount_subtotal). Tag "Bought: STR VIP Half Day" 26631336, sequence 2992478.
+  // The payment plan is a monthly subscription. The site holds no Stripe key, so it cannot
+  // stop the plan itself: the Telegram alert says to cancel it after the 3rd payment.
+  'plink_1UhUxfCCw18geY15RuFYtJfq': {
+    tagId: 26631335,
+    sequenceId: 2992477,
+    label: 'The Scrumptious Touch Reset £1,497 (pay in full)'
+  },
+  'plink_1UhV3vCCw18geY15ik08XgDG': {
+    tagId: 26631335,
+    sequenceId: 2992477,
+    label: 'The Scrumptious Touch Reset £550 x 3 (payment plan: CANCEL in Stripe after the 3rd payment, about 2 months from today)'
+  },
+  'plink_1UhVAHCCw18geY15OQlQKDq7': {
+    tagId: 26631336,
+    sequenceId: 2992478,
+    label: 'The Scrumptious Touch Reset VIP Half Day £1,000'
+  },
   // THE TRACE £17, her own checkout (20 Nov 2026, Juliette: "let's make a £17 link
   // little sales page for us ourselves"). feelfullyyou.com/the-trace. The product is the
   // open app page, so delivery is the welcome email with the link. Bump (Stripe cross-sell):
@@ -1106,7 +1132,13 @@ exports.handler = async function(event) {
     const line = inv?.lines?.data?.[0];
     // Stripe moved the price location between API versions — check both shapes.
     const invPriceId = line?.price?.id || line?.pricing?.price_details?.price || '';
-    const invProduct = PRODUCT_MAP[invPriceId];
+    let invProduct = PRODUCT_MAP[invPriceId];
+    // STR payment plan (30 Nov 2026): its price id is not in PRODUCT_MAP, so name it by the
+    // product on the invoice line. Tag only (the welcome is sent on checkout.session.completed),
+    // and the alert reminds Juliette to cancel the subscription after the 3rd payment.
+    if (!invProduct && /Scrumptious Touch Reset/i.test(line?.description || '')) {
+      invProduct = { tagId: 26631335, sequenceId: null, label: 'The Scrumptious Touch Reset £550 payment (plan of 3: CANCEL in Stripe after the 3rd)' };
+    }
 
     if (!invEmail) {
       console.error('No customer_email on invoice — skipped');
@@ -1221,6 +1253,17 @@ exports.handler = async function(event) {
         await addToKit(email, firstName, 25334942, 2980390, apiSecret, phone);
       } catch (err) {
         console.error('15 Minutes After bump tagging failed:', err);
+      }
+    }
+
+    // STR VIP Half Day £1,000 cross-sell on the STR pay-in-full link (30 Nov 2026).
+    // £1,497 + £1,000 = 249700 list price means the box was ticked.
+    if (paymentLink === 'plink_1UhUxfCCw18geY15RuFYtJfq' && (session?.amount_subtotal || 0) >= 149700 + 100000) {
+      try {
+        console.log(`STR VIP Half Day cross-sell: tagging ${email}`);
+        await addToKit(email, firstName, 26631336, 2992478, apiSecret, phone);
+      } catch (err) {
+        console.error('STR VIP Half Day cross-sell tagging failed:', err);
       }
     }
 
