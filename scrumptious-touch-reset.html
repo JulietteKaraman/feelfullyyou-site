@@ -339,6 +339,16 @@ footer{padding:36px 20px calc(36px + env(safe-area-inset-bottom,0px));text-align
 
 /* 30 Nov 2026: hero words on the right, her face clear on the left (desktop) */
 @media (min-width:861px){.hero{--scrim:linear-gradient(270deg,rgba(13,12,11,.92) 0%,rgba(13,12,11,.78) 38%,rgba(13,12,11,.1) 62%,rgba(13,12,11,0) 100%)}.hero .copy{margin-left:auto;max-width:560px}.hero h1{font-size:clamp(3rem,5.6vw,5rem)}.hero>img.bg{object-position:20% 30%}}
+
+/* 30 Nov 2026: ITV berry story + faint lace behind "Why nothing has worked yet" */
+.itv-story{margin-top:16px;font-size:1.02rem;line-height:1.6;color:var(--text)}
+.itv-story p+p{margin-top:.8em}
+.itv-story b{color:var(--gold)}
+.mech.lace{overflow:hidden}
+.mech.lace .lace-bg{position:absolute;left:0;right:0;top:0;width:100%;height:clamp(340px,62vh,620px);object-fit:cover;object-position:40% 45%;filter:brightness(1.75) contrast(1.05);z-index:0;pointer-events:none;-webkit-mask-image:linear-gradient(to bottom,#000 70%,transparent 100%);mask-image:linear-gradient(to bottom,#000 70%,transparent 100%)}
+.mech.lace .wrap{position:relative;z-index:1;padding-top:clamp(300px,55vh,560px)}
+.mech.lace::after{content:none}
+
 </style>
 </head>
 <body>
@@ -368,7 +378,7 @@ footer{padding:36px 20px calc(36px + env(safe-area-inset-bottom,0px));text-align
       <figure><blockquote>"I am now OK in group situations and don't think others are out to get me."</blockquote><figcaption>Claire B</figcaption></figure>
       <figure><blockquote>"Ok so what the fuck has happened. I got back and we talked and he tenderly and very respectfully made love to me for 2 hours."</blockquote><figcaption>A client, the week after we finished</figcaption></figure>
     </div>
-    <div class="itvbox"><div class="itvtxt"><p class="itv-t">As seen on ITV</p></div><div class="vid tall"><video src="media/tp-itv-raspberry.mp4" poster="media/tp-itv-raspberry-still.jpg" controls playsinline preload="metadata"></video></div></div>
+    <div class="itvbox"><div class="itvtxt"><p class="itv-t">As seen on ITV</p><div class="itv-story"><p>A celebrity couple came to my house to be coached.</p><p>She asked him to feed her a berry from his mouth. He didn't want to.<br>So she laughed it off, and asked for a different one.<br>He fed it to her. It didn't land.</p><p>I'd been watching for her pleasure language. Then I fed her one.<br><b>That landed.</b></p><p>She knew how to ask. She knew how to receive.<br>What was missing was Touch that spoke her language.</p></div></div><div class="vid tall"><video src="media/tp-itv-raspberry.mp4" poster="media/tp-itv-raspberry-still.jpg" controls playsinline preload="metadata"></video></div></div>
   </div>
 </section>
 
@@ -428,7 +438,8 @@ footer{padding:36px 20px calc(36px + env(safe-area-inset-bottom,0px));text-align
 </section>
 
 <!-- MECHANISM: why nothing has worked yet -->
-<section class="mech">
+<section class="mech lace">
+  <img class="lace-bg" src="media/activation/lace-bw.jpg" alt="" loading="lazy">
   <div class="wrap">
     <span class="eyebrow">Why nothing has worked yet</span>
     <h2 style="margin:18px 0 28px">Date nights, lingerie, the weekend away. You've probably tried some of it.</h2>
@@ -462,7 +473,7 @@ footer{padding:36px 20px calc(36px + env(safe-area-inset-bottom,0px));text-align
       </div>
     </div>
     <div class="tailrow"><div><p class="tail">Three different lives. One way back in: the Touch before sex.</p>
-    <p class="tail-sub">You don't need the same story as anyone else in the group. You don't even need to know exactly what's wrong. You do need a partner, because once a week you practise together.</p></div>
+    <p class="tail-sub">You don't need the same story as anyone else in the group.<br>You don't even need to know exactly what's wrong.<br>You do need a partner, because once a week you practise together.</p></div>
     <img src="media/activation/gold-boots.jpg" alt="Juliette's gold snakeskin ankle boots against a teal door"></div>
   </div>
 </section>
