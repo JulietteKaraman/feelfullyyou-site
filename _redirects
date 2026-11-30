@@ -151,8 +151,11 @@ https://shop.feelfullyyou.com/*  https://feelfullyyou.com/my-cards/  301!
 /landing                        /landing.html                   200
 /trip-wire-between-touches      /                               301!
 /free-10-rituals                 /try-one-free                   301!
-/summit-pleasure                 /summit-pleasure.html           200
-/thankyou-summit-pleasure        /thankyou-summit-pleasure.html  200
+# 30 Nov 2026: Summit Pleasure taken off (this month is the Becoming Her summit)
+/summit-pleasure                 /                               301!
+/summit-pleasure.html            /                               301!
+/thankyou-summit-pleasure        /                               301!
+/thankyou-summit-pleasure.html   /                               301!
 /pattern-session                /pattern-session.html           200
 /one-touch                      /one-touch.html                 200
 /cards-complete                 /cards-complete.html            200
@@ -203,7 +206,11 @@ https://shop.feelfullyyou.com/*  https://feelfullyyou.com/my-cards/  301!
 /beliefs-journal                https://shop.feelfullyyou.com/beliefs-journal                301
 /the-communication-kit-order-page /communication-reboot-kit        301
 /links                          /links.html                     200
-/connect-with-essence           /connect-with-essence.html      200
+# 30 Nov 2026: CONNECT With Essence taken out
+/connect-with-essence           /scrumptious-touch-reset        301!
+/connect-with-essence.html      /scrumptious-touch-reset        301!
+/thankyou-connect-with-essence  /                               301!
+/thankyou-connect-with-essence.html /                           301!
 # 27 Oct 2026: Touch Reboot paused (being renamed). TEMPORARY 302 to Work With Me.
 # When the new programme page is live, change this target to the new page and make it 301.
 /the-touch-reboot                /scrumptious-touch-reset                    301!
