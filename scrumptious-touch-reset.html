@@ -351,6 +351,18 @@ footer{padding:36px 20px calc(36px + env(safe-area-inset-bottom,0px));text-align
 
 
 .cu{color:var(--copper)!important;font-weight:700}
+
+/* story split around Alex, 30 Nov 2026 preview */
+.storysec .wrap,.storysec2 .wrap{max-width:1180px!important}
+.story{grid-template-columns:1fr 1fr!important;align-items:center}
+.story-photo{position:static!important}
+.story-photo img{aspect-ratio:2/3!important;object-fit:cover;object-position:50% 20%}
+.alexph img{aspect-ratio:7/10!important;object-position:50% 50%}
+.storysec{padding-bottom:40px}.storysec2{padding-top:40px}
+.zz{width:100%;height:clamp(380px,70vh,760px);overflow:hidden;background:#0d0c0b}
+.zz img{width:100%;height:100%;object-fit:cover;object-position:35% 45%}
+.storysec2 .story2{max-width:760px;margin:0 auto}
+@media(max-width:860px){.story{grid-template-columns:1fr!important}.zz{height:56vh}}
 </style>
 </head>
 <body>
@@ -398,7 +410,7 @@ footer{padding:36px 20px calc(36px + env(safe-area-inset-bottom,0px));text-align
   </div>
 </section>
 
-<!-- HER STORY (approved 30 Nov 2026) -->
+<!-- HER STORY (approved 30 Nov 2026; split in two around Alex, preview) -->
 <section class="mech storysec">
   <div class="wrap story">
     <figure class="story-photo"><img src="Juliette_KingsX_theroom.jpg" alt="Juliette in a cream blazer against a brick wall, hands crossed at her neck, smiling" loading="lazy"></figure>
@@ -408,14 +420,23 @@ footer{padding:36px 20px calc(36px + env(safe-area-inset-bottom,0px));text-align
     <p>When my husband reached for me, I turned my back.<br>Or I pretended to be asleep. Or I went up to bed later.<br>"Oh my God, you always want one thing."</p>
     <p>I loved him. I could feel his love. I just couldn't let it in.</p>
     <p>When I did want sex, I needed more. More toys. More fantasy. Anything, so I didn't have to stay in my own body.</p>
-    <p>I didn't know I had armour on.<br>My body was keeping me safe from something my mind had buried for 25 years.<br>I had been date raped.</p>
-    <p>It took decades. The inner work, the outer work, ALL of the work, before my body felt safe enough to show me what was underneath.<br>I became a professional dominatrix and a tantrika. A trainer of trainers. I followed every breadcrumb.</p>
-    <p>That's why I'm so fucking passionate about this.<br>I got so good at managing everyone's life that I couldn't feel my own body.<br><strong class="cu">You don't need a story like mine for your body to brace. Running everything is enough.</strong><br>So many of us stopped feeling for a reason.<br><strong class="cu">You can feel again.</strong></p>
-    <p class="turn">These days I can receive. I can ask for what I want.<br>I still catch the moments when it's easier to lead than to let Alex lead.<br><strong style="color:#fff;font-weight:700">That's where we break the pattern.</strong></p>
-    <figure class="story-alex"><img src="media/activation/alex-juliette-field.jpg" alt="Juliette in a pink dress holding hands with Alex in a field" loading="lazy"></figure>
+    <p>I didn't know I had armour on.<br><strong class="cu">You might not know you have it on either.</strong><br>My body was keeping me safe from something my mind had buried for 25 years.<br>I had been date raped.</p>
     </div>
   </div>
 </section>
+<section class="mech storysec2">
+  <div class="wrap story">
+    <div class="story-text">
+
+    <p>It took decades. The inner work, the outer work, ALL of the work, before my body felt safe enough to show me what was underneath.<br>I became a professional dominatrix and a tantrika. A trainer of trainers. I followed every breadcrumb.</p>
+    <p>That's why I'm so fucking passionate about this.<br>I got so good at managing everyone's life that I couldn't feel my own body.<br><strong class="cu">You don't need a story like mine for your body to brace. Running everything is enough.</strong><br>So many of us stopped feeling for a reason.<br>For you, it might be your shoulders living up by your ears, and you don't even notice.<br>It might be that work is the one place you feel competent, so you pour more in.<br>It might be that you've become kind, polite flatmates, and nobody brings up the talk.<br><strong class="cu">You can feel again.</strong></p>
+    <p class="turn">These days I can receive. I can ask for what I want.<br>I still catch the moments when it's easier to lead than to let Alex lead.<br><strong style="color:#fff;font-weight:700">That's where we break the pattern.</strong></p>
+      </div>
+    <figure class="story-photo alexph"><img src="media/activation/alex-juliette-field.jpg" alt="Juliette in a pink dress holding hands with Alex in a field" loading="lazy"></figure>
+  </div>
+</section>
+
+
 
 <!-- 2 FROM / TO on the peonies -->
 <section class="fromto light faded">
