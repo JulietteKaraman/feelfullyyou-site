@@ -242,7 +242,7 @@ const LAST_RESORT_LABEL_BY_PENCE = {
 const PAYMENT_LINK_LABELS = {
   // THE SCRUMPTIOUS TOUCH RESET (30 Nov 2026, links made by Juliette)
   'plink_1UhUxfCCw18geY15RuFYtJfq': 'The Scrumptious Touch Reset £1,497 (pay in full)',
-  'plink_1UhV3vCCw18geY15ik08XgDG': 'The Scrumptious Touch Reset £550 x 3 (payment plan: CANCEL after the 3rd payment)',
+  'plink_1UhV3vCCw18geY15ik08XgDG': 'The Scrumptious Touch Reset £555 x 3 (payment plan: CANCEL after the 3rd payment)',
   'plink_1UhVAHCCw18geY15OQlQKDq7': 'The Scrumptious Touch Reset VIP Half Day £1,000',
   'plink_1ULQ4yCCw18geY15H3JjWZcy': '31 Touch Points £27 (app)',
   'plink_1Udy8MCCw18geY155vpQ03Qe': 'The Trace £17 (own checkout)',
@@ -292,7 +292,7 @@ const PAYMENT_LINK_PRODUCTS = {
   'plink_1UhV3vCCw18geY15ik08XgDG': {
     tagId: 26631335,
     sequenceId: 2992477,
-    label: 'The Scrumptious Touch Reset £550 x 3 (payment plan: CANCEL in Stripe after the 3rd payment, about 2 months from today)'
+    label: 'The Scrumptious Touch Reset £555 x 3 (payment plan: CANCEL in Stripe after the 3rd payment, about 2 months from today)'
   },
   'plink_1UhVAHCCw18geY15OQlQKDq7': {
     tagId: 26631336,
@@ -1137,7 +1137,7 @@ exports.handler = async function(event) {
     // product on the invoice line. Tag only (the welcome is sent on checkout.session.completed),
     // and the alert reminds Juliette to cancel the subscription after the 3rd payment.
     if (!invProduct && /Scrumptious Touch Reset/i.test(line?.description || '')) {
-      invProduct = { tagId: 26631335, sequenceId: null, label: 'The Scrumptious Touch Reset £550 payment (plan of 3: CANCEL in Stripe after the 3rd)' };
+      invProduct = { tagId: 26631335, sequenceId: null, label: 'The Scrumptious Touch Reset £555 payment (plan of 3: CANCEL in Stripe after the 3rd)' };
     }
 
     if (!invEmail) {
@@ -1258,7 +1258,11 @@ exports.handler = async function(event) {
 
     // STR VIP Half Day £1,000 cross-sell on the STR pay-in-full link (30 Nov 2026).
     // £1,497 + £1,000 = 249700 list price means the box was ticked.
-    if (paymentLink === 'plink_1UhUxfCCw18geY15RuFYtJfq' && (session?.amount_subtotal || 0) >= 149700 + 100000) {
+    // Also on the payment plan link (30 Nov 2026): first invoice £555 + £1,000 = 155500.
+    const strVipBump =
+      (paymentLink === 'plink_1UhUxfCCw18geY15RuFYtJfq' && (session?.amount_subtotal || 0) >= 149700 + 100000) ||
+      (paymentLink === 'plink_1UhV3vCCw18geY15ik08XgDG' && (session?.amount_subtotal || 0) >= 55500 + 100000);
+    if (strVipBump) {
       try {
         console.log(`STR VIP Half Day cross-sell: tagging ${email}`);
         await addToKit(email, firstName, 26631336, 2992478, apiSecret, phone);
