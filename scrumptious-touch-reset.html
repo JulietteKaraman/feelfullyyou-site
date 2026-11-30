@@ -329,6 +329,16 @@ footer{padding:36px 20px calc(36px + env(safe-area-inset-bottom,0px));text-align
 .pcard .wk b{color:inherit}
 .pcard .say{display:block;font-style:italic;color:#8a5e10;margin-top:2px}
 .parts .head p{margin-top:16px}
+
+/* 30 Nov 2026: her chosen photos in her story (KX-03, PRES-17) */
+.story{display:grid;gap:clamp(28px,5vw,72px);grid-template-columns:1fr;align-items:start}
+@media(min-width:900px){.story{grid-template-columns:5fr 7fr}.story-photo{position:sticky;top:100px}}
+.story-photo img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 25%}
+.story-alex{margin-top:36px}
+.story-alex img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:30% 40%}
+
+/* 30 Nov 2026: hero words on the right, her face clear on the left (desktop) */
+@media (min-width:861px){.hero{--scrim:linear-gradient(270deg,rgba(13,12,11,.92) 0%,rgba(13,12,11,.78) 38%,rgba(13,12,11,.1) 62%,rgba(13,12,11,0) 100%)}.hero .copy{margin-left:auto;max-width:560px}.hero h1{font-size:clamp(3rem,5.6vw,5rem)}.hero>img.bg{object-position:20% 30%}}
 </style>
 </head>
 <body>
@@ -363,8 +373,10 @@ footer{padding:36px 20px calc(36px + env(safe-area-inset-bottom,0px));text-align
 </section>
 
 <!-- HER STORY (approved 30 Nov 2026) -->
-<section class="mech">
-  <div class="wrap">
+<section class="mech storysec">
+  <div class="wrap story">
+    <figure class="story-photo"><img src="Juliette_KingsX_theroom.jpg" alt="Juliette in a cream blazer against a brick wall, hands crossed at her neck, smiling" loading="lazy"></figure>
+    <div class="story-text">
     <span class="eyebrow">Why I teach this</span>
     <h2 style="margin:18px 0 28px">I know this woman. I was her.</h2>
     <p>When my husband reached for me, I turned my back.<br>Or I pretended to be asleep. Or I went up to bed later.<br>"Oh my God, you always want one thing."</p>
@@ -374,6 +386,8 @@ footer{padding:36px 20px calc(36px + env(safe-area-inset-bottom,0px));text-align
     <p>It took decades. The inner work, the outer work, ALL of the work, before my body felt safe enough to show me what was underneath.<br>I became a professional dominatrix and a tantrika. A trainer of trainers. I followed every breadcrumb.</p>
     <p>That's why I'm so fucking passionate about this.<br>So many of us stopped feeling for a reason.<br>You can feel again. Even after sexual abuse. Especially then.</p>
     <p class="turn">These days I can receive. I can ask for what I want.<br>I still catch the moments when it's easier to lead than to let Alex lead.<br>That's where we break the pattern.</p>
+    <figure class="story-alex"><img src="media/activation/alex-juliette-field.jpg" alt="Juliette in a pink dress holding hands with Alex in a field" loading="lazy"></figure>
+    </div>
   </div>
 </section>
 
