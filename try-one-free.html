@@ -86,7 +86,7 @@ document.getElementById('f').addEventListener('submit',function(ev){
     body:JSON.stringify({email:email,firstName:name,hp_field:document.getElementById('hp').value,tagIds:[26235735]})})
   .then(function(r){if(!r.ok)throw new Error(r.status);
     if(typeof gtag==='function')gtag('event','generate_lead',{form:'try-one-free'});
-    window.location.href='https://app.feelfullyyou.com/taste/31-touch-points';})
+    window.location.href='https://app.feelfullyyou.com/taste/31-touch-points?from=form';})
   .catch(function(){b.disabled=false;b.textContent='Send it to me';m.textContent="That didn't go through. Try again, or email support@feelfullyyou.com and I'll send it to you.";m.hidden=false;});
 });
 </script>
