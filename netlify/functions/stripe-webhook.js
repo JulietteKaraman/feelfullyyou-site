@@ -246,6 +246,7 @@ const PAYMENT_LINK_LABELS = {
   'plink_1UhVAHCCw18geY15OQlQKDq7': 'The Scrumptious Touch Reset VIP Half Day £1,000',
   'plink_1ULQ4yCCw18geY15H3JjWZcy': '31 Touch Points £27 (app)',
   'plink_1Udy8MCCw18geY155vpQ03Qe': 'The Trace £17 (own checkout)',
+  'plink_1UiBX7CCw18geY15GzLdF24O': 'The Steer £7 (own checkout)',
   'plink_1UdyCJCCw18geY15RxaHNJ56': '45-Minute Connection Ritual £27 (own checkout)',
   'plink_1ULQHUCCw18geY15FZP1jMYR': '31 Day Connection Kit £35 (both 31s)',
   'plink_1UIqnGCCw18geY15MahlIFxj': 'Cards: 31 Days Closer £17',
@@ -317,6 +318,15 @@ const PAYMENT_LINK_PRODUCTS = {
     tagId: 26496928,      // "The Full Stop buyer"
     sequenceId: 2989237,  // "The Full Stop buyers: welcome"
     label: 'The Full Stop £9'
+  },
+  // THE STEER £7 (2 Dec 2026, Juliette: "can you do that for me in stripe?"). Own payment link
+  // buy.stripe.com/5kQfZg6hZdhmfyd8mV0co2H. The product is the open app page
+  // (app.feelfullyyou.com/practice/the-steer), so delivery is the welcome email with the link.
+  // Not yet a cross-sell on the Trace link; if added, match the new totals exactly like 31TP.
+  'plink_1UiBX7CCw18geY15GzLdF24O': {
+    tagId: 26747733,      // "The Steer buyer"
+    sequenceId: 2995837,  // "The Steer buyers: welcome"
+    label: 'The Steer £7'
   },
   'plink_1Udy8MCCw18geY155vpQ03Qe': {
     tagId: 26237029,      // "The Trace buyer"
