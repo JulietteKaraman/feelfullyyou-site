@@ -1247,12 +1247,37 @@ exports.handler = async function(event) {
     // The 15 Minutes After £12 bump on The Trace link (20 Nov 2026). Same reason as the
     // 31 Days Closer bump above: the cross-sell adds a line item but the session only names
     // The Trace link. £17 + £12 = 2900 list price means the box was ticked.
-    if (paymentLink === 'plink_1Udy8MCCw18geY155vpQ03Qe' && (session?.amount_subtotal || 0) >= 1700 + 1200) {
+    // 2 Dec 2026 (Juliette: "add the 31 Touch Points there too, so it has 2 cross sells"):
+    // the Trace link now has TWO cross-sells, so the old ">= 2900" test would call a
+    // Trace + 31 Touch Points checkout (4400) a 15 Minutes After sale. The four possible
+    // list prices are matched exactly: 1700 Trace only, 2900 + 15 Minutes After,
+    // 4400 + 31 Touch Points, 5600 both.
+    const traceSubtotal = session?.amount_subtotal || 0;
+    const traceLink = paymentLink === 'plink_1Udy8MCCw18geY155vpQ03Qe';
+    if (traceLink && (traceSubtotal === 1700 + 1200 || traceSubtotal === 1700 + 1200 + 2700)) {
       try {
         console.log(`15 Minutes After bump on The Trace: tagging ${email}`);
         await addToKit(email, firstName, 25334942, 2980390, apiSecret, phone);
       } catch (err) {
         console.error('15 Minutes After bump tagging failed:', err);
+      }
+    }
+
+    // 31 Touch Points £27 cross-sell on The Trace link (2 Dec 2026). Same reason: the
+    // session only names the Trace link, so the bump buyer needs the app access and the
+    // same Kit tag and delivery sequences a normal 31 Touch Points buyer gets
+    // (tag 20794225, welcome 2817543, daily nudges 2912029), or they pay and get nothing.
+    if (traceLink && (traceSubtotal === 1700 + 2700 || traceSubtotal === 1700 + 1200 + 2700)) {
+      try {
+        console.log(`31 Touch Points cross-sell on The Trace: granting app and tagging ${email}`);
+        await grantPracticeAppEntitlement(email, '31-touch-points', session.id);
+      } catch (err) {
+        console.error('31 Touch Points cross-sell app grant failed:', err);
+      }
+      try {
+        await addToKit(email, firstName, 20794225, 2817543, apiSecret, phone, [2912029]);
+      } catch (err) {
+        console.error('31 Touch Points cross-sell tagging failed:', err);
       }
     }
 
