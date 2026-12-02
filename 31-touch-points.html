@@ -733,43 +733,8 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});}
   </div>
 </section>
 
-<!-- TRY ONE FREE: 5 Nov 2026, Juliette: "play the taster one in the sales page- not take them out of it". The Fruit plays right here (same recording and ITV clip as app.feelfullyyou.com/taste/31-touch-points). -->
-<section class="sec tp-taste" id="taste">
-  <!-- 7 Nov 2026, Juliette: the ITV video here was removed ("both is overkill"); the same touch now opens the app video in What you get. Voice player stays. -->
-  <div class="tight">
-    <div>
-      <!-- 7 Nov 2026, Juliette: "all in one place... a little taste of what the app is like. Try it first." App video moved here from What you get. -->
-      <p class="kick">Try it first</p>
-      <h2>Feel it before you buy it.</h2>
-      <p>Here&rsquo;s a little taste of what the app is like.</p>
-      <!-- 7 Nov 2026, Juliette: show the app, not only the ITV couple. Her screen recording, edited to 44s (full ITV touch kept, her Fruit voice over the quiet app part, 7 Nov). Loops silently; button plays it with sound. The Fruit voice player above stays. -->
-    <figure style="margin:22px auto 26px;max-width:300px;text-align:center"><video id="tpAppV" src="media/tp-app-walkthrough.mp4?v=2" poster="media/tp-app-walkthrough-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="One day of 31 Touch Points in the app, start to finish" style="display:block;width:100%;aspect-ratio:9/16;border-radius:14px;box-shadow:0 20px 50px rgba(0,0,0,.18);background:#0D3535"></video><button type="button" id="tpAppSound" style="margin-top:14px;min-height:44px;padding:0 20px;border-radius:999px;border:1.5px solid #A88538;background:#A88538;color:#fff;font:inherit;font-weight:600;cursor:pointer">&#128264; Play it with my voice</button><figcaption style="font-size:13px;color:#6b6358;margin-top:10px">One whole day in the app, start to finish.</figcaption></figure>
-    <script>(function(){var v=document.getElementById('tpAppV'),b=document.getElementById('tpAppSound');if(!v||!b)return;b.addEventListener('click',function(){if(v.muted){v.muted=false;v.loop=false;v.currentTime=0;v.play();b.innerHTML='&#128263; Sound off';}else{v.muted=true;v.loop=true;b.innerHTML='&#128264; Play it with my voice';}});v.addEventListener('ended',function(){v.muted=true;v.loop=true;v.play();b.innerHTML='&#128264; Play it with my voice';});})();</script>
-      <!-- 9 Nov 2026, Juliette: "this needs to be spread out a bit and pop". -->
-      <div class="tp-try-pop" style="margin:30px 0 26px;text-align:center">
-        <p style="margin:0 0 14px">Then try one together.</p>
-        <p style="margin:0 0 6px;font-size:1.15rem">&#127827; Grab a strawberry, a raspberry or a grape.</p>
-        <p style="margin:0 0 22px;font-size:1.15rem">Press play, and I&rsquo;ll take the two of you through it.</p>
-        <p class="bigline" style="margin:0;font-size:clamp(1.7rem,4.6vw,2.4rem);line-height:1.2">He leads.<br><em>She receives.</em></p>
-        <p style="margin:16px auto 0;display:inline-block;padding:6px 16px;border:1.5px solid var(--gold-deep,#A88538);border-radius:999px;font-size:.8rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-deep,#A88538)">Three minutes</p>
-      </div>
-      <div class="tp-ready">
-        <p class="tp-ready-h">Before you press play</p>
-        <label><input type="checkbox"> One strawberry, raspberry or grape. Soft and juicy, nothing crunchy.</label>
-        <label><input type="checkbox"> You&rsquo;ve decided who gives and who receives.</label>
-        <label><input type="checkbox"> Phone volume up, and make sure your phone is off mute.</label>
-      </div>
-      <p class="tp-listen-h">The Fruit &middot; 3 minutes</p>
-      <audio id="tpFruit" src="media/tp-taste-fruit.m4a" controls preload="none" style="width:100%"></audio>
-      <div class="tp-speed" role="group" aria-label="Playback speed"><span>Speed</span><button type="button" data-r="1" class="on">1&times;</button><button type="button" data-r="1.25">1.25&times;</button><button type="button" data-r="1.5">1.5&times;</button></div>
-      <div class="tp-after">
-        <p><strong>Why only one way.</strong> When you both give at the same time, nobody gets to receive. He leads. She lets it happen. For a lot of couples it&rsquo;s the first time in years.</p>
-        <p><strong>There&rsquo;s no right reaction.</strong> A laugh. A blush. A &ldquo;not my thing&rdquo;. Each one tells you something.</p>
-      </div>
-      <div style="margin-top:24px"><a href="https://buy.stripe.com/7sYeVceOvgtydq5av30co2o" class="btn">That was one. Get all 31 &middot; £27</a></div>
-    </div>
-  </div>
-</section>
+<!-- 2 Dec 2026, Juliette: the Try-it-first Fruit section is removed here. People now do the free Fruit on the strawberry page before they reach this page, and this page was very long. Restore from git history (before this commit) if wanted. -->
+
 <style>
 .tp-taste-vid video{display:block;width:100%;height:auto;border-radius:14px;background:#070707;box-shadow:0 8px 26px rgba(7,7,7,.12)}
 .tp-taste .fig.tp-taste-vid{max-width:460px}
