@@ -183,6 +183,10 @@ section{padding-block:clamp(80px,11vw,140px);position:relative}
 .leadshot figcaption,.shot figcaption{font-size:13px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
 .shots{columns:4 200px;column-gap:20px;max-width:1000px;margin:0 auto}
 .shots .shot{break-inside:avoid;margin-bottom:20px;padding:12px}
+.leadshot .ctx,.shot .ctx{margin:0;font-family:var(--display);font-weight:600;font-size:1.05rem;line-height:1.35;color:var(--ink)}
+.lead2{grid-template-columns:repeat(2,minmax(0,320px))}
+@media (max-width:900px){.lead2,.shots{max-width:280px;margin-left:auto;margin-right:auto}.shots{columns:1}}
+.light .leadshot .ctx,.light .shot .ctx{color:#1d1a17}
 @media (max-width:900px){.lead2{grid-template-columns:1fr}}
 
 /* promise: photo with card overlapping */
@@ -529,16 +533,16 @@ footer{padding:36px 20px calc(36px + env(safe-area-inset-bottom,0px));text-align
       <h2 style="margin-top:16px">In their words.</h2>
     </div>
     <div class="lead2">
-      <figure class="leadshot"><span class="tag">From safe and held to her mojo back</span><img src="media/activation/testimonials/d.jpg" alt="Message from D. about feeling safe, finding her mojo back and feeling erotic"><figcaption>D.</figcaption></figure>
-      <figure class="leadshot"><span class="tag">When he took a minute to come around</span><img src="media/tp-testimonial-touchpoint.jpg" alt="Client message: these days we look forward to looking up our new touch point. It took a minute for him to come around, but we're connecting in a new way"><figcaption>A client</figcaption></figure>
+      <figure class="leadshot"><p class="ctx">She felt safe enough to surrender, and found her mojo again.</p><img src="media/activation/testimonials/d.jpg" alt="Message from D. about feeling safe, finding her mojo back and feeling erotic"><figcaption>D.</figcaption></figure>
+      <figure class="leadshot"><p class="ctx">It took him a minute. Now they look forward to it together.</p><img src="media/tp-testimonial-touchpoint.jpg" alt="Client message: these days we look forward to looking up our new touch point. It took a minute for him to come around, but we're connecting in a new way"><figcaption>Anna, a client</figcaption></figure>
     </div>
     <div class="shots">
-      <figure class="shot"><img src="media/tp-testimonial-touch.jpg" alt="Client message: her husband slows down when she asks, and they are exploring more daily touch" loading="lazy"><figcaption>Doing the Touch practices with her husband</figcaption></figure>
-      <figure class="shot"><img src="media/tm-t-amanda.jpg" alt="Message from Amanda: forty-five seconds taught him to ground and me to receive" loading="lazy"><figcaption>Amanda · with Tom</figcaption></figure>
-      <figure class="shot"><img src="intensive-testimonial-zeinab.jpg" alt="Message from Zeinab: I now ask for the kind of attention I want without fear that I will be too much." loading="lazy"><figcaption>Zeinab</figcaption></figure>
-      <figure class="shot"><img src="media/activation/testimonials/amber.jpg" alt="Message from Amber: I could feel sexy, sensual and alive. Thank you for giving me these new experiences with my partner." loading="lazy"><figcaption>Amber · with her partner</figcaption></figure>
-      <figure class="shot"><img src="media/activation/testimonials/miki.jpg" alt="Message from Miki about sexuality and connection" loading="lazy"><figcaption>Miki · Coach, Canada</figcaption></figure>
-      <figure class="shot"><img src="media/activation/testimonials/justine.jpg" alt="Message from Justine: it was finally safe to deeply land in my body, and I've been able to open in ways I've never had access to before" loading="lazy"><figcaption>Justine</figcaption></figure>
+      <figure class="shot"><p class="ctx">He slows down when she asks, and stays connected.</p><img src="media/tp-testimonial-touch.jpg" alt="Client message: her husband slows down when she asks, and they are exploring more daily touch" loading="lazy"><figcaption>Doing the Touch practices with her husband</figcaption></figure>
+      <figure class="shot"><p class="ctx">45 seconds taught him to ground, and her to receive.</p><img src="media/tm-t-amanda.jpg" alt="Message from Amanda: forty-five seconds taught him to ground and me to receive" loading="lazy"><figcaption>Amanda · with Tom</figcaption></figure>
+      <figure class="shot"><p class="ctx">Six months in, she asks for the attention she wants.</p><img src="intensive-testimonial-zeinab.jpg" alt="Message from Zeinab: I now ask for the kind of attention I want without fear that I will be too much." loading="lazy"><figcaption>Zeinab</figcaption></figure>
+      <figure class="shot"><p class="ctx">Sexy, sensual and alive, with her partner.</p><img src="media/activation/testimonials/amber.jpg" alt="Message from Amber: I could feel sexy, sensual and alive. Thank you for giving me these new experiences with my partner." loading="lazy"><figcaption>Amber · with her partner</figcaption></figure>
+      <figure class="shot"><p class="ctx">For the first time, sex feels part of who she is.</p><img src="media/activation/testimonials/miki.jpg" alt="Message from Miki about sexuality and connection" loading="lazy"><figcaption>Miki · Coach, Canada</figcaption></figure>
+      <figure class="shot"><p class="ctx">Finally safe to land in her body.</p><img src="media/activation/testimonials/justine.jpg" alt="Message from Justine: it was finally safe to deeply land in my body, and I've been able to open in ways I've never had access to before" loading="lazy"><figcaption>Justine</figcaption></figure>
     </div>
     <div class="possible" id="stories">
       <span class="eyebrow">What becomes possible</span>
