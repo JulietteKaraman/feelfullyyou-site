@@ -129,13 +129,15 @@ try{if(localStorage.getItem('ffy-consent')==='yes')ffyLoadPixel();}catch(e){}
     btn.disabled = true;
     btn.textContent = 'On its way…';
 
-    fetch('/.netlify/functions/subscribe', {
+    const sent = fetch('/.netlify/functions/subscribe', {
       method: 'POST',
+      keepalive: true,
       headers: {'Content-Type': 'application/json'},
       body: JSON.stringify({email, website: document.getElementById('bc_hp').value, tagIds: [23717652, 23718116], sequenceId: 2898044 /* "Body Confidence — Welcome (Meditation to One Touch to Touch Reset)", built 18 Sep for speaking-gift goodie bags (multiple events, not one). Tag 23717652 = body-confidence-signup, tag 23718116 = speaking-gift-signup (generic, event-agnostic). */})
     }).catch(() => {});
 
-    await new Promise(r => setTimeout(r, 600));
+    // Wait for the sign-up to reach Kit before moving on (it takes about a second); never more than 4s.
+    await Promise.race([sent, new Promise(r => setTimeout(r, 4000))]);
     window.location.href = REDIRECT_URL;
   });
 </script>
