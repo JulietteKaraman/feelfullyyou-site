@@ -616,6 +616,117 @@ try{if(localStorage.getItem('ffy-consent')==='yes')ffyLoadPixel();}catch(e){}
 .mz .sfaq h3{font-family:Cinzel,serif;font-weight:400;letter-spacing:.1em;font-size:15px;color:#c8a15a;margin:28px 0 8px}
 .mz .sfaq p{font-size:15px;font-weight:300;line-height:1.75;margin:0;color:#e3dacb}
 </style>
+<style>
+/* Desktop spread, 4 Dec. Phone (under 1000px) is untouched. */
+@media(min-width:1000px){
+  .mz{padding-bottom:0;overflow-x:clip}
+  .mz .col{max-width:1280px;display:grid;grid-template-columns:1fr 1fr;padding:0 40px}
+  .mz .col>*{grid-column:1/-1;min-width:0}
+  .mz .pg{border-bottom:0;padding:130px 24px}
+  .mz .col p{max-width:none}
+  .mz .body{font-size:18px;line-height:1.85}
+  .mz .sp{font-size:13px}
+  .mz h2.hd{font-size:46px;line-height:1.3}
+  .mz a.en{font-size:15px;padding:19px 44px;margin-top:36px;transition:background .25s,color .25s}
+  .mz a.en:hover{background:#efe7da}
+  .mz a.en.line:hover{background:#c8a15a;color:#000}
+  .mz .tri{width:46px;margin-top:38px}
+
+  /* full-bleed helper: breaks out of the 1280 column to the viewport edges */
+  .mz .cover,.mz .ph,.mz .dare,.mz .turn{width:100vw;margin-left:calc(50% - 50vw);max-width:none}
+
+  /* cover: text left, doors right, fills the first screen */
+  .mz .cover{padding:0;display:grid;grid-template-columns:minmax(0,58fr) minmax(0,42fr);grid-template-rows:1fr auto auto auto 1fr;min-height:max(820px,100vh);padding-top:64px}
+  .mz .cover h1{grid-column:1;grid-row:2;text-align:left;margin:0 0 34px;padding-left:max(40px,calc(50vw - 600px));padding-right:48px;line-height:1.02}
+  .mz .cover .t1{font-size:22px;letter-spacing:.4em;margin-bottom:12px}
+  .mz .cover .t2{font-size:min(4.3vw,68px)}
+  .mz .cover .t3{font-size:min(4.6vw,72px)}
+  .mz .cover .t4{font-size:30px;letter-spacing:.34em;margin-top:18px}
+  .mz .cover img{grid-column:2;grid-row:1/-1;width:100%;height:100%;min-height:100%;object-fit:cover;object-position:center}
+  .mz .cover p.sp{grid-column:1;grid-row:3;text-align:left;margin:0!important;padding-left:max(40px,calc(50vw - 600px));padding-right:48px;font-size:14px;line-height:2.1}
+  .mz .cover div.center{grid-column:1;grid-row:4;text-align:left;padding-left:max(40px,calc(50vw - 600px))}
+
+  /* reel beside the intro */
+  .mz .reel{padding:0;grid-column:1;width:400px;max-width:100%;justify-self:center;align-self:center;margin:130px 0}
+  .mz .reel+.pg{grid-column:2;align-self:center;text-align:left;padding:130px 0 130px 32px}
+  .mz .reel+.pg .center{text-align:left}
+  .mz .reel+.pg .tri{margin-left:0}
+  .mz .reel+.pg h2.hd{text-align:left;font-size:48px}
+  .mz .reel+.pg .body{font-size:19px;max-width:520px}
+  .mz .reel button{font-size:12px;padding:13px 22px;bottom:30px}
+
+  /* sunset, full bleed */
+  .mz .ph{padding:0}
+  .mz .ph img{height:min(70vh,720px);object-fit:cover;object-position:center 60%}
+
+  /* Your day */
+  .mz .pg:has(+ .day){padding:130px 24px 70px!important}
+  .mz .pg:has(+ .day) h2.hd{font-size:60px}
+
+  /* day spreads: image 58 / text 42, alternating */
+  .mz .day{display:grid;grid-template-columns:58fr 42fr;align-items:center;padding:0 0 130px}
+  .mz .day:nth-of-type(odd){grid-template-columns:42fr 58fr}
+  .mz .day:nth-of-type(odd) img{order:2}
+  .mz .day img{aspect-ratio:5/4;height:100%;max-height:640px}
+  .mz .day .tx{padding:0 72px}
+  .mz .day .when{font-size:40px;letter-spacing:.16em;margin-bottom:10px}
+  .mz .day .where{font-size:12.5px;letter-spacing:.3em;margin-bottom:26px}
+  .mz .day .body{font-size:19px;max-width:440px}
+
+  .mz .cta{padding:0 24px 130px}
+
+  /* centred reading columns */
+  .mz .get,.mz .for,.mz .sfaq,.mz .inv,.mz .col>.pg:has(.steps){max-width:760px;width:100%;justify-self:center}
+  .mz .get li,.mz .for li{font-size:19px;padding:20px 0}
+  .mz .get ul,.mz .for ul{margin-top:34px}
+  .mz .for .body{font-size:19px}
+  .mz .steps li{font-size:18px;padding:24px 0 24px 72px}
+  .mz .steps li:before{font-size:40px;top:16px}
+  .mz .steps li b{font-size:16px;margin-bottom:4px}
+  .mz .sfaq h3{font-size:19px;margin:40px 0 10px}
+  .mz .sfaq p{font-size:18px;line-height:1.8}
+  .mz .sfaq p.sp{font-size:13px;line-height:1.9}
+  .mz .inv h2 span:nth-child(1){font-size:18px!important}
+  .mz .inv h2 span:nth-child(2){font-size:44px!important}
+  .mz .inv h2 span:nth-child(3){font-size:24px!important}
+  .mz .inv .price{font-size:88px;margin-top:34px}
+  .mz .inv li{font-size:17px;padding:16px 0}
+  .mz .notes p{font-size:14.5px}
+  .mz .sig{width:150px}
+
+  /* Why me: portrait left, words right */
+  .mz .why{display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:0!important;column-gap:0}
+  .mz .why img{aspect-ratio:auto;height:100%;max-height:760px;min-height:560px;object-position:center 25%}
+  .mz .why>div{padding:40px 80px!important}
+  .mz .why .hd{font-size:44px}
+
+  /* dare, full bleed */
+  .mz .dare{padding:0}
+  .mz .dare img{aspect-ratio:auto;height:min(78vh,780px);object-position:center 36%}
+  .mz .dare .box{left:max(48px,calc(50vw - 600px));bottom:auto;top:calc(min(78vh,780px) - 64px);transform:translateY(-100%);padding:30px 40px;background:rgba(0,0,0,.42)}
+  .mz .dare .box .cz{font-size:64px}
+  .mz .dare .box .sp{font-size:14px}
+  .mz .dare .strip{padding:48px 24px 90px}
+  .mz .dare .strip .cz{font-size:42px}
+
+  /* three quotes side by side */
+  .mz .col>.pg:has(.qt){display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:auto 1fr auto;grid-auto-flow:column;column-gap:56px;padding:20px 24px 130px;text-align:center}
+  .mz .qmark{font-size:96px;margin:0!important;text-align:center}
+  .mz .qt{font-size:20px;letter-spacing:.14em;line-height:1.7;margin:20px 0 0;text-align:center}
+  .mz .who{text-align:center;margin-top:26px;font-size:12px}
+
+  /* turn on, full bleed */
+  .mz .turn{padding:0;margin-bottom:130px}
+  .mz .turn .wrap{max-width:none;margin:0;padding:0}
+  .mz .turn img{aspect-ratio:auto;height:min(76vh,780px);object-position:center 30%}
+  .mz .turn .wrap:after{background:linear-gradient(90deg,rgba(0,0,0,.82) 0%,rgba(0,0,0,.45) 45%,rgba(0,0,0,0) 75%)}
+  .mz .turn .over{left:max(48px,calc(50vw - 600px));top:50%;transform:translateY(-50%);max-width:34%}
+  .mz .turn .over .scr{font-size:100px!important}
+  .mz .turn .over .cz{font-size:34px;line-height:1.6;letter-spacing:.24em}
+
+  .mz .credit{padding:60px 24px 70px;font-size:11px}
+}
+</style>
 <div class="mz"><div class="col">
 
 <section class="pg cover">
