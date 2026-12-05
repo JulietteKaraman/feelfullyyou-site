@@ -293,6 +293,18 @@ def decorate(body):
     return ''.join(out)
 
 
+def before_start(body):
+    # the four "which one is you" blocks pop as cards with a gold "start here" pill
+    def card4(m):
+        return ('<div class="which"><p class="wh">' + m.group(1) + '</p><p class="wt">' + m.group(2).strip() +
+                '</p><p class="wgo">' + m.group(3) + '</p></div>')
+    body = re.sub(r'<p><strong>(.*?)</strong>\s*(.*?)\s*<em>(Start with Chapter.*?)</em></p>', card4, body, flags=re.S)
+    body = re.sub(r'<p>If two of these sound like you, start with the earlier one\. (The earliest place.*?)</p>',
+                  r'<p class="earlier">If two of these sound like you, start with the earlier one.</p><p class="bigline">\1</p>', body, flags=re.S)
+    body = re.sub(r'<p class="lead">Go slowly\.</p>|<p class="punch">Go slowly\.</p>|<p>Go slowly\.</p>', '<p class="goslow">Go slowly.</p>', body)
+    return body
+
+
 def build():
     css = open('book-inline.css').read()
     pages = []
@@ -323,6 +335,8 @@ def build():
         for q in PULLS.get(f, []):
             body = add_pull(body, q)
         body = leads(body)
+        if f.startswith('00-'):
+            body = before_start(body)
         if f.startswith('07-') or f.startswith('06-'):
             body = pcards(body, lang=f.startswith('07-'))
         body = cards_and_felt(body, f)
