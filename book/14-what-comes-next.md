@@ -82,7 +82,7 @@ The thing I am proudest of will never be in a programme. It is a family that lea
 
 Two nights ago I had a health scare of my own. There was pain in my heart area and all the way down my left arm. I had been with my father when he had his heart attack, so I knew what I might be looking at. I did an energetic clearing on myself and said out loud, "No. This is not me. This is not mine. This is not how I die."
 
-It was another half landing moment. I put my legs up at a 90 degree angle and breathed, making sure my nervous system got the message, and calmed the f*ck down. Then I went to sleep, took two Panadol (Tylenol, if you are reading in America), and kept clearing all through the night. I woke up a little bruised, and certain of one thing. That was a timeline, and I did not choose it.
+It was another half landing moment. I put my legs up at a 90 degree angle and breathed, making sure my nervous system got the message. I moved myself out of sympathetic activation, the fight or flight state, and into parasympathetic, the rest state. In other words, I calmed the f*ck down. Then I went to sleep, took two Panadol (Tylenol, if you are reading in America), and kept clearing all through the night. I woke up a little bruised, and certain of one thing. That was a timeline, and I did not choose it.
 
 Please hear this from me too. Pain like that deserves a doctor as well as a clearing, so call for help first. Your body speaks long before it shouts, and this whole book has been about learning to hear it.
 
