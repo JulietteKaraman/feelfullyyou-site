@@ -936,5 +936,22 @@ document.addEventListener('click', function(e){
 <script src="quiz-popup.js" defer></script>
 <style>.bk-speed{display:flex;gap:8px;justify-content:center;align-items:center;margin-top:12px}.bk-speed span{font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:#a88538;margin-right:4px}.bk-speed button{background:none;border:1px solid rgba(168,133,56,.5);color:#0D3535;border-radius:999px;padding:5px 14px;font:700 1.05rem 'Cormorant Garamond',serif;cursor:pointer}.bk-speed button.on{background:#0D3535;color:#fefcfa;border-color:#0D3535}</style>
 <script>(function(){var a=document.querySelector('audio.bk-aud');if(!a)return;var r=1;var bs=document.querySelectorAll('.bk-speed button');bs.forEach(function(b){b.addEventListener('click',function(){r=parseFloat(b.getAttribute('data-r'));a.playbackRate=r;a.defaultPlaybackRate=r;bs.forEach(function(x){x.classList.toggle('on',x===b);});});});a.addEventListener('loadedmetadata',function(){a.playbackRate=r;});a.addEventListener('play',function(){a.playbackRate=r;});})();</script>
+<style>/* readability pass 5 Dec: Cormorant at 500 is too light on cream. Heavier, darker, larger. */
+main.ix{font-weight:600;color:#161616}
+main.ix p{font-size:1.42rem;line-height:1.5;font-weight:600;color:#161616}
+main.ix .tp-blue p{color:#f6f1e6;font-weight:600}
+main.ix li,.bk-list li{font-size:1.38rem;font-weight:600}
+.tp-hero p{font-weight:600;color:#f6f1e6;font-size:1.42rem}
+.tp-sub{font-weight:700}
+main.ix .kick{color:#7d5f1b;font-weight:700;font-size:1.05rem}
+main.ix .tp-blue .kick,.tp-hero .kick{color:#E9D9A4}
+main.ix .tp-small{font-size:1.15rem!important;font-weight:600;color:#3d3220!important}
+.tp-hero .tp-small{font-size:1.1rem!important;color:#d9cfb8!important;font-weight:600}
+.tp-press{font-size:1.25rem!important;font-style:italic;font-weight:700;color:#6b4f12!important}
+.tag small{font-size:.85rem;font-weight:700;color:#7d5f1b}.fig .tag{font-size:1.15rem;font-weight:700}
+.tp-faq details p{font-size:1.35rem;font-weight:600}
+.peek figcaption{font-weight:700;color:#7d5f1b;font-size:1.2rem}
+main.ix .bigline,main.ix .bk-quote{font-weight:700}
+</style>
 </body>
 </html>
