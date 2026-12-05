@@ -831,6 +831,7 @@ main.ix .bigline,main.ix .bk-quote{max-width:34ch}
     <h2>Hear what it sounds like.</h2>
     <p>This is the Sensual Touch, one minute forty. Headphones on, one hand, your own wrist.</p>
     <audio class="bk-aud" controls preload="none" src="/audio/touch-taster/sensual.m4a"></audio>
+    <div class="bk-speed" role="group" aria-label="Playback speed"><span>Speed</span><button type="button" data-r="1" class="on">1&times;</button><button type="button" data-r="1.1">1.1&times;</button><button type="button" data-r="1.2">1.2&times;</button><button type="button" data-r="1.5">1.5&times;</button></div>
     <p class="tp-small" style="margin-top:14px">The book gives you all five, one for each Pleasure Language.</p>
   </div>
 </section>
@@ -933,5 +934,7 @@ document.addEventListener('click', function(e){
 });
 </script>
 <script src="quiz-popup.js" defer></script>
+<style>.bk-speed{display:flex;gap:8px;justify-content:center;align-items:center;margin-top:12px}.bk-speed span{font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:#a88538;margin-right:4px}.bk-speed button{background:none;border:1px solid rgba(168,133,56,.5);color:#0D3535;border-radius:999px;padding:5px 14px;font:700 1.05rem 'Cormorant Garamond',serif;cursor:pointer}.bk-speed button.on{background:#0D3535;color:#fefcfa;border-color:#0D3535}</style>
+<script>(function(){var a=document.querySelector('audio.bk-aud');if(!a)return;var r=1;var bs=document.querySelectorAll('.bk-speed button');bs.forEach(function(b){b.addEventListener('click',function(){r=parseFloat(b.getAttribute('data-r'));a.playbackRate=r;a.defaultPlaybackRate=r;bs.forEach(function(x){x.classList.toggle('on',x===b);});});});a.addEventListener('loadedmetadata',function(){a.playbackRate=r;});a.addEventListener('play',function(){a.playbackRate=r;});})();</script>
 </body>
 </html>
