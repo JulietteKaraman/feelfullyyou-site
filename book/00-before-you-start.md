@@ -58,6 +58,8 @@ If anything in these pages stirs something big, do not push through it. Stop, an
 
 Touch Base is the practice I made for exactly this moment. There is a video, an audio and a 31-day tracker, which is a small taste of what it is like inside Scrumptious Confessions. You press your thumb against your forefinger and slowly trace every ridge, while my voice reminds your body what it most needs to hear: there is no tiger in the room, and no one here to hurt you.
 
+<div class="photo narrow"><img src="img/touchbase-still.jpg"><p class="cap">Touch Base. Thumb and forefinger, one ridge at a time.</p></div>
+
 Do it somewhere that is actually safe. A room where you can close the door. A chair, your feet on the floor, nobody behind you. Your body cannot learn it is safe while part of it is still watching the door, so choose the place first.
 
 Then come back when you are ready. The book will still be here.
