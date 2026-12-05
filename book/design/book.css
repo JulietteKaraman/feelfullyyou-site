@@ -160,3 +160,5 @@ a.ul { color:#0D3535; text-decoration:none; border-bottom:.6pt solid #A88538; }
 .pcard ol li { margin:.07in 0; font-size:12.6pt; line-height:1.45; }
 .pcard ol li::marker { color:#A88538; font-weight:600; }
 .pcard ol li em { color:#33433f; }
+
+.fwphoto{text-align:center;margin:18pt 0 6pt}.fwphoto img{width:1.35in;height:1.7in;object-fit:cover;border-radius:50% / 40%;border:1.5pt solid #A88538}

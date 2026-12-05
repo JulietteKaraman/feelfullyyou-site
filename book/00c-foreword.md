@@ -22,5 +22,7 @@ If I could sit beside you as you opened this book, I would lean over and whisper
 
 What a scrumptious adventure awaits you!
 
-**Sue-Ann MacCara**
+<div class="fwphoto"><img src="img/sueann.jpg"></div>
+
+**Sue-Ann MacCara**\
 Master coach, Trainer and passionate Coddiwompler
