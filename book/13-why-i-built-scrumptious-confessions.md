@@ -64,6 +64,8 @@ Every time, my body knew first.
 
 So the lesson keeps coming back. Receive. Let someone else bring the light for once.
 
+<div class="photo phone"><img src="img/mondays.jpg"><p class="cap">Monday, in my voice.</p></div>
+
 ## What the first week looks like
 
 You start with the wrist.

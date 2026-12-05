@@ -10,6 +10,8 @@ It asks for a few minutes a day. That is the whole plan.
 
 Remember the bike, and the gym. You do not start with the five-hour session. You start small, and you collect wins.
 
+<div class="photo narrow"><img src="img/garden.jpg"><p class="cap">Three minutes. That is all it takes to start.</p></div>
+
 ## Your tracker
 
 Fill in one dot for every day you do Touch Base. A missed day is a missed dot. Start again the next morning, with no speech to yourself about it.

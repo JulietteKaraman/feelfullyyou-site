@@ -2,6 +2,8 @@
 
 Everything in this book on one page, so you can find it again. Reading on your phone? Tap any address.
 
+<div class="photo narrow"><img src="img/toolkit.jpg"><p class="cap">Some of the Touch Tool Kit.</p></div>
+
 ## Play the instructions
 
 Hear me guide you. Tap a button on your phone, or scan the code.

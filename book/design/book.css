@@ -222,3 +222,6 @@ html { font-size:14.2pt !important; line-height:1.64 !important; }
 .photo.narrow img{width:3.6in}
 
 .photo.phone img{width:2.3in;border-radius:.12in}
+
+.photo.wide img{width:100%}
+.photo.narrow img{width:auto;max-width:100%;max-height:4.9in}.photo.phone img{max-height:5.2in;width:auto}

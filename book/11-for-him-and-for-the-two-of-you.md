@@ -8,6 +8,8 @@ If she gave you this book, or you found it on the table, thank you for reading i
 
 This chapter is.
 
+<div class="photo narrow"><img src="img/hug.jpg"><p class="cap">Alex and me.</p></div>
+
 ## The man on the Tube
 
 I was on a packed Tube in London when a man took hold of my breasts and smirked at me, daring me to say something.

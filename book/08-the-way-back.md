@@ -60,6 +60,8 @@ A Touch Date is timed, and it is non-sexual. One of you touches, and one of you 
 
 Every Sunday morning, my fiancé Alex and I have our Touch Date. Forty-five to ninety minutes. Phones in another room. A timer on.
 
+<div class="photo narrow"><img src="img/neck.jpg"><p class="cap">A Sunday Touch Date. One word, and then a hand.</p></div>
+
 People think a timer kills the romance. It does the opposite.
 
 You will not start there. You will start at three minutes.
