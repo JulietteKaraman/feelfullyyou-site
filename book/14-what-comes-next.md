@@ -78,7 +78,7 @@ So many people trust me with their deepest secrets and their most painful moment
 
 This book is a labour of love. It comes from a woman who has walked through grief and hardship, and who has also danced with joy, ecstasy and laughter. Learning to feel all of it is the greatest gift life has given me.
 
-The thing I am proudest of will never be in a programme. It is a family that learned to stay a family. Karim and I ended a marriage and kept our friendship, and our four young adults grew up inside that, kind and responsible and clear about what they stand for. Alex, my kingmaker, steadies all of it.
+The thing I am proudest of will never be in a programme. It is a family that learned to stay a family. Karim and I ended a marriage and kept our friendship, and our four young adults grew up inside that, kind and responsible and clear about what they stand for. Alex, my fiancé and my kingmaker, steadies all of it.
 
 Two nights ago I had a health scare of my own. There was pain in my heart area and all the way down my left arm. I had been with my father when he had his heart attack, so I knew what I might be looking at. I did an energetic clearing on myself and said out loud, "No. This is not me. This is not mine. This is not how I die."
 

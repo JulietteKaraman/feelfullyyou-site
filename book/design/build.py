@@ -391,7 +391,7 @@ def build():
       <p class="note">This book shares one woman's practice and story. It is not medical or psychological advice, and it does not replace care from a qualified professional.</p></section>''')
     pages.append('''<section class="dedication"><p>For my children, Hani, Faisal, Zina and Noor, who are the most incredible young adults in the world, and who keep me believing in what is possible.</p>
       <p>For Karim, who is still my best friend. We raised them together, showing the world that divorce does not need to mean bitterness.</p>
-      <p>For Alex, who grounds me, and who is my anchor through the ups and downs.</p></section>''')
+      <p>For Alex, my fiancé, who grounds me. You are my anchor through the ups and downs, and your steady presence and belief in my dreams keep asking me to spread my wings wider. Thank you for weathering it all, and for your unwavering love.</p></section>''')
     # contents
     toc = ['<section class="toc"><h2 class="tochead">Contents</h2><ol>']
     for f, n, title, op, ep in CH:
