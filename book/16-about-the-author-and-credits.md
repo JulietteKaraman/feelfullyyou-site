@@ -1,5 +1,7 @@
 # About the author
 
+<div class="portrait"><img src="img/portrait.jpg"></div>
+
 Juliette Karaman is an intimacy and Touch expert, an EMDR therapist, a hypnotherapist and a Somatic Experiencing practitioner. She teaches The Touch Reset, the method behind this book, and writes What the Body Knows on Substack. She hosts The Scrumptious Woman podcast, is the mother of four, and works mostly online, and in person near Tunbridge Wells and in London.
 
 # Credits and sources

@@ -227,3 +227,5 @@ html { font-size:14.2pt !important; line-height:1.64 !important; }
 .chapter h3.lang { font-size:15pt; }
 
 .photo{margin:.3in 0 .35in;text-align:center;page-break-inside:avoid}.photo img{width:100%;border-radius:.04in;border:.8pt solid #d8c9a2}.chapter .photo p.cap{font-style:italic;font-weight:600;font-size:13pt;color:#A88538;text-align:center;margin:.08in 0 0 !important}
+
+.portrait{text-align:center;margin:0 0 .3in}.portrait img{width:3.2in;border-radius:.04in;border:1.2pt solid #A88538}
