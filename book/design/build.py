@@ -9,6 +9,7 @@ HERE = os.path.abspath('.')
 
 # (file, number label, title, opener image, epigraph taken verbatim from the chapter)
 CH = [
+ ('00c-foreword.md', '', 'Foreword', 'opA', 'Read this. It is going to crack the code to what has been keeping you locked up.'),
  ('00-before-you-start.md', '', 'Before you start', 'op0', 'Are you being touched, or are you feeling it?'),
  ('01-yesterday.md', '1', 'Yesterday', 'op1', 'Then notice which of them you felt.'),
  ('02-the-brace.md', '2', 'The Brace', 'op2', 'There is no tiger in the room.'),
