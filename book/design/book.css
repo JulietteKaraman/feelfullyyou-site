@@ -243,3 +243,8 @@ html { font-size:14.2pt !important; line-height:1.64 !important; }
 .chapter .story p.storylabel::before{content:"\2726\00a0\00a0";color:#A88538}
 .chapter .story p{font-size:13.6pt}
 .chapter .story p.punch,.chapter .story p.lead{font-size:14.2pt;font-style:normal;font-weight:500;color:#1b1b1b;margin:0 0 1.05em 0 !important;line-height:1.5}
+
+.dedication{page:plain;page-break-after:always;padding:2.3in .3in 0;text-align:center}
+.dedication p{font-style:italic;font-weight:600;font-size:18pt;line-height:1.38;color:#0D3535;margin:0 0 .42in;max-width:none}
+.titlepage{padding-top:1.5in}.titlepage .small{margin-top:.8in;font-size:10pt}.titlepage .desc{margin-top:.3in}
+.toc li{margin:.055in 0;font-size:12pt}.toc h2.tochead{margin:0 0 .25in}

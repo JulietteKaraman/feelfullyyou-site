@@ -389,6 +389,9 @@ def build():
       <p>Touch Base&reg; is a registered mark of Juliette Karaman.</p>
       <p>Reader copy, 22 November 2026. Not for sale or distribution.</p>
       <p class="note">This book shares one woman's practice and story. It is not medical or psychological advice, and it does not replace care from a qualified professional.</p></section>''')
+    pages.append('''<section class="dedication"><p>For my children, who are the most incredible young adults in the world, and who keep me believing in what is possible.</p>
+      <p>For Karim, who is still my best friend. We raised them together, showing the world that divorce does not need to mean bitterness.</p>
+      <p>For Alex, who grounds me, and who is my anchor through the ups and downs.</p></section>''')
     # contents
     toc = ['<section class="toc"><h2 class="tochead">Contents</h2><ol>']
     for f, n, title, op, ep in CH:
