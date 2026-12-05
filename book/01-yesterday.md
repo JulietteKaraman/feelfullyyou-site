@@ -128,6 +128,8 @@ I divorced my husband without knowing why. My body knew.
 
 So I went looking. At 44, I was walking around in a red T-shirt that said "orgasm expert". My eldest asked me, very politely, to make my profile private. His friends already thought I was a MILF.
 
+<div class="photo"><img src="img/tshirt.jpg"><p class="cap">The T-shirt.</p></div>
+
 It had been trying to tell me in other ways, too. You will hear about the half landing, and the vase, in Chapter 6.
 
 That is why I ask you to start with yesterday and nothing grander. I have been the body in this story. I lived years inside a body that braced against the people closest to it, and I found my way back one signal at a time. It is where the way back begins.

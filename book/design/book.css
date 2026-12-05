@@ -214,3 +214,5 @@ html { font-size:14.2pt !important; line-height:1.64 !important; }
 .chapter blockquote.pull { font-size:23pt; line-height:1.22; padding:.24in 0; }
 .chapter h3 { font-size:18pt; }
 .chapter h3.lang { font-size:15pt; }
+
+.photo{margin:.3in 0 .35in;text-align:center;page-break-inside:avoid}.photo img{width:100%;border-radius:.04in;border:.8pt solid #d8c9a2}.chapter .photo p.cap{font-style:italic;font-weight:600;font-size:13pt;color:#A88538;text-align:center;margin:.08in 0 0 !important}
