@@ -3,10 +3,10 @@
 :root { --green:#0D3535; --ochre:#A88538; --cream:#fefcfa; --ink:#1b1b1b; --sand:#f3ecdf; }
 
 @page { size: 6in 9in; margin: 0.85in 0.9in 0.95in 0.9in; background: #fefcfa;
-  @bottom-center { content: counter(page); font-family:'Poppins',sans-serif; font-size:7pt; letter-spacing:.2em; color:#A88538; }
+  @bottom-center { content: counter(page); font-family:'Cormorant Garamond',serif; font-size:7pt; letter-spacing:.2em; color:#A88538; }
 }
-@page :left  { @top-left  { content: "Where Did the Touch Go?"; font-family:'Poppins',sans-serif; font-size:6.2pt; letter-spacing:.28em; text-transform:uppercase; color:#A88538; } }
-@page :right { @top-right { content: string(chtitle); font-family:'Poppins',sans-serif; font-size:6.2pt; letter-spacing:.28em; text-transform:uppercase; color:#A88538; } }
+@page :left  { @top-left  { content: "Where Did the Touch Go?"; font-family:'Cormorant Garamond',serif; font-size:6.2pt; letter-spacing:.28em; text-transform:uppercase; color:#A88538; } }
+@page :right { @top-right { content: string(chtitle); font-family:'Cormorant Garamond',serif; font-size:6.2pt; letter-spacing:.28em; text-transform:uppercase; color:#A88538; } }
 @page cover { margin:0; background:#050f0f; @top-left{content:none} @top-right{content:none} @bottom-center{content:none} }
 @page plain { background:#fefcfa; @top-left{content:none} @top-right{content:none} @bottom-center{content:none} }
 @page opener { margin:0; background:#0D3535; @top-left{content:none} @top-right{content:none} @bottom-center{content:none} }
@@ -21,8 +21,8 @@ body { margin:0; }
 .cover .covertxt { position:absolute; left:0; top:0; width:6in; height:5.6in; padding-top:.8in; text-align:center; }
 .cover .emblem { width:.8in; height:.8in; margin-bottom:.25in; }
 .cover h1 { font-weight:600; font-size:42pt; line-height:1.02; color:#fefcfa; margin:0 0 .2in 0; letter-spacing:.01em; }
-.cover .sub { font-family:'Poppins',sans-serif; font-size:7.6pt; letter-spacing:.22em; text-transform:uppercase; color:#d9bf7d; line-height:1.9; margin:0; }
-.cover .by { position:absolute; left:0; width:6in; top:8.15in; font-family:'Poppins',sans-serif; font-size:9pt; letter-spacing:.34em; text-transform:uppercase; color:#fefcfa; margin:0; }
+.cover .sub { font-family:'Cormorant Garamond',serif; font-size:7.6pt; letter-spacing:.22em; text-transform:uppercase; color:#d9bf7d; line-height:1.9; margin:0; }
+.cover .by { position:absolute; left:0; width:6in; top:8.15in; font-family:'Cormorant Garamond',serif; font-size:9pt; letter-spacing:.34em; text-transform:uppercase; color:#fefcfa; margin:0; }
 .cover { }
 .halftitle, .titlepage, .copyright, .toc { page: plain; page-break-after:always; }
 .halftitle { text-align:center; padding-top:3.2in; }
@@ -30,15 +30,15 @@ body { margin:0; }
 .titlepage { text-align:center; padding-top:1.9in; }
 .titlepage .emblem { width:.9in; }
 .titlepage h1 { font-weight:600; font-size:36pt; line-height:1.05; color:var(--green); margin:.3in 0 .35in; }
-.titlepage .by { font-family:'Poppins',sans-serif; font-size:9pt; letter-spacing:.34em; text-transform:uppercase; color:var(--ochre); }
-.titlepage .small, .backcover .small { font-family:'Poppins',sans-serif; font-size:7pt; letter-spacing:.2em; color:#999; margin-top:2in; }
+.titlepage .by { font-family:'Cormorant Garamond',serif; font-size:9pt; letter-spacing:.34em; text-transform:uppercase; color:var(--ochre); }
+.titlepage .small, .backcover .small { font-family:'Cormorant Garamond',serif; font-size:7pt; letter-spacing:.2em; color:#999; margin-top:2in; }
 .copyright { padding-top:5.2in; font-size:9.5pt; line-height:1.55; color:#666; }
 .copyright .note { margin-top:.2in; font-style:italic; }
-.toc h2.tochead { font-family:'Poppins',sans-serif; font-size:8pt; letter-spacing:.32em; text-transform:uppercase; color:var(--ochre); text-align:center; margin:.2in 0 .35in; font-weight:600; }
+.toc h2.tochead { font-family:'Cormorant Garamond',serif; font-size:8pt; letter-spacing:.32em; text-transform:uppercase; color:var(--ochre); text-align:center; margin:.2in 0 .35in; font-weight:600; }
 .toc ol { list-style:none; margin:0; padding:0; }
 .toc li { margin:.1in 0; font-size:13pt; }
 .toc a { color:var(--ink); text-decoration:none; display:block; }
-.toc a::after { content: leader('.') target-counter(attr(href), page); color:var(--ochre); font-family:'Poppins',sans-serif; font-size:8pt; }
+.toc a::after { content: leader('.') target-counter(attr(href), page); color:var(--ochre); font-family:'Cormorant Garamond',serif; font-size:8pt; }
 .toc .n { display:inline-block; width:.45in; color:var(--ochre); font-style:italic; }
 .toc .t { }
 
@@ -57,7 +57,7 @@ body { margin:0; }
 .chapter > :first-child { margin-top:0; }
 .chapter p { margin:0 0 .85em 0; orphans:3; widows:3; hyphens:manual; text-align:left; }
 .chapter > p:first-of-type { font-size:14pt; line-height:1.45; color:var(--green); }
-.chapter h2 { font-family:'Poppins',sans-serif; font-weight:600; font-size:7.6pt; letter-spacing:.26em; text-transform:uppercase; color:var(--ochre);
+.chapter h2 { font-family:'Cormorant Garamond',serif; font-weight:600; font-size:7.6pt; letter-spacing:.26em; text-transform:uppercase; color:var(--ochre);
   margin:.55in 0 .22in; padding-top:.16in; border-top:.5pt solid #d8c9a2; page-break-after:avoid; line-height:1.5; }
 .chapter h3 { font-style:italic; font-weight:600; font-size:15pt; color:var(--green); margin:.3in 0 .1in; page-break-after:avoid; }
 .chapter strong { font-weight:600; color:var(--green); }
@@ -76,7 +76,7 @@ body { margin:0; }
 .qrrow { text-align:center; margin:.25in 0; page-break-inside:avoid; }
 .qrrow img { width:.95in; height:.95in; margin:0 .1in; vertical-align:middle; }
 .qrrow img.emb { width:.85in; height:.85in; }
-.qrrow p { font-family:'Poppins',sans-serif; font-size:7pt; letter-spacing:.14em; text-transform:uppercase; color:#777; }
+.qrrow p { font-family:'Cormorant Garamond',serif; font-size:7pt; letter-spacing:.14em; text-transform:uppercase; color:#777; }
 
 .backcover { page: back; width:6in; height:9in; text-align:center; padding-top:3.1in; page-break-before:always; background:#0D3535; }
 .backcover .emblem { width:.9in; }
@@ -89,7 +89,7 @@ body { margin:0; }
 .titlepage .desc { font-style:italic; font-size:13pt; line-height:1.4; color:#33433f; margin-top:.35in; }
 
 a.ul { color:#0D3535; text-decoration:none; border-bottom:.6pt solid #A88538; }
-.qrrow .tap { font-family:'Poppins',sans-serif; font-size:7.4pt; letter-spacing:.05em; color:#555; text-transform:none; line-height:2.1; margin-top:.12in; }
+.qrrow .tap { font-family:'Cormorant Garamond',serif; font-size:7.4pt; letter-spacing:.05em; color:#555; text-transform:none; line-height:2.1; margin-top:.12in; }
 .qrrow .tap span { color:#A88538; letter-spacing:.14em; text-transform:uppercase; font-size:6.6pt; }
 .qrrow a.btn { display:inline-block; margin:.05in .06in; padding:.05in .16in; border:.8pt solid #A88538; border-radius:.2in; color:#0D3535; text-decoration:none; font-size:7.6pt; letter-spacing:.06em; }
 .qrrow .tap a { color:#0D3535; text-decoration:none; border-bottom:.6pt solid #A88538; }
@@ -101,24 +101,24 @@ a.ul { color:#0D3535; text-decoration:none; border-bottom:.6pt solid #A88538; }
 .qcard .dtop { height:.62in; overflow:hidden; } .qcard .dtop svg { width:.9in; height:1.35in; margin-top:-.73in; }
 .qcard .cband { background:#070707; color:#c9a85a; font-family:'Cormorant Garamond',serif; font-weight:600; text-transform:uppercase; letter-spacing:.14em; font-size:9.2pt; padding:.075in .06in; line-height:1.25; }
 .qcard .prompt { height:1.05in; display:flex; align-items:center; justify-content:center; padding:0 .16in; }
-.qcard .prompt p { margin:0; font-family:'Poppins',sans-serif; font-weight:600; text-transform:uppercase; font-size:7.2pt; letter-spacing:.05em; line-height:1.55; color:#070707; text-align:center; }
+.qcard .prompt p { margin:0; font-family:'Cormorant Garamond',serif; font-weight:600; text-transform:uppercase; font-size:7.2pt; letter-spacing:.05em; line-height:1.55; color:#070707; text-align:center; }
 .qcard .prompt p em { font-style:normal; }
-.qcard .url { font-family:'Poppins',sans-serif; font-weight:600; font-size:5.2pt; letter-spacing:.12em; color:#070707; margin-top:.02in; }
+.qcard .url { font-family:'Cormorant Garamond',serif; font-weight:600; font-size:5.2pt; letter-spacing:.12em; color:#070707; margin-top:.02in; }
 .qcard .dbot { position:absolute; left:0; right:0; bottom:0; height:.62in; overflow:hidden; } .qcard .dbot svg { width:.9in; height:1.35in; margin-top:-.02in; }
 .cards.one .qcard { width:2.2in; height:2.8in; }
 
 /* felt sense in columns */
 .felt { display:grid; grid-template-columns:1fr 1fr; column-gap:.3in; margin:.25in 0; }
 .fsb { break-inside:avoid; margin:0 0 .22in 0; padding:.14in .16in .1in; background:#f3ecdf; border-top:1.6pt solid #A88538; }
-.fsb h4 { font-family:'Poppins',sans-serif; font-weight:600; font-size:6.8pt; letter-spacing:.24em; text-transform:uppercase; color:#A88538; margin:0 0 .08in; }
+.fsb h4 { font-family:'Cormorant Garamond',serif; font-weight:600; font-size:6.8pt; letter-spacing:.24em; text-transform:uppercase; color:#A88538; margin:0 0 .08in; }
 .fsb .words span { display:block; font-style:italic; font-size:13pt; line-height:1.35; color:#0D3535; }
 
 .listens { margin:.2in 0; }
 .listen { display:block; margin:.16in 0; padding:.14in .18in; background:#f3ecdf; border-left:2.2pt solid #A88538; page-break-inside:avoid; overflow:hidden; }
 .listen img { float:left; width:.95in; height:.95in; margin:0 .2in 0 0; }
-.listen h4 { font-family:'Poppins',sans-serif; font-weight:600; font-size:7.4pt; letter-spacing:.16em; text-transform:uppercase; color:#A88538; margin:0 0 .04in; }
+.listen h4 { font-family:'Cormorant Garamond',serif; font-weight:600; font-size:7.4pt; letter-spacing:.16em; text-transform:uppercase; color:#A88538; margin:0 0 .04in; }
 .listen p { margin:0 0 .08in !important; font-size:11.5pt; line-height:1.4; }
-.listen a.btn { display:inline-block; padding:.045in .22in; border:.8pt solid #A88538; border-radius:.2in; color:#0D3535; text-decoration:none; font-family:'Poppins',sans-serif; font-size:7.6pt; letter-spacing:.08em; background:#fefcfa; }
+.listen a.btn { display:inline-block; padding:.045in .22in; border:.8pt solid #A88538; border-radius:.2in; color:#0D3535; text-decoration:none; font-family:'Cormorant Garamond',serif; font-size:7.6pt; letter-spacing:.08em; background:#fefcfa; }
 
 /* section leads, punch lines, bullets */
 .chapter p.lead { font-size:14.8pt; line-height:1.45; color:#0D3535; font-weight:500; }
@@ -133,7 +133,7 @@ a.ul { color:#0D3535; text-decoration:none; border-bottom:.6pt solid #A88538; }
 /* words to use as chips */
 .wgroups { margin:.2in 0; }
 .wgroup { margin:0 0 .3in 0; page-break-inside:avoid; }
-.wgroup h4 { font-family:'Poppins',sans-serif; font-weight:600; font-size:7.2pt; letter-spacing:.22em; text-transform:uppercase; color:#A88538; margin:0 0 .1in; }
+.wgroup h4 { font-family:'Cormorant Garamond',serif; font-weight:600; font-size:7.2pt; letter-spacing:.22em; text-transform:uppercase; color:#A88538; margin:0 0 .1in; }
 .chips { }
 .chip { display:inline-block; margin:.04in .08in .08in 0; padding:.07in .2in .08in; border-radius:.22in; font-style:italic; font-weight:600; font-size:15pt; line-height:1.2; }
 .chip.g { background:#0D3535; color:#fefcfa; }
@@ -146,7 +146,7 @@ a.ul { color:#0D3535; text-decoration:none; border-bottom:.6pt solid #A88538; }
 .pr { margin:0 0 .17in 0; padding:0 0 .12in 0; border-bottom:.5pt solid #e1d6bb; page-break-inside:avoid; }
 .prh { margin:0 0 .03in; }
 .prn { font-style:italic; font-weight:600; font-size:15pt; color:#0D3535; }
-.prc { float:right; font-family:'Poppins',sans-serif; font-weight:600; font-size:6.4pt; letter-spacing:.16em; text-transform:uppercase; color:#fefcfa; background:#A88538; padding:.03in .1in; border-radius:.12in; margin-top:.05in; }
+.prc { float:right; font-family:'Cormorant Garamond',serif; font-weight:600; font-size:6.4pt; letter-spacing:.16em; text-transform:uppercase; color:#fefcfa; background:#A88538; padding:.03in .1in; border-radius:.12in; margin-top:.05in; }
 .pr p { margin:0 !important; font-size:12.4pt; line-height:1.45; color:#2a2a2a; }
 .week { margin:.2in 0; }
 .wk { margin:.1in 0; font-size:13.4pt; }
@@ -172,16 +172,45 @@ html { font-size:14.2pt !important; line-height:1.64 !important; }
 .chapter p.punch { font-size:16.5pt; font-weight:600; }
 .which { background:#f3ecdf; border-left:3.4pt solid #A88538; padding:.16in .24in .1in; margin:.24in 0; page-break-inside:avoid; }
 .chapter .which p { margin:0 0 .09in !important; }
-.chapter .which p.wh { font-family:'Poppins',sans-serif; font-weight:800; font-size:16pt; line-height:1.25; color:#0D3535; letter-spacing:-.005em; }
+.chapter .which p.wh { font-family:'Cormorant Garamond',serif; font-weight:800; font-size:16pt; line-height:1.25; color:#0D3535; letter-spacing:-.005em; }
 .chapter .which p.wt { font-size:13.6pt; line-height:1.55; }
-.chapter .which p.wgo { font-family:'Poppins',sans-serif; font-style:normal; font-weight:600; font-size:8pt; letter-spacing:.14em; text-transform:uppercase; color:#fefcfa; background:#0D3535; display:inline-block; padding:.05in .16in; border-radius:.2in; margin:.04in 0 .06in !important; }
+.chapter .which p.wgo { font-family:'Cormorant Garamond',serif; font-style:normal; font-weight:600; font-size:8pt; letter-spacing:.14em; text-transform:uppercase; color:#fefcfa; background:#0D3535; display:inline-block; padding:.05in .16in; border-radius:.2in; margin:.04in 0 .06in !important; }
 .chapter .which p.wgo em { font-style:normal; }
 .chapter p.earlier { margin-top:.3in !important; }
-.chapter p.bigline { font-family:'Poppins',sans-serif; font-weight:800; font-size:17pt; line-height:1.3; color:#0D3535; border-top:1.2pt solid #A88538; border-bottom:1.2pt solid #A88538; padding:.16in 0; margin:.1in 0 .35in !important; }
-.chapter p.goslow { font-family:'Poppins',sans-serif; font-weight:800; font-size:44pt; line-height:1.05; color:#0D3535; letter-spacing:-.01em; margin:.3in 0 .22in !important; }
+.chapter p.bigline { font-family:'Cormorant Garamond',serif; font-weight:800; font-size:17pt; line-height:1.3; color:#0D3535; border-top:1.2pt solid #A88538; border-bottom:1.2pt solid #A88538; padding:.16in 0; margin:.1in 0 .35in !important; }
+.chapter p.goslow { font-family:'Cormorant Garamond',serif; font-weight:800; font-size:44pt; line-height:1.05; color:#0D3535; letter-spacing:-.01em; margin:.3in 0 .22in !important; }
 
-.chapter p.key { font-family:'Poppins',sans-serif; font-weight:500; font-size:12.6pt; line-height:1.5; color:#0D3535; border-left:3pt solid #A88538; padding:.04in 0 .04in .2in; margin:.26in 0 .3in !important; }
+.chapter p.key { font-family:'Cormorant Garamond',serif; font-weight:500; font-size:12.6pt; line-height:1.5; color:#0D3535; border-left:3pt solid #A88538; padding:.04in 0 .04in .2in; margin:.26in 0 .3in !important; }
 .chapter p.key strong { font-weight:600; }
 .chapter p.goslow { font-size:48pt; }
 
 .chapter p.goslow { page-break-after:avoid; }
+
+/* v3: one family. Cormorant only, bigger sizes */
+.chapter h2 { font-size:11.5pt; letter-spacing:.2em; font-weight:700; color:#A88538; margin-top:.75in !important; padding-top:.2in; line-height:1.4; }
+.chapter p.punch { font-size:18pt; }
+.chapter .which p.wh { font-family:'Cormorant Garamond',serif; font-weight:600; font-size:19pt; line-height:1.2; letter-spacing:0; }
+.chapter .which p.wt { font-size:14pt; }
+.chapter .which p.wgo { font-size:10pt; letter-spacing:.16em; font-weight:600; }
+.chapter p.key { font-family:'Cormorant Garamond',serif; font-style:italic; font-weight:600; font-size:17pt; line-height:1.3; }
+.chapter p.bigline { font-family:'Cormorant Garamond',serif; font-style:italic; font-weight:600; font-size:20pt; line-height:1.25; }
+.chapter p.goslow { font-family:'Cormorant Garamond',serif; font-style:italic; font-weight:600; font-size:30pt; letter-spacing:0; margin:.25in 0 .15in !important; }
+.chapter p.whisper { font-style:italic; font-weight:600; font-size:21pt; line-height:1.25; color:#0D3535; text-align:center; margin:.3in .1in !important; }
+.chapter p.fwend { font-weight:700; font-size:21pt; line-height:1.25; color:#0D3535; text-align:center; margin:.1in 0 .3in !important; }
+.chapter h3.lang { font-size:15pt; }
+
+.chapter .which p.wgo { font-size:9.5pt; padding:.04in .18in; }
+@page { @bottom-center { font-size:10pt; letter-spacing:.12em; } }
+@page :left { @top-left { font-size:8.2pt; letter-spacing:.2em; } }
+@page :right { @top-right { font-size:8.2pt; letter-spacing:.2em; } }
+.qrrow .tap, .qrrow .tap a, .qrrow a.btn, .listen a.btn { font-size:10pt; }
+.listen h4, .fsb h4, .wgroup h4, .prc { font-size:9pt; }
+.qrrow p { font-size:9pt; }
+
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:700;src:url('fonts/CormorantGaramond-700-normal.ttf');}
+.chapter strong { font-weight:700; color:#0D3535; }
+.chapter h2 { font-size:15pt; letter-spacing:.14em; font-weight:700; line-height:1.3; margin-top:.8in !important; }
+.chapter p.punch, .chapter p.lead strong { }
+.chapter blockquote.pull { font-size:23pt; line-height:1.22; padding:.24in 0; }
+.chapter h3 { font-size:18pt; }
+.chapter h3.lang { font-size:15pt; }
