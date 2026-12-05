@@ -346,6 +346,29 @@ def bold_terms(body):
     return ''.join(out)
 
 
+STORIES = {  # chapter file prefix: [(paragraph starts with, following paragraphs to include, label)]
+ '01-': [('One couple had not had sex', 1, 'A couple I worked with')],
+ '02-': [('One of my VIP clients', 2, 'A client story')],
+ '03-': [('One woman I worked with could not', 1, 'A client story'), ('Another woman had not been intimate', 0, 'Another client')],
+ '04-': [('A woman in my room once', 2, 'A client story'), ('One couple I worked with, Chris', 0, 'A couple I worked with')],
+ '06-': [('Another Holder came to me', 3, 'A client story')],
+ '10-': [('A woman came to me for a half-day', 1, 'A client story')],
+ '11-': [('A woman who is a relationship coach', 2, 'What clients tell me')],
+}
+
+def stories(body, f):
+    for pre, n, label in STORIES.get(f[:3], []):
+        ps = list(re.finditer(r'<p(?: class="[^"]*")?>.*?</p>', body, re.S))
+        for i, m in enumerate(ps):
+            if re.sub(r'<[^>]+>', '', m.group(0)).replace('\u2019', "'").startswith(pre):
+                end = ps[min(i + n, len(ps) - 1)].end()
+                # only wrap if the paragraphs are adjacent (nothing but whitespace between)
+                seg = body[m.start():end]
+                body = body[:m.start()] + '<div class="story"><p class="storylabel">' + label + '</p>' + seg + '</div>' + body[end:]
+                break
+    return body
+
+
 def build():
     css = open('book-inline.css').read()
     pages = []
@@ -376,6 +399,7 @@ def build():
         for q in PULLS.get(f, []):
             body = add_pull(body, q)
         body = leads(body)
+        body = stories(body, f)
         if f.startswith('00-'):
             body = before_start(body)
         if f.startswith('07-') or f.startswith('06-'):
