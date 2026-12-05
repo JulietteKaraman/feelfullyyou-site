@@ -301,8 +301,49 @@ def before_start(body):
     body = re.sub(r'<p><strong>(.*?)</strong>\s*(.*?)\s*<em>(Start with Chapter.*?)</em></p>', card4, body, flags=re.S)
     body = re.sub(r'<p>If two of these sound like you, start with the earlier one\. (The earliest place.*?)</p>',
                   r'<p class="earlier">If two of these sound like you, start with the earlier one.</p><p class="bigline">\1</p>', body, flags=re.S)
+    KEY = ['If you have taken the quiz, you already have your answer. It is in your inbox.', 'If you are single, nothing here is closed to you.']
+    body = re.sub(r'<p>(Read your chapter first\. Then read the others in any order you like\.) ', r'<p class="key">\1</p><p>', body)
+    for k in KEY:
+        body = re.sub(r'<p>(' + re.escape(k) + r')', r'<p class="key">\1', body)
+    body = re.sub(r'<p class="earlier">', '<p class="key">', body)
     body = re.sub(r'<p class="lead">Go slowly\.</p>|<p class="punch">Go slowly\.</p>|<p>Go slowly\.</p>', '<p class="goslow">Go slowly.</p>', body)
     return body
+
+
+TERMS = ['Scrumptious Touch Reset', 'Scrumptious Confessions', 'Touch Base\u00ae', 'Touch Base', 'The Touch Reboot', 'Touch Reboot',
+         'The Touch Reset', 'Touch Reset', 'Touch Map', 'Touch Dates', 'Touch Date', 'Touch Languages', 'Touch Language',
+         'Pleasure Languages', 'Pleasure Language', 'Desire Style', 'Touchblind',
+         'The Brace', 'The Fade', 'The Reach', 'The Melt', 'The Holder', 'The Operator', 'The Wanderer']
+_TERM_RE = re.compile('(?<![A-Za-z])(' + '|'.join(re.escape(t) for t in TERMS) + r')(?![A-Za-z])')
+_SKIP_CLS = ('qcard', 'chip', 'prc', 'prn', 'tap', 'pull', 'cband', 'listen', 'fsb', 'btn', 'qrrow', 'wh', 'wgo', 'goslow', 'bigline')
+
+def bold_terms(body):
+    # Juliette's own terms are always bold, except inside links, headings, cards and chips
+    toks = re.split(r'(<[^>]+>)', body)
+    out, stack = [], []
+    VOID = {'img', 'br', 'hr', 'input', 'meta', 'link'}
+    for tk in toks:
+        if tk.startswith('<'):
+            m = re.match(r'</?([a-zA-Z0-9]+)', tk)
+            if m:
+                name = m.group(1).lower()
+                if tk.startswith('</'):
+                    for i in range(len(stack) - 1, -1, -1):
+                        if stack[i][0] == name:
+                            del stack[i:]
+                            break
+                elif name not in VOID and not tk.endswith('/>'):
+                    cm = re.search(r'class="([^"]*)"', tk)
+                    cls = cm.group(1).split() if cm else []
+                    skip = name in ('a', 'h1', 'h2', 'h3', 'h4', 'strong', 'b', 'svg') or any(c in _SKIP_CLS for c in cls)
+                    stack.append((name, skip))
+            out.append(tk)
+        else:
+            if any(sk for _, sk in stack):
+                out.append(tk)
+            else:
+                out.append(_TERM_RE.sub(lambda m: '<strong>' + m.group(1) + '</strong>', tk))
+    return ''.join(out)
 
 
 def build():
@@ -346,6 +387,7 @@ def build():
         if f.startswith('15-'):
             body = listen_rows(body)
         body = linkify(body)
+        body = bold_terms(body)
         num = f'<div class="chnum">{n}</div>' if n else '<div class="chnum small">&#10022;</div>'
         opener = f'''<section class="opener" id="{cid}" data-title="{esc(title)}">
           <img class="opimg" src="img/{op}.jpg">
