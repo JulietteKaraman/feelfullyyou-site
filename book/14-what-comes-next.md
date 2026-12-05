@@ -70,6 +70,16 @@ Warmly,
 
 Juliette
 
+## For my family
+
+Hani, Faisal, Zina and Noor, you are the proudest thing I have ever done. You are kind, responsible, remarkable young adults, and I get to watch you become yourselves.
+
+Karim, we raised them together, and we showed them that a marriage can end without bitterness. Thank you.
+
+Alex, you ground me. You are my anchor through the ups and downs.
+
+On my deathbed, I want to be able to say I touched someone's life. I showed a lot. Maybe I was a lot. It was worth it, and you are the reason I already know.
+
 ---
 
 ## Review notes for Juliette (not part of the book)
