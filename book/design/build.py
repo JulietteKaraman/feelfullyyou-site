@@ -315,7 +315,7 @@ TERMS = ['Scrumptious Touch Reset', 'Scrumptious Confessions', 'Touch Base\u00ae
          'Pleasure Languages', 'Pleasure Language', 'Desire Style', 'Touchblind',
          'The Brace', 'The Fade', 'The Reach', 'The Melt', 'The Holder', 'The Operator', 'The Wanderer']
 _TERM_RE = re.compile('(?<![A-Za-z])(' + '|'.join(re.escape(t) for t in TERMS) + r')(?![A-Za-z])')
-_SKIP_CLS = ('qcard', 'chip', 'prc', 'prn', 'tap', 'pull', 'cband', 'listen', 'fsb', 'btn', 'qrrow', 'wh', 'wgo', 'goslow', 'bigline')
+_SKIP_CLS = ('cap', 'qcard', 'chip', 'prc', 'prn', 'tap', 'pull', 'cband', 'listen', 'fsb', 'btn', 'qrrow', 'wh', 'wgo', 'goslow', 'bigline')
 
 def bold_terms(body):
     # Juliette's own terms are always bold, except inside links, headings, cards and chips

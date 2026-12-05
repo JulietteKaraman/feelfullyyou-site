@@ -18,6 +18,8 @@ Every Monday, a confession in my voice. Touch Base every day, with a tracker. A 
 
 It is open to women and men. The first seven days are free, and the Holiday Survival Kit is yours in that week, whatever you decide.
 
+<div class="photo phone"><img src="img/app.jpg"><p class="cap">Inside Scrumptious Confessions.</p></div>
+
 > **[Design note, not book text]** QR code and link here to Scrumptious Confessions. File: `book/assets/qr-scrumptious-confessions.png` (opens feelfullyyou.com/scrumptious-confessions).
 
 ## If you are a woman in a relationship, and you want the whole of this held

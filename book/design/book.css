@@ -220,3 +220,5 @@ html { font-size:14.2pt !important; line-height:1.64 !important; }
 .portrait{text-align:center;margin:0 0 .3in}.portrait img{width:3.2in;border-radius:.04in;border:1.2pt solid #A88538}
 
 .photo.narrow img{width:3.6in}
+
+.photo.phone img{width:2.3in;border-radius:.12in}
