@@ -19,6 +19,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,500;0,600;0,700;0,800;1,500;1,600;1,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&display=swap" rel="stylesheet">
 <style>
   :root{
     --cream:#fefcfa;--cream-2:#f6f4f1;
@@ -675,6 +676,69 @@ try{if(localStorage.getItem('ffy-consent')==='yes')ffyLoadPixel();}catch(e){}
 .bk-aud{width:100%;max-width:560px;margin:22px auto 0;display:block}
 .bk-quote{font-family:var(--display);font-weight:600;font-size:clamp(1.2rem,2.6vw,1.6rem);line-height:1.35;color:var(--ink);max-width:30ch;margin:0 auto}
 </style>
+<style id="book-look">
+/* Sales page in the style of the book and the quiz: Cormorant serif, deep green, gold, cream cards on dark */
+.tp-hero,main.ix,.sticky{--display:'Cormorant Garamond',Georgia,serif;--body:'Cormorant Garamond',Georgia,serif}
+main.ix{font-size:1.28rem;font-weight:500;color:#2a2a2a}
+main.ix p{font-size:1.28rem;line-height:1.55}
+main.ix h2{font-family:var(--display);font-weight:600;color:#0D3535;font-size:clamp(2.1rem,4.6vw,3.2rem);line-height:1.08;letter-spacing:0;margin-bottom:18px}
+main.ix h3{font-family:var(--display);font-weight:700;color:#0D3535;font-size:1.6rem;letter-spacing:0}
+main.ix .kick{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:.95rem;letter-spacing:.26em;text-transform:uppercase;color:#A88538;margin-bottom:14px}
+main.ix .bigline,main.ix .bk-quote{font-family:var(--display);font-style:italic;font-weight:600;color:#0D3535;font-size:clamp(1.6rem,3.4vw,2.2rem);line-height:1.2;max-width:26ch}
+main.ix .bigline em{color:#A88538}
+/* hero: dark, like the quiz and the cover */
+.tp-hero{background:#070707;padding:130px 28px 80px;background-image:radial-gradient(ellipse at 75% 40%,rgba(13,53,53,.75),rgba(7,7,7,0) 65%)}
+.tp-hero .kick{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:.95rem;letter-spacing:.28em;color:#DDC98E}
+.tp-hero h1{font-family:var(--display);font-weight:600;color:#fefcfa;font-size:clamp(2.9rem,6.4vw,5rem);line-height:1;letter-spacing:0}
+.tp-hero h1 em{font-style:italic;color:#c9a85a;font-weight:600}
+.tp-sub{font-family:var(--display);font-style:italic;font-weight:600;color:#DDC98E;font-size:1.7rem;line-height:1.2}
+.tp-hero p{color:#e8e1d2;font-size:1.3rem;line-height:1.5}
+.tp-price{font-family:var(--display);font-weight:600;font-size:3.6rem;color:#fefcfa}
+.tp-hero .tp-small,main.ix .tp-small{font-size:1rem!important;color:#bdb39c!important;letter-spacing:.03em}
+main.ix .tp-small{color:#5d4a33!important}
+.btn,.tp-hero .btn,main.ix .btn{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:1rem;letter-spacing:.2em;text-transform:uppercase;border-radius:40px;padding:15px 34px;background:#0D3535;color:#fefcfa;border:1.5px solid #A88538}
+.tp-hero .btn{background:#DDC98E;color:#070707;border-color:#DDC98E}
+.bk-cover{box-shadow:0 30px 70px rgba(0,0,0,.6);border:1px solid rgba(201,168,90,.35)}
+/* stats strip: deep green */
+.tp-stats{background:#0D3535;border:0}
+.tp-stats b{font-family:var(--display);font-weight:600;color:#DDC98E;font-size:3.2rem}
+.tp-stats span{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:.9rem;letter-spacing:.2em;color:#fefcfa}
+/* sections */
+main.ix .sec{padding:88px 0}
+main.ix .cream2{background:#f3ecdf}
+main.ix .tp-blue{background:#0D3535;color:#fefcfa}
+main.ix .tp-blue h2,main.ix .tp-blue h3,main.ix .tp-blue .bigline{color:#fefcfa}
+main.ix .tp-blue .kick{color:#DDC98E}
+main.ix .tp-blue p{color:#e8e1d2}
+main.ix .tp-blue .tp-small,main.ix .tp-blue .tp-price{color:#DDC98E!important}
+main.ix .tp-blue .btn{background:#DDC98E;color:#070707;border-color:#DDC98E}
+/* the four states: cream cards with a gold bar, like the "which one is you" page */
+.ix .four .w{background:#f3ecdf;border-top:0;border-left:4px solid #A88538;padding:26px 26px 22px}
+.ix .four .w h3{font-size:1.7rem}
+.ix .tp-blue .four .w p{color:#2a2a2a}
+.ix .tp-blue .four .w h3{color:#0D3535}
+.bk-list li{font-size:1.25rem;border-bottom:1px solid #d8c9a2}
+.bk-list li b{color:#0D3535;font-weight:700}
+.tp-faq summary{font-family:var(--display);font-weight:700;font-size:1.4rem;color:#0D3535}
+.tp-faq details p{font-size:1.2rem}
+.tp-press{font-size:1.05rem!important;font-style:italic}
+/* peek inside the book */
+.peek{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin:38px auto 0;max-width:980px}
+.peek figure{margin:0}
+.peek img{width:100%;border:1px solid #d8c9a2;box-shadow:0 14px 40px rgba(13,53,53,.2);border-radius:2px}
+.peek figcaption{font-style:italic;font-weight:600;color:#A88538;text-align:center;margin-top:12px;font-size:1.1rem}
+@media(max-width:760px){.peek{grid-template-columns:1fr 1fr}.peek figure:last-child{grid-column:1 / -1;max-width:50%;margin:0 auto}}
+.sticky{background:#070707;border-top:1px solid #A88538;font-size:1.1rem}
+.sticky a{background:#DDC98E;color:#070707;border-radius:30px;letter-spacing:.14em;text-transform:uppercase;font-size:.9rem}
+
+main.ix,main.ix p,main.ix li,main.ix summary,main.ix details p,.tp-hero p,.tp-hero .tp-small,.sticky,.sticky span,main.ix .tp-small{font-family:'Cormorant Garamond',Georgia,serif}
+.tp-hero,main.ix,.sticky,.tp-stats{font-variant-numeric:lining-nums}
+.tp-stats{max-width:none;width:100%;padding:44px 28px}
+.tp-stats>div{max-width:280px;margin:0 auto}
+main.ix .bigline,main.ix .bk-quote{max-width:34ch}
+.tp-hero p{max-width:34ch}
+.sa-photo{width:120px;height:150px;object-fit:cover;border-radius:50% / 40%;border:2px solid #A88538;margin:26px auto 0;display:block}
+</style>
 <header class="tp-hero">
   <div class="tp-hero-in">
     <div class="tp-copy">
@@ -746,6 +810,20 @@ try{if(localStorage.getItem('ffy-consent')==='yes')ffyLoadPixel();}catch(e){}
   </div>
 </section>
 
+<!-- PEEK INSIDE -->
+<section class="sec">
+  <div class="in center">
+    <p class="kick">A look inside</p>
+    <h2>It reads the way it feels.</h2>
+    <p style="margin:0 auto">Slow, warm and easy on the eye. Short pages, big type, and a chapter for exactly where you are.</p>
+    <div class="peek">
+      <figure><img src="media/wdtg-peek-cards.jpg" alt="Which one is you? page" loading="lazy"><figcaption>Which one is you?</figcaption></figure>
+      <figure><img src="media/wdtg-peek-opener.jpg" alt="Chapter 2 opener, The Brace" loading="lazy"><figcaption>Your chapter opens here</figcaption></figure>
+      <figure><img src="media/wdtg-peek-slow.jpg" alt="Go slowly page" loading="lazy"><figcaption>Go slowly</figcaption></figure>
+    </div>
+  </div>
+</section>
+
 <!-- HEAR ME -->
 <section class="sec cream2">
   <div class="in tight center">
@@ -762,7 +840,8 @@ try{if(localStorage.getItem('ffy-consent')==='yes')ffyLoadPixel();}catch(e){}
   <div class="in tight center">
     <p class="kick">From the foreword</p>
     <p class="bk-quote">&ldquo;Read this. It&rsquo;s going to crack the code to what&rsquo;s been keeping you locked up.&rdquo;</p>
-    <p style="margin-top:18px"><b>Sue-Ann MacCara</b><br>Master coach and trainer</p>
+    <img src="media/sue-ann-maccara.jpg" alt="Sue-Ann MacCara" class="sa-photo" loading="lazy">
+    <p style="margin:14px auto 0"><b>Sue-Ann MacCara</b><br>Master coach and trainer</p>
     <div style="margin-top:26px"><a href="https://buy.stripe.com/REPLACE_WITH_BOOK_PAYMENT_LINK" class="btn">Get the book · £17</a></div>
   </div>
 </section>
