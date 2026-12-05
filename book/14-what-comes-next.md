@@ -72,6 +72,10 @@ Juliette
 
 ## This is not an ending
 
+*You have read your way to the last page, and I do not take that lightly.*
+
+So many people trust me with their deepest secrets and their most painful moments. I am honoured every time, and I hold each one with care. Everything in this book grew out of that trust, and out of the privilege of staying in the room while someone finds out they can feel again.
+
 This book is a labour of love. It comes from a woman who has walked through grief and hardship, and who has also danced with joy, ecstasy and laughter. Learning to feel all of it is the greatest gift life has given me.
 
 The thing I am proudest of will never be in a programme. It is a family that learned to stay a family. Karim and I ended a marriage and kept our friendship, and our four young adults grew up inside that, kind and responsible and clear about what they stand for. Alex, my kingmaker, steadies all of it.
