@@ -320,7 +320,7 @@ _SKIP_CLS = ('cap', 'qcard', 'chip', 'prc', 'prn', 'tap', 'pull', 'cband', 'list
 def bold_terms(body):
     # Juliette's own terms are always bold, except inside links, headings, cards and chips
     toks = re.split(r'(<[^>]+>)', body)
-    out, stack = [], []
+    out, stack, seen = [], [], {'tb': False}
     VOID = {'img', 'br', 'hr', 'input', 'meta', 'link'}
     for tk in toks:
         if tk.startswith('<'):
@@ -342,7 +342,12 @@ def bold_terms(body):
             if any(sk for _, sk in stack):
                 out.append(tk)
             else:
-                out.append(_TERM_RE.sub(lambda m: '<strong>' + m.group(1) + '</strong>', tk))
+                def _rep(m, st=seen):
+                    if m.group(1) == 'Touch Base' and not st['tb']:
+                        st['tb'] = True
+                        return '<img class="tbmark" src="img/emblem.png"><strong>Touch Base</strong>'
+                    return '<strong>' + m.group(1) + '</strong>'
+                out.append(_TERM_RE.sub(_rep, tk))
     return ''.join(out)
 
 

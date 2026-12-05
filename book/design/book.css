@@ -248,3 +248,5 @@ html { font-size:14.2pt !important; line-height:1.64 !important; }
 .dedication p{font-style:italic;font-weight:600;font-size:16.5pt;line-height:1.36;color:#0D3535;margin:0 0 .3in;max-width:none}
 .titlepage{padding-top:1.5in}.titlepage .small{margin-top:.8in;font-size:10pt}.titlepage .desc{margin-top:.3in}
 .toc li{margin:.055in 0;font-size:12pt}.toc h2.tochead{margin:0 0 .25in}
+
+.tbmark{height:.9em;width:.9em;vertical-align:-.1em;margin-right:.18em}
