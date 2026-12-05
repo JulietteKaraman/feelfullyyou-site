@@ -240,6 +240,7 @@ const LAST_RESORT_LABEL_BY_PENCE = {
 };
 
 const PAYMENT_LINK_LABELS = {
+  'plink_1UjOQOCCw18geY1542p3vJlQ': 'Where Did the Touch Go? book £17',
   // THE SCRUMPTIOUS TOUCH RESET (30 Nov 2026, links made by Juliette)
   'plink_1UhUxfCCw18geY15RuFYtJfq': 'The Scrumptious Touch Reset £1,497 (pay in full)',
   'plink_1UhV3vCCw18geY15ik08XgDG': 'The Scrumptious Touch Reset £555 x 3 (payment plan: CANCEL after the 3rd payment)',
@@ -433,6 +434,17 @@ const PAYMENT_LINK_PRODUCTS = {
     tagId: 24227628,      // "Bought: How to Feel Like a Woman"
     sequenceId: 2914293,  // "How to Feel Like a Woman: Welcome"
     label: 'How to Feel Like a Woman £197'
+  },
+  // WHERE DID THE TOUCH GO? the book, £17, 5 Dec 2026. Link made by Juliette,
+  // buy.stripe.com/cNi8wO21Ja5a3Pv32B0co2I. A dashboard link, so the plink is the
+  // key. Tag and sequence made in Kit 5 Dec 2026. The three welcome emails were
+  // saved as drafts: the buyer gets nothing from the sequence until Juliette
+  // publishes them in Kit. Delivery itself is the thank-you page the link
+  // redirects to (thankyou-where-did-the-touch-go).
+  'plink_1UjOQOCCw18geY1542p3vJlQ': {
+    tagId: 26931310,      // "Bought: book (Where Did the Touch Go)"
+    sequenceId: 3000986,  // "Book: Where Did the Touch Go? Welcome"
+    label: 'Where Did the Touch Go? book £17'
   },
   // THE SACRED NO, £17, 17 Oct 2026 (specs/sacred-no-in-app.md R12). The
   // course moved into the app. Payment link buy.stripe.com/dRm6oG7m39162Lr6eN0co1Q,
