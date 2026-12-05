@@ -348,10 +348,14 @@ def bold_terms(body):
 
 STORIES = {  # chapter file prefix: [(paragraph starts with, following paragraphs to include, label)]
  '01-': [('One couple had not had sex', 1, 'A couple I worked with')],
- '02-': [('One of my VIP clients', 2, 'A client story')],
+ '02-': [('One of my VIP clients', 2, 'A client story'), ('Another woman wrote to me', 0, 'In her words')],
  '03-': [('One woman I worked with could not', 1, 'A client story'), ('Another woman had not been intimate', 0, 'Another client')],
  '04-': [('A woman in my room once', 2, 'A client story'), ('One couple I worked with, Chris', 0, 'A couple I worked with')],
+ '05-': [('One woman wrote to me after our sessions', 0, 'In her words')],
  '06-': [('Another Holder came to me', 3, 'A client story')],
+ '07-': [('One woman told me', 0, 'In her words')],
+ '08-': [('One woman told me', 0, 'In her words')],
+ '12-': [('One woman in my 30-day women', 0, 'In her words')],
  '10-': [('A woman came to me for a half-day', 1, 'A client story')],
  '11-': [('A woman who is a relationship coach', 2, 'What clients tell me')],
 }
