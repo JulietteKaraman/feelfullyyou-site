@@ -597,7 +597,7 @@ try{if(localStorage.getItem('ffy-consent')==='yes')ffyLoadPixel();}catch(e){}
       <p class="bandtext" style="max-width:42ch;margin:18px auto 0;text-align:center">What it means for you, and a two minute touch from me to start with. Open it now.</p>
       <div id="ctaBtnWrap" style="text-align:center;display:none;margin-top:32px;padding-top:28px;border-top:1px solid rgba(221,201,142,.28)">
         <p class="bandtext" id="ctaBody" style="max-width:42ch;margin:0 auto 20px;text-align:center"></p>
-        <a class="btn" id="ctaBtn" href="https://feelfullyyou.com/touch-audit">Start your Touch Audit</a>
+        <a class="btn" id="ctaBtn" href="/scrumptious-confessions-start">Build my first week</a>
       </div>
       <div class="again" style="margin-top:22px;text-align:center"><button id="restart">start again</button></div>
     </div>
@@ -634,7 +634,8 @@ try{if(localStorage.getItem('ffy-consent')==='yes')ffyLoadPixel();}catch(e){}
   var STATE_TAG={'Braced':24122590,'The Fade':24122591,'Reaching':24122592,'Melted':24122593};
   var READY_TAG={'ready-good':24122594,'ready-wrongkind':24122595,'ready-stuck':24122596,
                  'ready-sad':24122597,'ready-yes':24122598,'ready-now':24122599};
-  var STATE_SEQ={'Braced':2910584,'The Fade':2910585,'Reaching':2910587,'Melted':2910588};
+  /* 28 Nov 2026: the quiz only TAGS. The Kit automations "Free gift welcome: Quiz <result>" start the result welcome, one welcome at a time. Do not add sequenceIds back here. */
+  var WELCOME_TAG={'Braced':26553561,'The Fade':26553562,'Reaching':26553563,'Melted':26553564};
   var PATTERN_SEQ={Holder:2821038,Operator:2882951,Wanderer:2882953};
   var PLEASURE_TAG={Sensual:20944034,Sexual:20944035,Energetic:20944036,Kinky:20944037,Shapeshifter:20944038};
   var ORI_TAG={Leads:20994542,Receives:20994543,Switches:20994544};
@@ -1254,7 +1255,23 @@ try{if(localStorage.getItem('ffy-consent')==='yes')ffyLoadPixel();}catch(e){}
     if(pl){set('pleasureName',pl.name);set('pleasureDesc',pl.tease||'');}
     // 30 Oct, Juliette: no Touch Audit straight after a quiz ("too quick... I would never book a call").
     // Kit data agreed: 0 clicks. The call is offered later, by email, to people who are ready.
-    var w=$('ctaBtnWrap');if(w)w.style.display='none';
+    // 21 Nov 2026, Juliette: the quiz leads to Scrumptious Confessions (book, then quiz, then app).
+    // One button to the first-week flow, carrying what they just told me so it starts where they are.
+    var w=$('ctaBtnWrap'),b=$('ctaBtn'),cb=$('ctaBody');
+    if(w&&b){
+      var who=(identity==='woman'||identity==='man')?identity:'';
+      var em=(($('capForm')||{}).email||{}).value||'';
+      b.textContent='Build my first week';
+      b.href='/scrumptious-confessions-start?state='+encodeURIComponent(result.state||'')+(who?'&who='+who:'')+(em?'&email='+encodeURIComponent(em):'');
+      if(cb)cb.textContent="Want me in your pocket? Scrumptious Confessions opens with 7 days free. I'll build your first week from what you've just told me.";
+      // 21 Nov 2026, Juliette: women also get a quiet second line to The Scrumptious Touch Reset (women only).
+      var str=$('strLine');
+      if(!str){str=document.createElement('p');str.id='strLine';str.style.cssText='margin:18px auto 0;max-width:42ch;text-align:center;font-size:15px';w.insertBefore(str,w.querySelector('.again')||null);}
+      // The quiz no longer asks woman/man (identity stays empty), so the line names its audience itself; hidden only for a man.
+      if(identity!=='man'){str.innerHTML='For women who want to work with me directly: <a href="/scrumptious-touch-reset" style="color:#ddc98e;text-decoration:underline">The Scrumptious Touch Reset</a>, an accelerator.';str.style.display='block';}
+      else str.style.display='none';
+      w.style.display='block';
+    }
   }
 
   function revealBands(){
@@ -1268,9 +1285,9 @@ try{if(localStorage.getItem('ffy-consent')==='yes')ffyLoadPixel();}catch(e){}
     if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){msg.className='msg err';msg.textContent='Please enter a valid email.';return;}
     var btn=$('sendBtn');btn.disabled=true;btn.textContent='Revealing…';
     var audTag=(AUD[audience]||{}).tag;
-    var tags=[STATE_TAG[result.state],PLEASURE_TAG[result.pleasure],PATTERN_TAG[result.pattern],audTag,ID_TAG[identity],READY_TAG[result.ready]].filter(function(t){return t;});
+    var tags=[STATE_TAG[result.state],WELCOME_TAG[result.state],PLEASURE_TAG[result.pleasure],PATTERN_TAG[result.pattern],audTag,ID_TAG[identity],READY_TAG[result.ready]].filter(function(t){return t;});
     var stackFields={touch_pleasure:result.pleasure,touch_pattern:result.pattern,touch_state:result.state,touch_want:result.gap||'',touch_ready:result.ready||''};
-    var payload=JSON.stringify({email:email,tagIds:tags,sequenceIds:[STATE_SEQ[result.state]].filter(Boolean),fields:stackFields,hp_field:$('capForm').hp_field.value});
+    var payload=JSON.stringify({email:email,tagIds:tags,fields:stackFields,hp_field:$('capForm').hp_field.value});
     function attempt(n){
       return fetch('/.netlify/functions/subscribe',{method:'POST',headers:{'Content-Type':'application/json'},body:payload})
         .then(function(r){return r.json().catch(function(){return {};});})

@@ -78,6 +78,7 @@
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-SY8NKELMNZ"></script>
 <script>
+/* 28 Nov 2026: this form only TAGS the person. The Kit automation "Free gift welcome: ..." starts the welcome emails, one welcome at a time. Do not add sequenceIds back here. */
 window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
@@ -134,7 +135,7 @@ try{if(localStorage.getItem('ffy-consent')==='yes')ffyLoadPixel();}catch(e){}
 
 <footer>
   <a href="/cards">See the full deck</a> &nbsp;·&nbsp; <a href="mailto:support@feelfullyyou.com">support@feelfullyyou.com</a>
-<nav class="ffy-where" aria-label="Where I work" style="display:block!important;max-width:1140px;margin:14px auto 0;font-size:12px;line-height:1.9;opacity:.85;text-align:center;color:inherit">Where I work: <a href="/intimacy-coach-tunbridge-wells" style="color:inherit">Intimacy coach near Tunbridge Wells</a> · <a href="/couples-intimacy-coaching-tunbridge-wells" style="color:inherit">Couples near Tunbridge Wells</a> · <a href="/intimacy-coach-london" style="color:inherit">Intimacy coach in London</a> · <a href="/relationship-coach-uk" style="color:inherit">Relationship coaching</a> · <a href="/couples-intensive" style="color:inherit">Couples VIP day</a> · <a href="/half-day-vip-women" style="color:inherit">The half day for women</a> · <a href="/menopause-libido-help" style="color:inherit">Menopause and your libido</a></nav>
+<nav class="ffy-where" aria-label="Where I work" style="display:block!important;max-width:1140px;margin:14px auto 0;font-size:12px;line-height:1.9;opacity:.85;text-align:center;color:inherit">Where I work: <a href="/intimacy-coach-tunbridge-wells" style="color:inherit">Intimacy coach near Tunbridge Wells</a> · <a href="/couples-intimacy-coaching-tunbridge-wells" style="color:inherit">Couples near Tunbridge Wells</a> · <a href="/intimacy-coach-london" style="color:inherit">Intimacy coach in London</a> · <a href="/relationship-coach-uk" style="color:inherit">Relationship coaching</a> · <a href="/private-with-me" style="color:inherit">VIP days, for you or the two of you</a> · <a href="/menopause-libido-help" style="color:inherit">Menopause and your libido</a></nav>
 </footer>
 
 <script>
@@ -160,13 +161,15 @@ try{if(localStorage.getItem('ffy-consent')==='yes')ffyLoadPixel();}catch(e){}
     btn.disabled = true;
     btn.textContent = 'On its way…';
 
-    fetch('/.netlify/functions/subscribe', {
+    const sent = fetch('/.netlify/functions/subscribe', {
       method: 'POST',
+      keepalive: true,
       headers: {'Content-Type': 'application/json'},
-      body: JSON.stringify({email, website: document.getElementById('cards_hp').value, tagIds: [20896609], sequenceId: 2825131 /* "Cards Free Taster — Welcome" sequence, built 13 Jul. Delivery email is a DRAFT in Kit — publish it (app.kit.com/sequences/2825131) to make email delivery live. Thank-you page already self-delivers the deck. */})
+      body: JSON.stringify({email, website: document.getElementById('cards_hp').value, tagIds: [20896609]})
     }).catch(() => {});
 
-    await new Promise(r => setTimeout(r, 600));
+    // Wait for the sign-up to reach Kit before moving on (it takes about a second); never more than 4s.
+    await Promise.race([sent, new Promise(r => setTimeout(r, 4000))]);
     window.location.href = REDIRECT_URL;
   });
 </script>

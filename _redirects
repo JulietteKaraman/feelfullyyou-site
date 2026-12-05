@@ -17,8 +17,15 @@ https://shop.feelfullyyou.com/*  https://feelfullyyou.com/my-cards/  301!
 /the-trust-and-repair       https://app.feelfullyyou.com/practice/the-trust-and-repair       301!
 # 18 Nov 2026, Juliette: How to Feel Like a Woman is closed to new buyers ("we need to stop that now").
 # The sales page goes to Scrumptious Confessions. 302 so it can be undone. The welcome page is untouched.
-/how-to-feel-like-a-woman       /scrumptious-confessions   302!
-/how-to-feel-like-a-woman.html  /scrumptious-confessions   302!
+/how-to-feel-like-a-woman       /scrumptious-confessions-membership   302!
+/how-to-feel-like-a-woman.html  /scrumptious-confessions-membership   302!
+# 19 Nov 2026, Juliette: "Yes, one page". The sign-up link (ManyChat, emails, links) now lands on the
+# full sales page. 302 so it can be undone; the old sign-up page stays in the repo.
+/scrumptious-confessions        /scrumptious-confessions-membership   302!
+/scrumptious-confessions.html   /scrumptious-confessions-membership   302!
+# 20 Nov 2026: the old join page sends everyone to the one sales page. 302 so it can be undone; the HTML file stays in the repo.
+/scrumptious-confessions-join        /scrumptious-confessions-membership   302!
+/scrumptious-confessions-join.html   /scrumptious-confessions-membership   302!
 /scrumptious-turn-on-activation       /scrumptious-touch-reset   301!
 /scrumptious-turn-on-activation.html  /scrumptious-touch-reset   301!
 
@@ -143,9 +150,12 @@ https://shop.feelfullyyou.com/*  https://feelfullyyou.com/my-cards/  301!
 /the-scrumptious--and-pleasure-candles /the-scrumptious-and-pleasure-candles.html 200
 /landing                        /landing.html                   200
 /trip-wire-between-touches      /                               301!
-/free-10-rituals                 https://couplecards.netlify.app/api/touch-rituals-checkout?promo=FREERITUALS 301
-/summit-pleasure                 /summit-pleasure.html           200
-/thankyou-summit-pleasure        /thankyou-summit-pleasure.html  200
+/free-10-rituals                 /try-one-free                   301!
+# 30 Nov 2026: Summit Pleasure taken off (this month is the Becoming Her summit)
+/summit-pleasure                 /                               301!
+/summit-pleasure.html            /                               301!
+/thankyou-summit-pleasure        /                               301!
+/thankyou-summit-pleasure.html   /                               301!
 /pattern-session                /pattern-session.html           200
 /one-touch                      /one-touch.html                 200
 /cards-complete                 /cards-complete.html            200
@@ -196,7 +206,11 @@ https://shop.feelfullyyou.com/*  https://feelfullyyou.com/my-cards/  301!
 /beliefs-journal                https://shop.feelfullyyou.com/beliefs-journal                301
 /the-communication-kit-order-page /communication-reboot-kit        301
 /links                          /links.html                     200
-/connect-with-essence           /connect-with-essence.html      200
+# 30 Nov 2026: CONNECT With Essence taken out
+/connect-with-essence           /scrumptious-touch-reset        301!
+/connect-with-essence.html      /scrumptious-touch-reset        301!
+/thankyou-connect-with-essence  /                               301!
+/thankyou-connect-with-essence.html /                           301!
 # 27 Oct 2026: Touch Reboot paused (being renamed). TEMPORARY 302 to Work With Me.
 # When the new programme page is live, change this target to the new page and make it 301.
 /the-touch-reboot                /scrumptious-touch-reset                    301!
@@ -214,7 +228,9 @@ https://shop.feelfullyyou.com/*  https://feelfullyyou.com/my-cards/  301!
 /pleasure-languages             /pleasure-languages.html        200
 /apply                          /touch-audit.html               200
 /touch-audit                    /touch-audit.html               200
-/touch-rituals                  /touch-rituals.html             200
+# 28 Nov 2026, Juliette: "we dont sell it any longer". The Touch Rituals page is off; its old addresses go to 31 Touch Points.
+/touch-rituals                  /31-touch-points                301!
+/touch-rituals.html             /31-touch-points                301!
 # TOUCH MAP CLOSED TO THE PUBLIC 15 Oct 2026. Juliette: "The Touch Map should
 # never be fucking free like this. It is part of The Touch Map: 197." The page
 # was giving away the five pleasure languages, the A/B method, the stoplight and
@@ -326,6 +342,7 @@ https://shop.feelfullyyou.com/*  https://feelfullyyou.com/my-cards/  301!
 /from-hiding-to-being-seen      /podcast-from-hiding-to-being-seen.html 200
 /the-truth-about-squirting      /podcast-the-truth-about-squirting.html 200
 /the-skill-you-practise-alone   /podcast-the-skill-you-practise-alone.html 200
+/i-wish-i-could-help-everyone   /podcast-i-wish-i-could-help-everyone.html 200
 /yoni-steaming                  /podcast-yoni-steaming.html             200
 
 # 404 fallback

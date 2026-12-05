@@ -240,7 +240,14 @@ const LAST_RESORT_LABEL_BY_PENCE = {
 };
 
 const PAYMENT_LINK_LABELS = {
+  // THE SCRUMPTIOUS TOUCH RESET (30 Nov 2026, links made by Juliette)
+  'plink_1UhUxfCCw18geY15RuFYtJfq': 'The Scrumptious Touch Reset £1,497 (pay in full)',
+  'plink_1UhV3vCCw18geY15ik08XgDG': 'The Scrumptious Touch Reset £555 x 3 (payment plan: CANCEL after the 3rd payment)',
+  'plink_1UhVAHCCw18geY15OQlQKDq7': 'The Scrumptious Touch Reset VIP Half Day £1,000',
   'plink_1ULQ4yCCw18geY15H3JjWZcy': '31 Touch Points £27 (app)',
+  'plink_1Udy8MCCw18geY155vpQ03Qe': 'The Trace £17 (own checkout)',
+  'plink_1UiBX7CCw18geY15GzLdF24O': 'The Steer £7 (own checkout)',
+  'plink_1UdyCJCCw18geY15RxaHNJ56': '45-Minute Connection Ritual £27 (own checkout)',
   'plink_1ULQHUCCw18geY15FZP1jMYR': '31 Day Connection Kit £35 (both 31s)',
   'plink_1UIqnGCCw18geY15MahlIFxj': 'Cards: 31 Days Closer £17',
   'plink_1UIwiyCCw18geY15dZkdExIa': 'Cards: Couples and Friends & Family £55',
@@ -271,6 +278,61 @@ const PAYMENT_LINK_LABELS = {
 // reliable key. Consulted only when PRODUCT_MAP misses, so it can never
 // override an existing metadata-tagged product.
 const PAYMENT_LINK_PRODUCTS = {
+  // THE SCRUMPTIOUS TOUCH RESET (30 Nov 2026). Waitlist -> /scrumptious-touch-reset-invite ->
+  // these links. Tag "Bought: The Scrumptious Touch Reset" 26631335, sequence
+  // "Scrumptious Touch Reset: Welcome" 2992477. The VIP Half Day is a £1,000 add-on: its own
+  // link (thank-you page) AND a Stripe cross-sell on the pay-in-full link (handled below by
+  // amount_subtotal). Tag "Bought: STR VIP Half Day" 26631336, sequence 2992478.
+  // The payment plan is a monthly subscription. The site holds no Stripe key, so it cannot
+  // stop the plan itself: the Telegram alert says to cancel it after the 3rd payment.
+  'plink_1UhUxfCCw18geY15RuFYtJfq': {
+    tagId: 26631335,
+    sequenceId: 2992477,
+    label: 'The Scrumptious Touch Reset £1,497 (pay in full)'
+  },
+  'plink_1UhV3vCCw18geY15ik08XgDG': {
+    tagId: 26631335,
+    sequenceId: 2992477,
+    label: 'The Scrumptious Touch Reset £555 x 3 (payment plan: CANCEL in Stripe after the 3rd payment, about 2 months from today)'
+  },
+  'plink_1UhVAHCCw18geY15OQlQKDq7': {
+    tagId: 26631336,
+    sequenceId: 2992478,
+    label: 'The Scrumptious Touch Reset VIP Half Day £1,000'
+  },
+  // THE TRACE £17, her own checkout (20 Nov 2026, Juliette: "let's make a £17 link
+  // little sales page for us ourselves"). feelfullyyou.com/the-trace. The product is the
+  // open app page, so delivery is the welcome email with the link. Bump (Stripe cross-sell):
+  // The 15 Minutes After £12, handled below by amount_subtotal.
+  // 45-MINUTE CONNECTION RITUAL £27, the one-time offer on thankyou-the-trace (20 Nov 2026).
+  'plink_1UdyCJCCw18geY15RxaHNJ56': {
+    tagId: 26237085,      // "45-Minute Connection Ritual buyer"
+    sequenceId: 2980393,  // "45-Minute Connection Ritual buyers: welcome"
+    label: '45-Minute Connection Ritual £27 (own checkout)'
+  },
+  // THE FULL STOP £9 (27 Nov 2026, Juliette: "ok make the page" / "set it up"). Sales page
+  // feelfullyyou.com/full-stop, a way in for trial reels. The product is the open app page
+  // (app.feelfullyyou.com/practice/the-full-stop), so delivery is the welcome email with the link.
+  // Same link Miles's men's funnel uses as order bump 1.
+  'plink_1UL6BACCw18geY15073bPLvO': {
+    tagId: 26496928,      // "The Full Stop buyer"
+    sequenceId: 2989237,  // "The Full Stop buyers: welcome"
+    label: 'The Full Stop £9'
+  },
+  // THE STEER £7 (2 Dec 2026, Juliette: "can you do that for me in stripe?"). Own payment link
+  // buy.stripe.com/5kQfZg6hZdhmfyd8mV0co2H. The product is the open app page
+  // (app.feelfullyyou.com/practice/the-steer), so delivery is the welcome email with the link.
+  // Not yet a cross-sell on the Trace link; if added, match the new totals exactly like 31TP.
+  'plink_1UiBX7CCw18geY15GzLdF24O': {
+    tagId: 26747733,      // "The Steer buyer"
+    sequenceId: 2995837,  // "The Steer buyers: welcome"
+    label: 'The Steer £7'
+  },
+  'plink_1Udy8MCCw18geY155vpQ03Qe': {
+    tagId: 26237029,      // "The Trace buyer"
+    sequenceId: 2980389,  // "The Trace buyers: welcome"
+    label: 'The Trace £17 (own checkout)'
+  },
   // SCRUMPTIOUS CONFESSIONS £97 a month. The welcome is sent HERE, on the
   // checkout, because the 12 Nov 2026 test purchase showed this endpoint
   // receives checkout.session.completed but NOT invoice.paid for it. The
@@ -279,6 +341,7 @@ const PAYMENT_LINK_PRODUCTS = {
   'plink_1UavMcCCw18geY15Ook0CqRG': {
     tagId: 25769563,      // "Scrumptious Confessions: Member"
     sequenceId: 2968362,  // "Scrumptious Confessions: Welcome"
+    extraSequenceIds: [2981859], // "Your week, then Mondays": a daily email in week one, then Mondays (22 Nov 2026)
     label: 'Scrumptious Confessions £97/month'
   },
   // SCRUMPTIOUS CONFESSIONS £111 a month (16 Nov 2026, Juliette). Same tag and
@@ -286,6 +349,7 @@ const PAYMENT_LINK_PRODUCTS = {
   'plink_1UcVo0CCw18geY15ifq2MyD0': {
     tagId: 25769563,      // "Scrumptious Confessions: Member"
     sequenceId: 2968362,  // "Scrumptious Confessions: Welcome"
+    extraSequenceIds: [2981859], // "Your week, then Mondays": a daily email in week one, then Mondays (22 Nov 2026)
     label: 'Scrumptious Confessions £111/month'
   },
   // THE TOUCH MAP £197 (29 Oct 2026). Dashboard payment link, so the plink is
@@ -1078,7 +1142,13 @@ exports.handler = async function(event) {
     const line = inv?.lines?.data?.[0];
     // Stripe moved the price location between API versions — check both shapes.
     const invPriceId = line?.price?.id || line?.pricing?.price_details?.price || '';
-    const invProduct = PRODUCT_MAP[invPriceId];
+    let invProduct = PRODUCT_MAP[invPriceId];
+    // STR payment plan (30 Nov 2026): its price id is not in PRODUCT_MAP, so name it by the
+    // product on the invoice line. Tag only (the welcome is sent on checkout.session.completed),
+    // and the alert reminds Juliette to cancel the subscription after the 3rd payment.
+    if (!invProduct && /Scrumptious Touch Reset/i.test(line?.description || '')) {
+      invProduct = { tagId: 26631335, sequenceId: null, label: 'The Scrumptious Touch Reset £555 payment (plan of 3: CANCEL in Stripe after the 3rd)' };
+    }
 
     if (!invEmail) {
       console.error('No customer_email on invoice — skipped');
@@ -1129,7 +1199,9 @@ exports.handler = async function(event) {
   // Price ID comes through in metadata (set this in each Stripe payment link)
   const priceId = session?.metadata?.price_id || '';
   // Always present on a Payment Link checkout, and unaffected by discount codes.
-  const paymentLink = session?.payment_link || '';
+  // A checkout made by the app's own button (Scrumptious Confessions, free week from doors open,
+  // 19 Nov 2026) has no payment_link, so it names the link it stands for in metadata.
+  const paymentLink = session?.payment_link || session?.metadata?.payment_link || '';
   // metadata.price_id first (every older product sets it), then the payment link.
   const product = PRODUCT_MAP[priceId] || PAYMENT_LINK_PRODUCTS[paymentLink];
   const linkLabel = PAYMENT_LINK_LABELS[paymentLink] || null;
@@ -1179,6 +1251,58 @@ exports.handler = async function(event) {
         await addToKit(email, firstName, 23849459, 2903192, apiSecret, phone);
       } catch (err) {
         console.error('31 Days Closer bump tagging failed:', err);
+      }
+    }
+
+    // The 15 Minutes After £12 bump on The Trace link (20 Nov 2026). Same reason as the
+    // 31 Days Closer bump above: the cross-sell adds a line item but the session only names
+    // The Trace link. £17 + £12 = 2900 list price means the box was ticked.
+    // 2 Dec 2026 (Juliette: "add the 31 Touch Points there too, so it has 2 cross sells"):
+    // the Trace link now has TWO cross-sells, so the old ">= 2900" test would call a
+    // Trace + 31 Touch Points checkout (4400) a 15 Minutes After sale. The four possible
+    // list prices are matched exactly: 1700 Trace only, 2900 + 15 Minutes After,
+    // 4400 + 31 Touch Points, 5600 both.
+    const traceSubtotal = session?.amount_subtotal || 0;
+    const traceLink = paymentLink === 'plink_1Udy8MCCw18geY155vpQ03Qe';
+    if (traceLink && (traceSubtotal === 1700 + 1200 || traceSubtotal === 1700 + 1200 + 2700)) {
+      try {
+        console.log(`15 Minutes After bump on The Trace: tagging ${email}`);
+        await addToKit(email, firstName, 25334942, 2980390, apiSecret, phone);
+      } catch (err) {
+        console.error('15 Minutes After bump tagging failed:', err);
+      }
+    }
+
+    // 31 Touch Points £27 cross-sell on The Trace link (2 Dec 2026). Same reason: the
+    // session only names the Trace link, so the bump buyer needs the app access and the
+    // same Kit tag and delivery sequences a normal 31 Touch Points buyer gets
+    // (tag 20794225, welcome 2817543, daily nudges 2912029), or they pay and get nothing.
+    if (traceLink && (traceSubtotal === 1700 + 2700 || traceSubtotal === 1700 + 1200 + 2700)) {
+      try {
+        console.log(`31 Touch Points cross-sell on The Trace: granting app and tagging ${email}`);
+        await grantPracticeAppEntitlement(email, '31-touch-points', session.id);
+      } catch (err) {
+        console.error('31 Touch Points cross-sell app grant failed:', err);
+      }
+      try {
+        await addToKit(email, firstName, 20794225, 2817543, apiSecret, phone, [2912029]);
+      } catch (err) {
+        console.error('31 Touch Points cross-sell tagging failed:', err);
+      }
+    }
+
+    // STR VIP Half Day £1,000 cross-sell on the STR pay-in-full link (30 Nov 2026).
+    // £1,497 + £1,000 = 249700 list price means the box was ticked.
+    // Also on the payment plan link (30 Nov 2026): first invoice £555 + £1,000 = 155500.
+    const strVipBump =
+      (paymentLink === 'plink_1UhUxfCCw18geY15RuFYtJfq' && (session?.amount_subtotal || 0) >= 149700 + 100000) ||
+      (paymentLink === 'plink_1UhV3vCCw18geY15ik08XgDG' && (session?.amount_subtotal || 0) >= 55500 + 100000);
+    if (strVipBump) {
+      try {
+        console.log(`STR VIP Half Day cross-sell: tagging ${email}`);
+        await addToKit(email, firstName, 26631336, 2992478, apiSecret, phone);
+      } catch (err) {
+        console.error('STR VIP Half Day cross-sell tagging failed:', err);
       }
     }
 

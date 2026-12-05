@@ -187,6 +187,9 @@
 .w2-iph{position:absolute;right:16%;top:10px;width:210px;filter:drop-shadow(0 18px 36px rgba(7,7,7,.25))}
 @media(max-width:900px){.w2-iph{width:150px;right:30%}}
 .w2-screen.s2{right:0;top:140px;height:380px}
+/* 23 Nov 2026 (Juliette): Confessions panel = her photo + two real app screens */
+.w2-screen.cf1{left:42%;top:24px;width:30%;height:440px;z-index:2}.w2-screen.s2{z-index:3}
+@media(max-width:900px){.w2-screen.cf1{height:340px;top:10px}.w2-screen.s2{top:110px;height:290px}}
 .w2-head{text-align:center;margin-bottom:34px}
 .w2-sub{font-family:var(--display);font-weight:700;font-size:1.3rem!important;color:var(--ink)!important;margin:0 0 18px!important;padding-bottom:10px;border-bottom:2px solid var(--gold)}
 .w2-grid{display:grid;gap:26px;margin-top:56px}
@@ -251,10 +254,10 @@ try{if(localStorage.getItem('ffy-consent')==='yes')ffyLoadPixel();}catch(e){}
     <a href="/">Home</a>
     <div class="more-wrap" id="workWrap">
       <a href="/work-with-me" style="font-size:14px;color:var(--cream);font-weight:500;transition:color .2s;text-decoration:none">Work With Me</a><button onclick="document.getElementById('workWrap').classList.toggle('open')" aria-label="Sub-pages" style="background:none;border:none;cursor:pointer;color:var(--cream);padding:0 0 0 5px;display:inline-flex;align-items:center;transition:color .2s"><svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M2 4l4 4 4-4"/></svg></button>
-      <div class="dropdown mega"><style>@media(hover:hover){#workWrap:hover .dropdown{opacity:1;pointer-events:all;transform:none}}#workWrap .dropdown.mega{min-width:0;width:min(780px,92vw);display:grid;grid-template-columns:repeat(3,1fr);gap:0;padding:20px 8px 18px;max-height:none;overflow:visible}#workWrap .mega .mcol{padding:0 14px;border-left:1px solid rgba(255,255,255,.08)}#workWrap .mega .mcol:first-child{border-left:none}#workWrap .mega .mh{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-pale);font-weight:600}#workWrap .mega .ms{font-size:12px;color:var(--cream);opacity:.65;margin:2px 0 10px}#workWrap .mega a{display:block;padding:6px 0;font-size:13.5px;white-space:normal;line-height:1.35}#workWrap .mega a span{opacity:.6;white-space:nowrap}#workWrap .mega a:hover{background:none;color:var(--gold-pale)}#workWrap .mega .mall{grid-column:1/-1;text-align:center;margin-top:12px;padding-top:12px;border-top:1px solid rgba(255,255,255,.08)}#workWrap .mega .mall a{display:inline;color:var(--gold-pale);text-decoration:underline}.mnav3 details{border-bottom:1px solid rgba(255,255,255,.07)}.mnav3 summary{list-style:none;cursor:pointer;padding:13px 28px 13px 44px;font-size:15px;color:var(--cream);display:flex;justify-content:space-between}.mnav3 summary::-webkit-details-marker{display:none}.mnav3 summary small{opacity:.6;font-size:12px;margin-left:6px}.mnav3 summary::after{content:"\25BE";opacity:.7}.mnav3 details[open] summary::after{content:"\25B4"}.mnav3 details a{padding:9px 28px 9px 60px!important;font-size:14px!important;opacity:.85;border-bottom:none!important}</style>
-        <div class="mcol"><div class="mh">Start at home</div><div class="ms">In the app, on your phone</div><a href="/scrumptious-confessions">Scrumptious Confessions</a><a href="/cards">The Cards</a><a href="/touch-map">The Touch Map</a></div>
-        <div class="mcol"><div class="mh">In a group</div><div class="ms">For women, 8 weeks</div><a href="/scrumptious-touch-reset">The Scrumptious Touch Reset</a></div>
-        <div class="mcol"><div class="mh">Private, with me</div><div class="ms">A day or three months, from £1,500</div><a href="/half-day-vip-women">The Half Day, for women</a><a href="/womens-intensive">Women&#39;s VIP Day</a><a href="/mens-intensive">Men&#39;s VIP Day</a><a href="/couples-intensive">Couples VIP Day</a><a href="/the-3-month-intensive">The 3 Month Intensive</a><a href="/the-beginning">The Beginning, for couples</a></div>
+      <div class="dropdown mega"><style>@media(hover:hover){#workWrap:hover .dropdown{opacity:1;pointer-events:all;transform:none}}#workWrap .dropdown.mega{min-width:0;width:min(940px,94vw);display:grid;grid-template-columns:repeat(4,1fr);gap:0;padding:20px 8px 18px;max-height:none;overflow:visible}#workWrap .mega .mcol{padding:0 14px;border-left:1px solid rgba(255,255,255,.08)}#workWrap .mega .mcol:first-child{border-left:none}#workWrap .mega .mh{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-pale);font-weight:600}#workWrap .mega .ms{font-size:12px;color:var(--cream);opacity:.65;margin:2px 0 10px}#workWrap .mega a{display:block;padding:6px 0;font-size:13.5px;white-space:normal;line-height:1.35}#workWrap .mega a span{opacity:.6;white-space:nowrap}#workWrap .mega a:hover{background:none;color:var(--gold-pale)}#workWrap .mega .mall{grid-column:1/-1;text-align:center;margin-top:12px;padding-top:12px;border-top:1px solid rgba(255,255,255,.08)}#workWrap .mega .mall a{display:inline;color:var(--gold-pale);text-decoration:underline}.mnav3 details{border-bottom:1px solid rgba(255,255,255,.07)}.mnav3 summary{list-style:none;cursor:pointer;padding:13px 28px 13px 44px;font-size:15px;color:var(--cream);display:flex;justify-content:space-between}.mnav3 summary::-webkit-details-marker{display:none}.mnav3 summary small{opacity:.6;font-size:12px;margin-left:6px}.mnav3 summary::after{content:"\25BE";opacity:.7}.mnav3 details[open] summary::after{content:"\25B4"}.mnav3 details a{padding:9px 28px 9px 60px!important;font-size:14px!important;opacity:.85;border-bottom:none!important}</style>
+        <div class="mcol"><div class="mh">On your own</div><div class="ms">In the app, on your phone</div><a href="/cards">The Cards</a><a href="/scrumptious-confessions-membership">Scrumptious Confessions</a><a href="/touch-map">The Touch Map</a></div>
+        <div class="mcol"><div class="mh">Group</div><div class="ms">For women in a relationship</div><a href="/scrumptious-touch-reset">The Scrumptious Touch Reset</a></div>
+        <div class="mcol"><div class="mh">One to one</div><div class="ms">Just you, from £2,500</div><a href="/half-day-vip-women">The Half Day, book here</a><a href="/private-with-me">VIP Days, half or full day</a></div><div class="mcol"><div class="mh">Couples</div><div class="ms">The two of you, from £1,111</div><a href="/back-in-touch">Back in Touch, start here</a><a href="/the-beginning">The Beginning, six months</a></div>
         <div class="mall"><a href="/work-with-me">See all the ways to work with me &rarr;</a></div>
       </div>
     </div>
@@ -290,9 +293,9 @@ try{if(localStorage.getItem('ffy-consent')==='yes')ffyLoadPixel();}catch(e){}
   <a href="/">Home</a>
   <a href="/work-with-me" style="font-weight:600;color:var(--gold-pale)">Work With Me</a>
   <div class="mnav3">
-  <details><summary><span>Start at home<small>In the app</small></span></summary><a href="/scrumptious-confessions">Scrumptious Confessions</a><a href="/cards">The Cards</a><a href="/touch-map">The Touch Map</a></details>
-  <details><summary><span>In a group<small>For women, 8 weeks</small></span></summary><a href="/scrumptious-touch-reset">The Scrumptious Touch Reset</a></details>
-  <details><summary><span>Private, with me<small>From £1,500</small></span></summary><a href="/half-day-vip-women">The Half Day, for women</a><a href="/womens-intensive">Women&#39;s VIP Day</a><a href="/mens-intensive">Men&#39;s VIP Day</a><a href="/couples-intensive">Couples VIP Day</a><a href="/the-3-month-intensive">The 3 Month Intensive</a><a href="/the-beginning">The Beginning, for couples</a></details>
+  <details><summary><span>On your own<small>In the app</small></span></summary><a href="/cards">The Cards</a><a href="/scrumptious-confessions-membership">Scrumptious Confessions</a><a href="/touch-map">The Touch Map</a></details>
+  <details><summary><span>Group<small>For women in a relationship</small></span></summary><a href="/scrumptious-touch-reset">The Scrumptious Touch Reset</a></details>
+  <details><summary><span>One to one<small>Just you</small></span></summary><a href="/half-day-vip-women">The Half Day, book here</a><a href="/private-with-me">VIP Days, half or full day</a></details><details><summary><span>Couples<small>The two of you</small></span></summary><a href="/back-in-touch">Back in Touch, start here</a><a href="/the-beginning">The Beginning, six months</a></details>
   </div>
         <a href="/cards">The Cards</a>
   <a href="/shop">Shop</a>
@@ -461,7 +464,7 @@ try{if(localStorage.getItem('ffy-consent')==='yes')ffyLoadPixel();}catch(e){}
 
 /* ladder-first layout, 23 Oct 2026 */
 .wm .ladder{background:var(--cream-2);padding:34px 0 40px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.wm .lad{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.wm .lad{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
 .wm .lt{display:flex;flex-direction:column;gap:4px;padding:20px 18px 22px;text-decoration:none;border-top:4px solid var(--gold);background:var(--cream);transition:transform .2s,box-shadow .2s}
 .wm .lt:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(7,7,7,.12)}
 .wm .lt .ln{font-family:var(--display);font-weight:700;font-size:2rem;line-height:1;color:var(--gold)}
@@ -477,7 +480,7 @@ try{if(localStorage.getItem('ffy-consent')==='yes')ffyLoadPixel();}catch(e){}
 .wm .l-int b,.wm .l-int .lp{color:#fff}
 .wm #intensive-wrap .stats{margin-top:0}
 @media(max-width:1000px){.wm .lad{grid-template-columns:repeat(2,1fr)}.wm .l-int{grid-column:1 / -1}}
-@media(max-width:560px){.wm .lad{grid-template-columns:1fr}}
+@media(max-width:560px){.wm .lad{grid-template-columns:1fr}.wm #a-day .w2-grid,.wm #couples .w2-grid{grid-template-columns:1fr!important}}
 
 /* readable labels on dark green, 23 Oct 2026 */
 .wm .feature .kick,.wm .teal .kick,.wm .bw-teal .kick,.wm .bw-black .kick,.wm .vip .kick{color:#fefcfa!important;font-size:13px;opacity:1}
@@ -509,7 +512,7 @@ try{if(localStorage.getItem('ffy-consent')==='yes')ffyLoadPixel();}catch(e){}
 @media(max-width:900px){.wm .cards.three-c{grid-template-columns:1fr}.wm .appstrip{grid-template-columns:1fr}.wm .appstrip .as-screen{display:none}}
 /* photo ladder tiles, 23 Oct 2026 */
 .wm .ladder{background:#fefcfa!important;padding:56px 0 30px!important;border:none!important}
-.wm .ladder .in::before{content:"Three ways in. Start wherever you are.";display:block;text-align:center;font-family:var(--display);font-weight:700;color:var(--ink);font-size:clamp(1.6rem,3.4vw,2.4rem);margin-bottom:28px;letter-spacing:-.02em}
+.wm .ladder .in::before{content:"Four ways in. Start wherever you are.";display:block;text-align:center;font-family:var(--display);font-weight:700;color:var(--ink);font-size:clamp(1.6rem,3.4vw,2.4rem);margin-bottom:28px;letter-spacing:-.02em}
 .wm .lad{gap:14px!important}
 .wm .lt{position:relative!important;display:block!important;min-height:380px;padding:0!important;border:none!important;overflow:hidden;background:#070707!important;border-radius:2px}
 .wm .lt img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s}
@@ -533,7 +536,7 @@ try{if(localStorage.getItem('ffy-consent')==='yes')ffyLoadPixel();}catch(e){}
   <div>
     <p class="kick">Work with Juliette</p>
     <h1>There's a way in, <em>wherever you are.</em></h1>
-    <p class="lede">Start at home, in the app on your phone. Join a small group of women. Or work with me privately, for a day or for three months.</p>
+    <p class="lede">Four ways in: on your own in my app, in my group for women, one to one with me, or as a couple.</p>
     <div class="btns">
       <a href="#ladder" class="btn">Find your way in &darr;</a>
       <a href="/touch-reset-quiz" class="btn line">Take the free quiz</a>
@@ -541,48 +544,58 @@ try{if(localStorage.getItem('ffy-consent')==='yes')ffyLoadPixel();}catch(e){}
   </div>
   <figure class="fig">
     <img src="media/6a16ee11f58810f313975ace.jpeg" alt="Juliette Karaman looking down, her hand at her chin, in a garden" style="object-position:center 35%">
-    <figcaption class="tag"><small>Three ways in</small>At home, in a group, or private with me</figcaption>
+    <figcaption class="tag"><small>Four ways in</small>On your own, group, one to one, couples</figcaption>
   </figure>
 </section>
 
 <section class="ladder" id="ladder">
   <div class="in">
     <div class="lad">
-      <a href="#on-your-own" class="lt"><img src="cards-in-hands.jpg" alt="" loading="lazy" style="object-position:30% center"><span class="lt-in"><span class="ln">01</span><span class="lk">Start at home</span><b>Scrumptious Confessions, the Cards, the Touch Map</b><span class="lw">In your own time, on your phone.</span><span class="lp">From £55</span></span></a>
-      <a href="#a-group" class="lt"><img src="media/activation/hero-orange-leaves.jpg" alt="" loading="lazy" style="object-position:center 40%"><span class="lt-in"><span class="ln">02</span><span class="lk">In a group</span><b>The Scrumptious Touch Reset</b><span class="lw">8 weeks, for women.</span><span class="lp">Waitlist</span></span></a>
-      <a href="#a-day" class="lt"><img src="media/juliette-brick-wall-cream-blazer.jpg" alt="Juliette laughing against a brick wall in a cream blazer" loading="lazy" style="object-position:center 12%"><span class="lt-in"><span class="ln">03</span><span class="lk">Private, with me</span><b>A day, or three months</b><span class="lw">Just you, or the two of you.</span><span class="lp">From £1,500</span></span></a>
+      <a href="#on-your-own" class="lt"><img src="media/cards-app-kingsx-life.jpg" alt="Juliette holding her phone with the FFY app open" loading="lazy" style="object-position:center 40%"><span class="lt-in"><span class="ln">01</span><span class="lk">On your own</span><b>In the app, on your phone</b><span class="lw">The Cards, Scrumptious Confessions and the Touch Map.</span><span class="lp">From £55</span></span></a>
+      <a href="#a-group" class="lt"><img src="media/activation/hero-orange-leaves.jpg" alt="" loading="lazy" style="object-position:center 40%"><span class="lt-in"><span class="ln">02</span><span class="lk">Group</span><b>The Scrumptious Touch Reset</b><span class="lw">For women in a relationship.</span><span class="lp">Waitlist</span></span></a>
+      <a href="#one-to-one" class="lt"><img src="media/juliette-brick-wall-cream-blazer.jpg" alt="Juliette laughing against a brick wall in a cream blazer" loading="lazy" style="object-position:center 12%"><span class="lt-in"><span class="ln">03</span><span class="lk">One to one</span><b>A half day or a full day</b><span class="lw">Just you.</span><span class="lp">From £2,500</span></span></a>
+      <a href="#couples" class="lt"><img src="media/activation/alex-juliette-field.jpg" alt="Juliette and Alex holding hands in a field" loading="lazy" style="object-position:center 35%"><span class="lt-in"><span class="ln">04</span><span class="lk">Couples</span><b>Back in Touch, then six months</b><span class="lw">The two of you.</span><span class="lp">From £1,111</span></span></a>
     </div>
     <p style="text-align:center;margin-top:22px;font-size:15px">Not sure where to start? <a href="/touch-reset-quiz" style="text-decoration:underline;font-weight:600;color:var(--ink)">Take the free two-minute quiz &rarr;</a></p>
   </div>
 </section>
 
 <section class="w2 w2-white" id="on-your-own">
-  <div class="w2-in w2-split rev">
+  <div class="w2-in">
+    <div class="w2-head">
+      <p class="w2-kick">01 · On your own, in the app</p>
+      <h2>Begin today, <em>at home.</em></h2>
+      <p style="max-width:640px;margin:0 auto">Start with the Cards, join Scrumptious Confessions, or find your own Touch Map. All three live in my app, so you can begin today, at home, on your own or with your partner.</p>
+    </div>
+    <div class="w2-grid g3" style="margin-top:0">
+      <a href="/cards" class="w2-card"><div class="w2-im"><img src="cards-in-hands.jpg" alt="" loading="lazy"></div><div class="w2-bd"><p class="w2-meta">In the app · The full set</p><h3>The Intimacy and Communication Cards</h3><p class="w2-pr">£55</p><p>One prompt at a time. For couples, friends and family.</p><span class="w2-go">See the Cards →</span></div></a>
+      <a href="/scrumptious-confessions-membership" class="w2-card"><div class="w2-im w2-dark"><img src="media/confessions/phone-mondays.webp" alt="The Scrumptious Confessions app" loading="lazy" style="object-fit:cover;object-position:center 100%;background:#0D3535"></div><div class="w2-bd"><p class="w2-meta">The membership · Women and men</p><h3>Scrumptious Confessions</h3><p class="w2-pr">£111 a month</p><p>7 days free, and the Holiday Survival Kit (normally £17) is yours to keep. Then £111 a month. Stop any time.</p><span class="w2-go">See inside →</span></div></a>
+      <a href="/touch-map" class="w2-card"><div class="w2-im"><img src="media/tm-og.jpg" alt="The Touch Map" loading="lazy"></div><div class="w2-bd"><p class="w2-meta">In the app · On your own or the two of you</p><h3>The Touch Map</h3><p class="w2-pr">£197</p><p>Your Pleasure Language, then touch dates built for you, again and again. Yours for life.</p><span class="w2-go">See the Touch Map →</span></div></a>
+    </div>
+  </div>
+  <div class="w2-in w2-split rev" style="margin-top:88px">
     <div class="w2-tx">
-      <p class="w2-kick">01 · Start at home, in the app</p>
+      <p class="w2-kick">Scrumptious Confessions · The membership</p>
       <h2>One membership, <em>with everything in it.</em></h2>
-      <p>Scrumptious Confessions. A confession in my voice every Monday. Your questions answered every week, with no name on them. A private channel where no one can see who else is in it. Touch Base every day, and a library of every answer, essay and podcast episode.</p>
-      <p>The longer you stay, the more opens up:</p>
+      <p>Scrumptious Confessions. A confession in my voice every Monday. Your questions answered anonymously every Thursday, on a wall everyone can see. Touch Base every day, and a library of short answer cards in my own words.</p>
+      <p>Every month you pay, programmes open, and they are yours to keep.</p>
       <ul class="w2-list">
-        <li>Month 1: Holiday Survival Kit and Quiet Isn't Yes</li>
-        <li>Month 2: 31 Touch Points</li>
-        <li>Month 3: One Touch</li>
-        <li>Month 4: The Sacred No</li>
-        <li>Month 5: The Unspoken Distance</li>
-        <li>Month 6: Communication Reboot Kit</li>
+        <li>Your free week: the Holiday Survival Kit and Quiet Isn't Yes, yours to keep</li>
+        <li>Month 1: The Trace</li>
+        <li>Month 2: When She Stops Reaching, The Fifteen Minutes After, Between Touches</li>
+        <li>Month 3: 31 Touch Points, The Full Stop</li>
+        <li>Month 4: The Three Answers, 31 Days Closer</li>
+        <li>Month 5: The 45-Minute Connection Ritual, Trust &amp; Repair</li>
+        <li>Month 6: The Sacred No</li>
+        <li>Month 7: One Touch</li>
+        <li>Month 8: The Unspoken Distance</li>
+        <li>Month 9: Communication Reboot Kit</li>
       </ul>
     </div>
     <div class="w2-phones">
-      <div class="w2-hand" style="background:#d8dfe1;border-radius:4px" aria-hidden="true"></div>
-      <img class="w2-iph" src="media/app-dark-home-iphone.png" alt="The Feel Fully You app on a phone" loading="lazy">
-      <img class="w2-screen s2" src="media/confessions/app-screen.jpg" alt="Scrumptious Confessions in the app" loading="lazy">
-    </div>
-  </div>
-  <div class="w2-in">
-    <div class="w2-grid g3">
-      <a href="/scrumptious-confessions" class="w2-card"><div class="w2-im"><img src="media/confessions/cover.jpg" alt="Scrumptious Confessions" loading="lazy"></div><div class="w2-bd"><p class="w2-meta">The membership · Women and men</p><h3>Scrumptious Confessions</h3><p class="w2-pr">£111 a month</p><p>Two weeks free from 23 November. No card to start. Stop any time.</p><span class="w2-go">Save my free place →</span></div></a>
-      <a href="/cards" class="w2-card"><div class="w2-im"><img src="cards-in-hands.jpg" alt="" loading="lazy"></div><div class="w2-bd"><p class="w2-meta">In the app · The full set</p><h3>The Intimacy and Communication Cards</h3><p class="w2-pr">£55</p><p>One prompt at a time. For couples, friends and family.</p><span class="w2-go">See the Cards →</span></div></a>
-      <a href="/touch-map" class="w2-card"><div class="w2-im"><img src="media/tm-og.jpg" alt="The Touch Map" loading="lazy"></div><div class="w2-bd"><p class="w2-meta">In the app · On your own or the two of you</p><h3>The Touch Map</h3><p class="w2-pr">£197</p><p>Your Pleasure Language, then touch dates built for you, again and again. Yours for life.</p><span class="w2-go">See the Touch Map →</span></div></a>
+      <img class="w2-hand" src="media/confessions/photos/juliette-boudoir-chin.jpg" alt="Juliette" loading="lazy" style="border-radius:4px;object-position:center 20%">
+      <img class="w2-screen cf1" src="media/confessions/app-tour-poster.jpg" alt="Scrumptious Confessions open on Today in the app" loading="lazy">
+      <img class="w2-screen s2" src="media/confessions/phone-card.webp" alt="A card from Scrumptious Confessions in the app" loading="lazy">
     </div>
   </div>
 </section>
@@ -610,47 +623,48 @@ try{if(localStorage.getItem('ffy-consent')==='yes')ffyLoadPixel();}catch(e){}
   <div class="w2-in w2-split">
     <div class="w2-ph"><img src="media/activation/hero-orange-leaves.jpg" alt="Juliette among green leaves, hand at her cheek" loading="lazy" style="object-position:center 35%"></div>
     <div class="w2-tx">
-      <p class="w2-kick">02 · In a group · Women only</p>
+      <p class="w2-kick">02 · Group · For women in a relationship</p>
       <h2>The Scrumptious Touch Reset</h2>
-      <p>An 8-week accelerator to feel turned on again, in your own body.</p>
-      <p><em>"I just don't feel much. Is this it?"</em> It isn't. Join the waitlist and you'll be the first to hear when it next opens.</p>
+      <p>For women in a long-term relationship where the Touch has gone quiet. 8 modules over 12 weeks, with a live call with me every Sunday.</p>
+      <p><em>"I just don't feel much. Is this it?"</em> It isn't. Join the waitlist and your Private Invite opens straight away.</p>
       <a href="/scrumptious-touch-reset" class="w2-btn">See The Scrumptious Touch Reset</a>
     </div>
   </div>
 </section>
 
-<!-- ============ ONE TO ONE ============ -->
-<section class="w2 w2-white" id="a-day">
+<!-- ============ ONE TO ONE (four doors, 30 Nov 2026) ============ -->
+<section class="w2 w2-white" id="a-day"><span id="one-to-one"></span>
   <div class="w2-in">
     <div class="w2-head">
-      <p class="w2-kick">03 · Private, with me · One day</p>
-      <h2>One day, <em>all of it on you.</em></h2>
-      <p style="margin-top:14px;max-width:60ch">In person near Tunbridge Wells, full VIP days in London, or online.</p>
+      <p class="w2-kick">03 · One to one · Just you</p>
+      <h2>A half day, a full day, <em>or the whole day.</em></h2>
+      <p style="margin:14px auto 0;max-width:60ch">For women and for men, on your own. In person near Tunbridge Wells, full days in London, or online.</p>
     </div>
-    <div class="w2-grid g2">
-      <a href="/half-day-vip-women" class="w2-card"><div class="w2-im"><img src="media/half-day-jp22-working.jpg" alt="" loading="lazy"></div><div class="w2-bd"><p class="w2-meta">For women · 2.5 hours</p><h3>The Half Day</h3><p class="w2-pr">£1,500</p><p>Stillness first, your whole body mapped, then touch that follows your yes.</p><span class="w2-go">See the half day →</span></div></a>
-      <a href="/womens-intensive" class="w2-card"><div class="w2-im"><img src="vip-dl-40.jpg" alt="" loading="lazy"></div><div class="w2-bd"><p class="w2-meta">For women · Full day</p><h3>Women's VIP Day</h3><p class="w2-pr">£3,000</p><p>A day where your body comes first.</p><span class="w2-go">See the women's day →</span></div></a>
-      <a href="/mens-intensive" class="w2-card"><div class="w2-im"><img src="touch-heart-hands-bw.jpg" alt="" loading="lazy"></div><div class="w2-bd"><p class="w2-meta">For men · Half or full day</p><h3>Men's VIP Day</h3><p class="w2-pr">From £1,500</p><p>For the man who leads everywhere else, and freezes when he reaches for her.</p><span class="w2-go">See the men's day →</span></div></a>
-      <a href="/couples-intensive" class="w2-card"><div class="w2-im"><img src="vip-site-05.jpg" alt="" loading="lazy"></div><div class="w2-bd"><p class="w2-meta">For couples · Full day</p><h3>Couples VIP Day</h3><p class="w2-pr">£5,000</p><p>One day for the two of you, to meet each other again in the body.</p><span class="w2-go">See the couples day →</span></div></a>
+    <div class="w2-grid g3" style="grid-template-columns:repeat(auto-fit,minmax(260px,1fr));max-width:1140px;margin-left:auto;margin-right:auto">
+      <a href="/half-day-vip-women" class="w2-card"><div class="w2-im"><img src="half-day-vip-og.jpg" alt="" loading="lazy"></div><div class="w2-bd"><p class="w2-meta">One to one · 3 hours · Start here</p><h3>The Half Day</h3><p class="w2-pr">£2,500</p><p>Three hours, just you and me. Book and pay directly, no application.</p><span class="w2-go">Book your half day here →</span></div></a>
+      <a href="/private-with-me#offer" class="w2-card"><div class="w2-im"><img src="vip-dl-40.jpg" alt="" loading="lazy"></div><div class="w2-bd"><p class="w2-meta">One to one · 5.5 hours</p><h3>The Full Day</h3><p class="w2-pr">£5,000</p><p>Five and a half hours, all of it on you. By application.</p><span class="w2-go">See the full day →</span></div></a>
+      <a href="/surrender-experience" class="w2-card" style="background:#0b0908"><div class="w2-im"><img src="media/surrender/doors.jpg" alt="Carved black doors with two dragons" loading="lazy"></div><div class="w2-bd"><p class="w2-meta" style="color:#c8a15a">One to one · The whole day · Brighton</p><h3 style="color:#efe7da">The Scrumptious Surrender Experience</h3><p class="w2-pr" style="color:#efe7da">£7,500</p><p style="color:#cfc4b2">A hotel by the sea, a private dungeon, dinner to celebrate. One place a month, by application.</p><span class="w2-go" style="color:#c8a15a">Discover the Surrender →</span></div></a>
     </div>
-  </div>
-</section>
-
-<!-- ============ THREE MONTHS ============ -->
-<section class="w2 w2-blue" id="three-months">
-  <div class="w2-in">
-    <div class="w2-head">
-      <p class="w2-kick">03 · Private, with me · Three months</p>
-      <h2>Three months, <em>the deepest way in.</em></h2>
-    </div>
-    <div class="w2-grid g2" style="margin-top:0">
-      <a href="/the-3-month-intensive" class="w2-card" id="intensive"><div class="w2-im"><img src="media/juliette-brick-wall-cream-blazer.jpg" alt="Juliette laughing against a brick wall in a cream blazer" loading="lazy" style="object-position:center 12%"></div><div class="w2-bd"><p class="w2-meta">For women or men · 3 months</p><h3>The 3 Month Intensive</h3><p class="w2-pr">£5,000</p><p>Three months, just you and me, with a half-day VIP intensive where we map your whole body.</p><span class="w2-go">See the 3 Month Intensive →</span></div></a>
-      <a href="/the-beginning" class="w2-card" id="the-beginning"><div class="w2-im w2-dark"><img src="media/698afbc0a41b876eb63dd582.jpg" alt="" loading="lazy" style="object-fit:contain"></div><div class="w2-bd"><p class="w2-meta">For couples · 3 months</p><h3>The Beginning</h3><p class="w2-pr">£8,997</p><p>The ultimate Touch Reset, for couples. Where you start again when touch has gone quiet between you.</p><span class="w2-go">See The Beginning →</span></div></a>
-    </div>
-    <p class="w2-sub" style="margin-top:56px">Where I work</p>
+    <div style="height:56px"></div><p class="w2-sub">Where I work</p>
     <p style="max-width:62ch;line-height:1.7">In person near Tunbridge Wells, full VIP days in London, or online. <a href="/intimacy-coach-tunbridge-wells" style="text-decoration:underline">Intimacy coach near Tunbridge Wells</a> · <a href="/couples-intimacy-coaching-tunbridge-wells" style="text-decoration:underline">Couples near Tunbridge Wells</a> · <a href="/intimacy-coach-london" style="text-decoration:underline">Intimacy coach in London</a> · <a href="/half-day-vip-women" style="text-decoration:underline">The half day for women</a> · <a href="/menopause-libido-help" style="text-decoration:underline">Menopause and your libido</a> · <a href="/relationship-coach-uk" style="text-decoration:underline">Relationship coaching</a></p>
   </div>
 </section>
+
+<!-- ============ COUPLES ============ -->
+<section class="w2 w2-blue" id="couples">
+  <div class="w2-in">
+    <div class="w2-head">
+      <p class="w2-kick">04 · Couples · The two of you</p>
+      <h2>Start with Back in Touch, <em>then six months.</em></h2>
+      <p style="margin:14px auto 0;max-width:60ch">Book Back in Touch directly. The full £1,111 comes off any couples work after.</p>
+    </div>
+    <div class="w2-grid g3" style="grid-template-columns:repeat(2,1fr);max-width:760px;margin-left:auto;margin-right:auto">
+      <a href="/back-in-touch" class="w2-card"><div class="w2-im"><img src="media/bit/couple-bw-embrace.jpg" alt="" loading="lazy" style="object-position:62% 40%"></div><div class="w2-bd"><p class="w2-meta">For couples · Start here</p><h3>Back in Touch</h3><p class="w2-pr">£1,111</p><p>About two hours with me, online. I show you what's really happening between you, and what it will take. The full £1,111 comes off any couples work after.</p><span class="w2-go">See Back in Touch →</span></div></a>
+      <a href="/the-beginning" class="w2-card"><div class="w2-im w2-dark"><img src="media/698afbc0a41b876eb63dd582.jpg" alt="" loading="lazy" style="object-fit:contain"></div><div class="w2-bd"><p class="w2-meta">For couples · 6 months</p><h3>The Beginning</h3><p class="w2-pr">£15,000</p><p>The ultimate Touch Reset, for couples. Six months with me, after Back in Touch. The couples VIP day is for couples who have done The Beginning.</p><span class="w2-go">See The Beginning →</span></div></a>
+    </div>
+  </div>
+</section>
+<span id="three-months"></span><span id="the-beginning"></span>
 
 </main>
 
@@ -744,7 +758,7 @@ try{if(localStorage.getItem('ffy-consent')==='yes')ffyLoadPixel();}catch(e){}
 <footer>
   <div style="margin-bottom:10px;font-family:'Poppins',sans-serif;font-weight:700;color:var(--gold-pale);letter-spacing:-.01em">Feel Fully You</div>
   <div><a href="mailto:support@feelfullyyou.com">support@feelfullyyou.com</a></div>
-<nav class="ffy-where" aria-label="Where I work" style="display:block!important;max-width:1140px;margin:14px auto 0;font-size:12px;line-height:1.9;opacity:.85;text-align:center;color:inherit">Where I work: <a href="/intimacy-coach-tunbridge-wells" style="color:inherit">Intimacy coach near Tunbridge Wells</a> · <a href="/couples-intimacy-coaching-tunbridge-wells" style="color:inherit">Couples near Tunbridge Wells</a> · <a href="/intimacy-coach-london" style="color:inherit">Intimacy coach in London</a> · <a href="/relationship-coach-uk" style="color:inherit">Relationship coaching</a> · <a href="/couples-intensive" style="color:inherit">Couples VIP day</a> · <a href="/half-day-vip-women" style="color:inherit">The half day for women</a> · <a href="/menopause-libido-help" style="color:inherit">Menopause and your libido</a></nav>
+<nav class="ffy-where" aria-label="Where I work" style="display:block!important;max-width:1140px;margin:14px auto 0;font-size:12px;line-height:1.9;opacity:.85;text-align:center;color:inherit">Where I work: <a href="/intimacy-coach-tunbridge-wells" style="color:inherit">Intimacy coach near Tunbridge Wells</a> · <a href="/couples-intimacy-coaching-tunbridge-wells" style="color:inherit">Couples near Tunbridge Wells</a> · <a href="/intimacy-coach-london" style="color:inherit">Intimacy coach in London</a> · <a href="/relationship-coach-uk" style="color:inherit">Relationship coaching</a> · <a href="/private-with-me" style="color:inherit">VIP days, for you or the two of you</a> · <a href="/menopause-libido-help" style="color:inherit">Menopause and your libido</a></nav>
 </footer>
 
 <script>
