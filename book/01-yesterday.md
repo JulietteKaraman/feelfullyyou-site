@@ -92,6 +92,8 @@ I did not set out to be a Touch expert. I set out, at about four years old, to m
 
 I was a little girl in Holland, and I could feel the tension between the adults before anyone said a word. So I made my grandmother a drawing. I handed it over, and I watched the whole room lift.
 
+<div class="photo narrow"><img src="img/little.jpg"><p class="cap">Me, the little one.</p></div>
+
 That is the first thing I ever learned about Touch, though I would not have called it that for fifty years. If I gave something, the room got lighter. If the room got lighter, I was safe.
 
 ### Seven
