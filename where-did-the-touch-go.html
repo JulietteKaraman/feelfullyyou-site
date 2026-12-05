@@ -589,6 +589,73 @@ try{if(localStorage.getItem('ffy-consent')==='yes')ffyLoadPixel();}catch(e){}
 <script src="/cookie-consent.js" defer></script>
 <!-- End Meta Pixel Code -->
 <style>/* more-groups */.dropdown.more-g{min-width:290px;padding:6px 0 8px}.more-g .mg-h,.mobile-nav .mg-h{display:block;padding:14px 18px 4px;font-size:10.5px!important;letter-spacing:.18em;text-transform:uppercase;color:#ddc98e!important;font-weight:600;font-family:inherit}.more-g .mg-h:first-child{padding-top:8px}.more-g .mg-sep,.mobile-nav .mg-sep{display:block;height:1px;margin:8px 18px;background:rgba(255,255,255,.12)}.mobile-nav .mg-h{padding:18px 28px 4px}</style>
+<style>
+/* quiz look, 5 Dec 2026 */
+main.wq{position:relative;font-family:Poppins,sans-serif;color:#070707;padding:96px 18px 40px;background:#070707}
+.wq-bg{position:fixed;inset:0;z-index:0;background:#111 url('/touch-reset-quiz-bw.jpg') center/cover}
+.wq-bg::after{content:"";position:absolute;inset:0;background:rgba(0,0,0,.5)}
+.wq-wrap{position:relative;z-index:1;max-width:540px;margin:0 auto 34px}
+.wq-wide{max-width:900px}
+.wq-card{background:#fefcfa;border-radius:26px;overflow:hidden;box-shadow:0 40px 90px rgba(0,0,0,.5)}
+.wq-pad{padding:34px 34px 36px}
+.wq-center{text-align:center}
+.wq-cover{background:#0d0d0d;padding:28px 0 0;display:flex;justify-content:center}
+.wq-cover img{width:58%;display:block;box-shadow:0 20px 40px rgba(0,0,0,.6);border-radius:3px 3px 0 0}
+.wq-in{padding:26px 30px 34px;text-align:center}
+.wq-eye{font-size:12px!important;letter-spacing:.26em;text-transform:uppercase;color:#a88538;font-weight:600;margin:0 0 8px!important}
+.wq-h1,.wq-h2{font-family:Poppins,sans-serif;color:#0d3535;font-weight:600;line-height:1.04;margin:6px 0 14px}
+.wq-h1{font-size:2.5rem}.wq-h2{font-size:1.85rem}
+.wq-h1 em,.wq-h2 em{display:block;color:#a88538;font-style:italic;font-weight:600}
+.wq p{font-size:1rem;line-height:1.6;margin:0 0 14px}
+.wq-lede{font-size:1.06rem!important;max-width:30ch;margin:0 auto 20px!important}
+.wq-aud{display:flex;align-items:center;gap:12px;border:1.5px solid #ddc98e;border-radius:40px;padding:8px 18px 8px 8px;max-width:340px;margin:0 auto;background:#f7f2e8}
+.wq-play{width:40px;height:40px;border-radius:50%;border:none;background:#ddc98e;color:#070707;font-size:14px;cursor:pointer;flex-shrink:0}
+.wq-aud span{flex:1;text-align:left;font-size:.98rem}
+.wq-aud small{font-size:.85rem;color:#6b625a}
+.wq-speed{display:flex;gap:8px;justify-content:center;margin:10px 0 6px}
+.wq-speed button{font-family:Poppins,sans-serif;font-size:.8rem;border:1px solid #d9cfbd;background:#fff;border-radius:20px;padding:3px 12px;cursor:pointer}
+.wq-speed button.on{background:#0d3535;color:#fff;border-color:#0d3535}
+.wq-hint{font-size:.85rem!important;color:#6b625a;font-style:italic;margin:0 0 20px!important}
+.wq-btn{display:inline-block;background:#0d3535;color:#fff!important;text-decoration:none;font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:.92rem;padding:18px 36px;border-radius:40px;margin-top:8px;transition:transform .2s}
+.wq-btn:hover{transform:translateY(-2px)}
+.wq-small{font-size:.82rem!important;color:#6b625a;margin-top:12px!important}
+.wq-which{margin-top:30px;text-align:center}
+.wq-which p,.wq-onbg{color:#fefcfa;font-size:1.05rem;margin:0 0 14px;text-align:center}
+.wq-which em,.wq-onbg em{color:#ddc98e}
+.wq-opts{display:grid;grid-template-columns:1fr 1fr;gap:10px;text-align:left}
+.wq-opt{background:rgba(254,252,250,.08);border:1px solid rgba(221,201,142,.4);border-radius:14px;padding:14px;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.wq-opt b{display:block;color:#ddc98e;font-weight:600}
+.wq-opt span{font-size:.86rem;color:rgba(254,252,250,.85);line-height:1.45}
+.wq-pull{font-size:1.15rem!important;color:#0d3535;font-weight:500;margin:20px 0!important}
+.wq-pull em{color:#a88538}
+.wq-list{display:grid;gap:10px;margin-top:6px}
+.wq-list div{border:1px solid #e6dcc6;border-radius:12px;padding:12px 16px;background:#faf6ee}
+.wq-list b{display:block;color:#0d3535;font-weight:600;font-size:.98rem}
+.wq-list span{font-size:.9rem;color:#3d332c;line-height:1.5}
+.wq-peek{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.wq-peek figure{margin:0;text-align:center}
+.wq-peek img{width:100%;border-radius:16px;display:block;box-shadow:0 20px 50px rgba(0,0,0,.5)}
+.wq-peek figcaption{color:#ddc98e;font-size:.88rem;margin-top:8px}
+.wq-quote{font-size:1.3rem!important;font-style:italic;color:#0d3535;line-height:1.4!important}
+.wq-sa{width:110px;height:130px;object-fit:cover;border-radius:60px;border:2px solid #ddc98e;margin:6px auto 0;display:block}
+.wq-who{margin-top:10px!important}
+.wq-me{width:100%;display:block;height:auto}
+.wq-press{font-size:.88rem!important;color:#99680c;font-style:italic}
+.wq details{border-top:1px solid #e6dcc6;padding:14px 0}
+.wq details:last-child{border-bottom:1px solid #e6dcc6}
+.wq summary{cursor:pointer;font-weight:600;color:#0d3535;list-style:none}
+.wq summary::-webkit-details-marker{display:none}
+.wq summary::after{content:"+";float:right;color:#a88538;font-weight:600}
+.wq details[open] summary::after{content:"\2013"}
+.wq details p{margin:10px 0 0!important;font-size:.95rem!important}
+.wq details a{color:#0d3535;text-decoration:underline}
+.sticky{font-family:Poppins,sans-serif!important;background:rgba(7,7,7,.92)!important}
+.sticky span,.sticky b{font-family:Poppins,sans-serif!important;color:#fefcfa!important;font-weight:500}
+.sticky a{font-family:Poppins,sans-serif!important;border-radius:40px!important;background:#ddc98e!important;color:#0d3535!important;font-weight:600!important;letter-spacing:.12em!important}
+@media(max-width:640px){.wq-peek{grid-template-columns:1fr;max-width:340px;margin:0 auto}.wq-h1{font-size:2.15rem}.wq-pad{padding:28px 22px 30px}.wq-in{padding:24px 20px 30px}}
+@media(max-width:380px){.wq-opts{grid-template-columns:1fr}}
+</style>
+
 </head>
 <body>
 <!-- Stripe link wired 5 Dec 2026 (plink_1UjOQOCCw18geY1542p3vJlQ). Page is not linked from anywhere yet. -->
@@ -739,147 +806,123 @@ main.ix .bigline,main.ix .bk-quote{max-width:34ch}
 .tp-hero p{max-width:34ch}
 .sa-photo{width:120px;height:150px;object-fit:cover;border-radius:50% / 40%;border:2px solid #A88538;margin:26px auto 0;display:block}
 </style>
-<header class="tp-hero">
-  <div class="tp-hero-in">
-    <div class="tp-copy">
-      <p class="kick">The book that comes after the quiz</p>
-      <h1>Where Did the <em>Touch</em> Go?</h1>
-      <p class="tp-sub">Are you being touched, or are you feeling it?</p>
-      <p>Why you stopped feeling it, and the small, structured way back. Twenty-five thousand words, five audio Touches in my voice, and a first 31 days to follow.</p>
-      <div class="tp-buy">
-        <span class="tp-price">£17</span>
-        <a href="https://buy.stripe.com/cNi8wO21Ja5a3Pv32B0co2I" class="btn">Get the book</a>
+<main class="wq">
+<div class="wq-bg" aria-hidden="true"></div>
+
+<!-- HERO CARD -->
+<section class="wq-wrap wq-first">
+  <div class="wq-card">
+    <div class="wq-cover"><img src="media/where-did-the-touch-go-cover.jpg" alt="Where Did the Touch Go? by Juliette Karaman"></div>
+    <div class="wq-in">
+      <p class="wq-eye">After the quiz · £17</p>
+      <h1 class="wq-h1">Where did<em>the touch go?</em></h1>
+      <p class="wq-lede">Your body gave you an answer in sixteen taps. This is everything it was telling you, and the way back.</p>
+      <div class="wq-aud" data-src="/audio/touch-taster/sensual.m4a">
+        <button class="wq-play" aria-label="Play the Sensual Touch">&#9654;</button>
+        <span>Try one Touch in my voice</span><small>1:40</small>
       </div>
-      <p class="tp-small">Instant digital download · Read on your phone · One payment</p>
-    </div>
-    <div class="tp-visual">
-      <img src="media/where-did-the-touch-go-cover.jpg" alt="Where Did the Touch Go? by Juliette Karaman" class="bk-cover">
+      <div class="wq-speed"><button class="on" data-r="1">1&times;</button><button data-r="1.25">1.25&times;</button><button data-r="1.5">1.5&times;</button></div>
+      <p class="wq-hint">Headphones on, one hand, your own wrist.</p>
+      <a href="https://buy.stripe.com/cNi8wO21Ja5a3Pv32B0co2I" class="wq-btn">Get the book · £17</a>
+      <p class="wq-small">Instant download · 5 audio Touches · your first 31 days</p>
     </div>
   </div>
-</header>
-
-<main class="ix">
-
-<div class="tp-stats">
-  <div><b>14</b><span>Chapters</span></div>
-  <div><b>23</b><span>Practices to try</span></div>
-  <div><b>5</b><span>Audio Touches in my voice</span></div>
-  <div><b>31</b><span>Days, planned for you</span></div>
-</div>
+  <div class="wq-which">
+    <p>Which one did you get? <em>Your chapter opens first.</em></p>
+    <div class="wq-opts">
+      <div class="wq-opt"><b>The Brace</b><span>Almost nothing arrives. Your jaw sets before contact has even started.</span></div>
+      <div class="wq-opt"><b>The Fade</b><span>It lands at the beginning. Somewhere in the middle, you are gone.</span></div>
+      <div class="wq-opt"><b>The Reach</b><span>You feel it, and cannot ask for what you want.</span></div>
+      <div class="wq-opt"><b>The Melt</b><span>All of it reaches you, and you want more.</span></div>
+    </div>
+  </div>
+</section>
 
 <!-- SOUND FAMILIAR -->
-<section class="sec">
-  <div class="in tight">
-    <p class="kick">Sound familiar?</p>
-    <h2>You love him. Your body goes quiet anyway.</h2>
+<section class="wq-wrap">
+  <div class="wq-card wq-pad">
+    <p class="wq-eye">Sound familiar?</p>
+    <h2 class="wq-h2">You love him.<em>Your body goes quiet anyway.</em></h2>
     <p>He reaches for you and something in you tightens. Or it lands, and halfway through you are somewhere else. Or you feel everything, and cannot find the words to say what you want.</p>
     <p>It is not low desire. For most women it is a body that was never asked.</p>
-    <p class="bigline" style="margin-top:22px">Nobody asked me either. <em>So now I teach people how to ask.</em></p>
-    <div style="margin-top:28px"><a href="https://buy.stripe.com/cNi8wO21Ja5a3Pv32B0co2I" class="btn">Get the book · £17</a></div>
+    <p class="wq-pull">Nobody asked me either. <em>So now I teach people how to ask.</em></p>
+    <a href="https://buy.stripe.com/cNi8wO21Ja5a3Pv32B0co2I" class="wq-btn">Get the book · £17</a>
   </div>
 </section>
 
-<!-- FOUR STATES -->
-<section class="sec tp-blue" id="how">
-  <div class="in">
-    <div class="center"><p class="kick">Where did your Touch go?</p><h2>Four places it goes. One of them is yours.</h2><p style="max-width:56ch;margin:0 auto">The book starts with the one that sounds like you, and tells you which chapter to read first.</p></div>
-    <div class="four">
-      <div class="w"><h3>The Brace</h3><p>Almost nothing arrives. Your jaw sets before contact has even started.</p></div>
-      <div class="w"><h3>The Fade</h3><p>It lands at the beginning. Somewhere in the middle, you are gone.</p></div>
-      <div class="w"><h3>The Reach</h3><p>You feel it, and cannot ask for what you want.</p></div>
-      <div class="w"><h3>The Melt</h3><p>All of it reaches you, and you want more.</p></div>
+<!-- INSIDE -->
+<section class="wq-wrap">
+  <div class="wq-card wq-pad">
+    <p class="wq-eye">What is inside</p>
+    <h2 class="wq-h2">Your body,<em>in fourteen chapters.</em></h2>
+    <div class="wq-list">
+      <div><b>Your Pattern</b><span>Holder, Operator or Wanderer, and what it does to Touch.</span></div>
+      <div><b>Your Pleasure Language</b><span>Energetic, Sensual, Sexual, Kinky or Shapeshifter, with 23 things to try in yours.</span></div>
+      <div><b>Your desire style</b><span>Whether wanting comes first for you, or follows Touch.</span></div>
+      <div><b>The way back</b><span>Touch Base, the three-minute Touch Date, and how to say yes, no or maybe out loud.</span></div>
+      <div><b>The cards</b><span>Twelve "Tell me" prompts for the conversations you have been avoiding.</span></div>
+      <div><b>For him, and the two of you</b><span>A chapter written for the partner, and practices to share when you are ready.</span></div>
+      <div><b>Your first 31 days</b><span>A plan you can start tonight.</span></div>
+      <div><b>Five audio Touches in my voice</b><span>One for each Pleasure Language, so you can hear what it is like to be guided.</span></div>
     </div>
   </div>
 </section>
 
-<!-- WHAT'S INSIDE -->
-<section class="sec">
-  <div class="in tight">
-    <p class="kick">What is inside</p>
-    <h2>Not a theory book. A body-first one.</h2>
-    <ul class="bk-list">
-      <li><b>Your Pattern.</b> Holder, Operator or Wanderer, and what it does to Touch.</li>
-      <li><b>Your Pleasure Language.</b> Energetic, Sensual, Sexual, Kinky or Shapeshifter, with 23 things to try in yours.</li>
-      <li><b>Your desire style.</b> Whether wanting comes first for you, or follows Touch.</li>
-      <li><b>The way back.</b> Touch Base, the three-minute Touch Date, and how to say yes, no or maybe out loud.</li>
-      <li><b>The cards.</b> Twelve "Tell me" prompts for the conversations you have been avoiding.</li>
-      <li><b>For him, and the two of you.</b> A chapter written for the partner, and practices to share when you are ready.</li>
-      <li><b>Your first 31 days.</b> A plan you can start tonight.</li>
-      <li><b>Five audio Touches in my voice.</b> One for each Pleasure Language, so you can hear what it is like to be guided.</li>
-    </ul>
-  </div>
-</section>
-
-<!-- PEEK INSIDE -->
-<section class="sec">
-  <div class="in center">
-    <p class="kick">A look inside</p>
-    <h2>It reads the way it feels.</h2>
-    <p style="margin:0 auto">Slow, warm and easy on the eye. Short pages, big type, and a chapter for exactly where you are.</p>
-    <div class="peek">
-      <figure><img src="media/wdtg-peek-cards.jpg" alt="Which one is you? page" loading="lazy"><figcaption>Which one is you?</figcaption></figure>
-      <figure><img src="media/wdtg-peek-opener.jpg" alt="Chapter 2 opener, The Brace" loading="lazy"><figcaption>Your chapter opens here</figcaption></figure>
-      <figure><img src="media/wdtg-peek-slow.jpg" alt="Go slowly page" loading="lazy"><figcaption>Go slowly</figcaption></figure>
-    </div>
-  </div>
-</section>
-
-<!-- HEAR ME -->
-<section class="sec cream2">
-  <div class="in tight center">
-    <p class="kick">Try one first</p>
-    <h2>Hear what it sounds like.</h2>
-    <p>This is the Sensual Touch, one minute forty. Headphones on, one hand, your own wrist.</p>
-    <audio class="bk-aud" controls preload="none" src="/audio/touch-taster/sensual.m4a"></audio>
-    <p class="tp-small" style="margin-top:14px">The book gives you all five, one for each Pleasure Language.</p>
+<!-- PEEK -->
+<section class="wq-wrap wq-wide">
+  <p class="wq-onbg">A look inside. <em>Short pages, big type, slow and warm.</em></p>
+  <div class="wq-peek">
+    <figure><img src="media/wdtg-peek-cards.jpg" alt="Which one is you? page" loading="lazy"><figcaption>Which one is you?</figcaption></figure>
+    <figure><img src="media/wdtg-peek-opener.jpg" alt="Chapter 2 opener, The Brace" loading="lazy"><figcaption>Your chapter opens here</figcaption></figure>
+    <figure><img src="media/wdtg-peek-slow.jpg" alt="Go slowly page" loading="lazy"><figcaption>Go slowly</figcaption></figure>
   </div>
 </section>
 
 <!-- FOREWORD -->
-<section class="sec">
-  <div class="in tight center">
-    <p class="kick">From the foreword</p>
-    <p class="bk-quote">&ldquo;Read this. It&rsquo;s going to crack the code to what&rsquo;s been keeping you locked up.&rdquo;</p>
-    <img src="media/sue-ann-maccara.jpg" alt="Sue-Ann MacCara" class="sa-photo" loading="lazy">
-    <p style="margin:14px auto 0"><b>Sue-Ann MacCara</b><br>Master coach and trainer</p>
-    <div style="margin-top:26px"><a href="https://buy.stripe.com/cNi8wO21Ja5a3Pv32B0co2I" class="btn">Get the book · £17</a></div>
+<section class="wq-wrap">
+  <div class="wq-card wq-pad wq-center">
+    <p class="wq-eye">From the foreword</p>
+    <p class="wq-quote">&ldquo;Read this. It&rsquo;s going to crack the code to what&rsquo;s been keeping you locked up.&rdquo;</p>
+    <img src="media/sue-ann-maccara.jpg" alt="Sue-Ann MacCara" class="wq-sa" loading="lazy">
+    <p class="wq-who"><b>Sue-Ann MacCara</b><br>Master coach and trainer</p>
+    <a href="https://buy.stripe.com/cNi8wO21Ja5a3Pv32B0co2I" class="wq-btn">Get the book · £17</a>
   </div>
 </section>
 
 <!-- ME -->
-<section class="sec cream2">
-  <div class="in split rev">
-    <div>
-      <p class="kick">Who I am</p>
-      <h2>I&rsquo;m Juliette, intimacy and touch expert.</h2>
+<section class="wq-wrap">
+  <div class="wq-card">
+    <img src="media/31dc-juliette-kingsx.jpg" alt="Juliette Karaman" class="wq-me" loading="lazy">
+    <div class="wq-pad">
+      <p class="wq-eye">Who I am</p>
+      <h2 class="wq-h2">I&rsquo;m Juliette,<em>intimacy and touch expert.</em></h2>
       <p>For years I helped people through the hardest things Touch can hold, from first dates to deathbeds. This book is everything I have learned, in the order I would teach it to you.</p>
-      <p class="tp-press">As seen on ITV, and in Forbes, The Times, Marie Claire, the Telegraph and Newsweek</p>
+      <p class="wq-press">As seen on ITV, and in Forbes, The Times, Marie Claire, the Telegraph and Newsweek</p>
     </div>
-    <div class="ph"><figure class="fig"><img src="media/31dc-juliette-kingsx.jpg" alt="Juliette Karaman" loading="lazy"><figcaption class="tag"><small>Juliette Karaman</small>Intimacy and touch expert</figcaption></figure></div>
+    <img src="media/wdtg-women-circle.jpg" alt="Juliette reading to a circle of women at a live women's retreat" class="wq-me" loading="lazy">
   </div>
-  <div class="in" style="margin-top:36px"><figure class="fig" style="margin:0 auto;max-width:900px"><img src="media/wdtg-women-circle.jpg" alt="Juliette reading to a circle of women at a live women's retreat" loading="lazy" style="width:100%;height:auto;display:block"><figcaption class="tag"><small>The women I work with</small>Reading to a circle at a live retreat</figcaption></figure></div>
 </section>
 
 <!-- FAQ -->
-<section class="sec tp-faq">
-  <div class="tight">
-    <p class="kick">Questions</p>
+<section class="wq-wrap">
+  <div class="wq-card wq-pad">
+    <p class="wq-eye">Questions</p>
     <details><summary>Do I need a partner?</summary><p>No. The first half is for you on your own. The partner practices wait until you are ready.</p></details>
+    <details><summary>Is it only for women?</summary><p>No. Men read it too. There is a chapter written for the partner, and practices for the two of you when you are both ready.</p></details>
     <details><summary>How do I get it?</summary><p>A download link arrives as soon as you pay, and in your email. It opens on your phone, tablet or laptop.</p></details>
     <details><summary>Does it include difficult material?</summary><p>Yes. My own story includes sexual abuse and loss. It is told plainly, mainly in Chapters 9 and 10, and you can read the book in any order.</p></details>
     <details><summary>I took the quiz. Where do I start?</summary><p>Your quiz result tells you which of the four places you are in. The book opens with the chapter for it.</p></details>
-    <details><summary>What do I do after the book?</summary><p>The book ends with a plan, and an invitation to <a href="/scrumptious-confessions-membership" style="text-decoration:underline">Scrumptious Confessions</a>, my membership, with 7 days free.</p></details>
+    <details><summary>What do I do after the book?</summary><p>The book ends with a plan, and an invitation to <a href="/scrumptious-confessions-membership">Scrumptious Confessions</a>, my membership, with 7 days free.</p></details>
   </div>
 </section>
 
 <!-- CLOSE -->
-<section class="sec tp-blue">
-  <div class="tight center">
-    <p>Are you being touched, or are you feeling it?</p>
-    <p class="bigline" style="margin-top:10px"><em>Start with three minutes, and you will know.</em></p>
-    <p class="tp-price" style="margin:26px 0 6px">£17</p>
-    <p class="tp-small">Instant digital download · One payment</p>
-    <a href="https://buy.stripe.com/cNi8wO21Ja5a3Pv32B0co2I" class="btn" style="margin-top:14px">Get the book · £17</a>
+<section class="wq-wrap wq-last">
+  <div class="wq-card wq-pad wq-center">
+    <h2 class="wq-h2">Are you being touched,<em>or are you feeling it?</em></h2>
+    <p>Start with three minutes, and you will know.</p>
+    <a href="https://buy.stripe.com/cNi8wO21Ja5a3Pv32B0co2I" class="wq-btn">Get the book · £17</a>
+    <p class="wq-small">Instant digital download · One payment</p>
   </div>
 </section>
 
@@ -932,6 +975,14 @@ document.addEventListener('click', function(e){
   else if (h.indexOf('/files/') > -1 || h.indexOf('.pdf') > -1) gtag('event', 'freebie_download', {link_url: h, page_path: location.pathname});
 });
 </script>
+<script>
+(function(){var box=document.querySelector('.wq-aud');if(!box)return;var a=new Audio(box.dataset.src);a.preload='none';var b=box.querySelector('.wq-play');
+b.addEventListener('click',function(){if(a.paused){a.play();b.innerHTML='&#10074;&#10074;'}else{a.pause();b.innerHTML='&#9654;'}});
+a.addEventListener('ended',function(){b.innerHTML='&#9654;'});
+document.querySelectorAll('.wq-speed button').forEach(function(s){s.addEventListener('click',function(){document.querySelectorAll('.wq-speed button').forEach(function(x){x.classList.remove('on')});s.classList.add('on');a.playbackRate=parseFloat(s.dataset.r)})});
+a.addEventListener('play',function(){var on=document.querySelector('.wq-speed button.on');a.playbackRate=parseFloat(on?on.dataset.r:1)});})();
+</script>
+
 <script src="quiz-popup.js" defer></script>
 </body>
 </html>
