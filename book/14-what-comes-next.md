@@ -70,15 +70,15 @@ Warmly,
 
 Juliette
 
-## For my family
+## This is not an ending
 
-Hani, Faisal, Zina and Noor, you are the proudest thing I have ever done. You are kind, responsible, remarkable young adults, and I get to watch you become yourselves.
+This book is a labour of love. It comes from a woman who has walked through grief and hardship, and who has also danced with joy, ecstasy and laughter. Learning to feel all of it is the greatest gift life has given me.
 
-Karim, we raised them together, and we showed them that a marriage can end without bitterness. Thank you.
+The thing I am proudest of will never be in a programme. It is a family that learned to stay a family. Karim and I ended a marriage and kept our friendship, and our four young adults grew up inside that, kind and responsible and clear about what they stand for. Alex, my kingmaker, steadies all of it.
 
-Alex, you ground me. You are my anchor through the ups and downs.
+If anything in these pages helps one person feel a little more able to be touched, the ripple goes further than I will ever see. Your hand on someone's face tonight is part of it.
 
-On my deathbed, I want to be able to say I touched someone's life. I showed a lot. Maybe I was a lot. It was worth it, and you are the reason I already know.
+The journey is yours to walk, to feel, to savour. The world is brighter because you are in it.
 
 ---
 
