@@ -314,7 +314,7 @@ Alex, my fiancé, reached for my waist in the kitchen. I was cooking, in my own 
 
 My body reacted before my mind did. Shoulders up. Breath caught. A tightening low in my belly.
 
-I was still standing there, but I was not there. I was eight.
+I was still standing there, but I was not there. I was six.
 
 Someone in my family had touched me inappropriately, and my body remembered it, in a split second.
 
