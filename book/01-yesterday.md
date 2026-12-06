@@ -104,7 +104,7 @@ She said: "Oh, that's just what men do."
 
 She said it because an uncle had done it to her too, at about the same age. She did not protect me, and she was not being cruel. She handed me the only thing anybody had ever handed her.
 
-My mind filed it away. My body took it in as a rule. This is normal. This is what you put up with. Nothing in my body told me otherwise for a very long time.
+My mind filed it away. My body took it in as a rule. **This is normal. This is what you put up with.** Nothing in my body told me otherwise for a very long time.
 
 ### Fourteen
 

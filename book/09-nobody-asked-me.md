@@ -8,7 +8,7 @@ Before the practices and before the Touch Map, there were the years it took me t
 
 You met the first of it in Chapter 1. My uncle had touched me for years before I found the courage, at seven, to tell my mother. When I did, she said, "Oh, that's just what men do." She said it because the same thing had been done to her.
 
-That sentence went into my body as a rule. This is normal. This is what you put up with. Nobody asked me whether I wanted to be touched, and nobody asked how it had felt. So I spent a long time being touched without feeling it.
+That sentence went into my body as a rule. **This is normal. This is what you put up with.** Nobody asked me whether I wanted to be touched, and nobody asked how it had felt. So I spent a long time being touched without feeling it.
 
 ## The night of the fire
 
