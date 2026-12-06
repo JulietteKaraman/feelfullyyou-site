@@ -110,7 +110,7 @@ My mind filed it away. My body took it in as a rule. **This is normal. This is w
 
 At fourteen, with no licence, I drove my mother to hospital. There was an empty bottle of sleeping pills beside her. They pumped her stomach. When she came round, she only had eyes for her lover. I somehow drove myself home.
 
-I did not call my father until the morning. He was away with family, who were trying to mend things. You will meet the rest of that night in Chapter 9.
+I did not call my father until the morning. He was away with my brother and his wife. You will meet the rest of that night in Chapter 9.
 
 That was the moment I recognised that I needed to take care of a lot of people.
 
