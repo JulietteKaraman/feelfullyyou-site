@@ -98,7 +98,7 @@ That is the first thing I ever learned about Touch, though I would not have call
 
 ### Seven
 
-I was seven when my uncle touched me. I did what a seven-year-old does. I went to my mother.
+It did not start at seven. My uncle had been touching me for years by then. I was seven when I finally found the courage to say that it did not feel right, and I did what a seven-year-old does. I went to my mother.
 
 She said: "Oh, that's just what men do."
 
