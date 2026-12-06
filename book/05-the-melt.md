@@ -20,9 +20,9 @@ What you notice is a ceiling. A sense that depth, sensation, pleasure and aliven
 
 You might feel a little guilty about wanting it. People with a lot to be grateful for often do.
 
-Here is the thing to hold on to. Nothing here needs repair.
+Here is the thing to hold on to. **Nothing here needs repair.**
 
-The question at your end is range.
+**The question at your end is range.**
 
 ## Range
 
@@ -30,7 +30,7 @@ Range is how much you can feel, and how long you can stay inside it.
 
 In Chapter 3 you read about a window, the space your body can stay present and feel inside. Yours is already wide. Range is what happens at its far edge, when something good starts to intensify, and you decide without deciding whether to stay.
 
-Most of us leave right when it gets good. A thought arrives. A joke. A sudden need to check something. Your body steps back from more than it is used to holding.
+**Most of us leave right when it gets good.** A thought arrives. A joke. A sudden need to check something. Your body steps back from more than it is used to holding.
 
 ## Remembering a part I had shut down
 
@@ -38,7 +38,7 @@ I lost half my body weight, twice. Then I took burlesque.
 
 I walked in heels. I swayed my hips. I remembered a part of me I had shut down.
 
-More does not have to be a big gesture. Sometimes it is a hip, moving.
+More does not have to be a big gesture. **Sometimes it is a hip, moving.**
 
 ## Three kinds of more
 
@@ -67,15 +67,15 @@ On Tuesday she answered him in one word.
 
 On Wednesday she flinched when his hand landed on the small of her back at the sink.
 
-Nothing went wrong on Tuesday. Her body was paying for Sunday.
+**Nothing went wrong on Tuesday. Her body was paying for Sunday.**
 
-A body can only hold so much openness at once. Open past the edge of it, even into something good, especially into something good, and it closes to catch up. It goes back and checks the locks.
+**A body can only hold so much openness at once.** Open past the edge of it, even into something good, especially into something good, and it closes to catch up. It goes back and checks the locks.
 
 She was as surprised by the cold as he was. She could not have told him on Sunday night that Tuesday was coming.
 
 ## If you are the one who got Sunday
 
-You will want to chase it. Do not.
+**You will want to chase it. Do not.**
 
 Reaching harder reads as pressure at the moment she has the least to give. Going cold back tells her the door only stays open if she performs. Asking what is wrong, and then asking again when "I'm fine" arrives, adds the pressure of a test to a body already over its limit.
 
@@ -91,7 +91,7 @@ The only real question is whether the door is still open when she does. That par
 
 Here is how to widen your range, and it is small.
 
-Wherever you would normally let go, stay one breath more.
+**Wherever you would normally let go, stay one breath more.**
 
 In a hug, stay past the point where you would normally pat and pull away. Let a goodbye kiss linger. Stay tangled together a moment before you roll apart. One breath is enough.
 
@@ -109,9 +109,9 @@ One woman wrote to me after our sessions, *"A lot more of my feelings about sexu
 
 A hand arrives on the small of your back. You feel the weight of it, and the warmth. It lasts longer than you expected, and you stay. You feel it in your knees.
 
-I am 58. I am post-menopausal, and I have the best intimacy of my life.
+**I am 58. I am post-menopausal, and I have the best intimacy of my life.**
 
-It did not arrive on its own. I put it in the diary, and I set a timer.
+**It did not arrive on its own. I put it in the diary, and I set a timer.**
 
 ## Questions I get asked about The Melt
 

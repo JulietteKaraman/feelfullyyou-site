@@ -8,7 +8,7 @@ The day before she died, my sister looked at me and asked, "Biem, can I go to th
 
 Biem is my nickname. I will tell you why at the end of this book.
 
-Chapter 9 is why I care. This chapter is why I can stay.
+**Chapter 9 is why I care. This chapter is why I can stay.**
 
 ## The first crossing
 
@@ -62,9 +62,9 @@ She held my gaze, and she went.
 
 ## What I took from all three
 
-Here is what I took from all three. At the end, nobody needs fixing. They need a body beside them that is not afraid. The nervous system does not tell one kind of terror from another. It only knows whether there is someone close who can stay.
+Here is what I took from all three. **At the end, nobody needs fixing. They need a body beside them that is not afraid.** The nervous system does not tell one kind of terror from another. It only knows whether there is someone close who can stay.
 
-That is the same thing I offer in a bedroom, when someone braces and says "stay". It is the same thing I offer on a plane, and at a kitchen counter. A tool that cannot hold at the extremes is only theory. Touch Base held at the threshold of death. It will hold in your Tuesday.
+That is the same thing I offer in a bedroom, when someone braces and says "stay". It is the same thing I offer on a plane, and at a kitchen counter. A tool that cannot hold at the extremes is only theory. **Touch Base held at the threshold of death. It will hold in your Tuesday.**
 
 ## What opens when Touch is the door
 
@@ -72,7 +72,7 @@ I used to call myself a Touch expert, and I am. Touch is the door. What happens 
 
 A woman came to me for a half-day private session. At 11:11 she picked up my drum, and spoke a language she has never learned. Later, on my table, her breath stopped. Then her heart. I put my hand on her chest and said, "You can come back now." She came back on one huge breath, and told me she had been lying in a sarcophagus, with gold being poured over her. Not even a week later she texted me: *"Mexico. Tulum. Just happened. And a job offer. All out of the blue."*
 
-I am a conduit. I hold the wire in one hand and yours in the other, and I do not flinch.
+I am a conduit. **I hold the wire in one hand and yours in the other, and I do not flinch.**
 
 ---
 

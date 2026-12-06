@@ -282,7 +282,7 @@ If you picked this chapter, almost nothing is arriving. A hand lands on you and 
 
 I want you to hear something before anything else.
 
-Whatever this is, it is not a verdict on whether you love him.
+**Whatever this is, it is not a verdict on whether you love him.**
 
 ## A whole room, in ten seconds
 
@@ -304,7 +304,7 @@ Then I told them the cameras were rolling. Backs straightened, all at once.
 
 Nobody decided to do any of that. Nobody had time to.
 
-That is the half second. Your thought about the word came later. Your body moved first.
+That is the half second. Your thought about the word came later. **Your body moved first.**
 
 ## The kitchen
 
@@ -332,7 +332,7 @@ Something in my body started to soften its grip. Not all at once. Enough.
 
 Later, when we were both grounded, he said, "Tell me what happened for you there." I could answer from awareness, instead of reaction.
 
-Intimacy wears down in the small moments. The ones where your body says something, and it either gets met, or gets left.
+**Intimacy wears down in the small moments. The ones where your body says something, and it either gets met, or gets left.**
 
 ## What your body is bracing against
 
@@ -344,7 +344,7 @@ When Touch has meant one thing for long enough, the body stops reading the conta
 
 He puts his arms around you meaning I love you.
 
-Your body receives "here we go again."
+**Your body receives "here we go again."**
 
 Both of those are true accounts of the same fifteen seconds.
 
@@ -368,7 +368,7 @@ If that gets missed too, month after month, the body stops spending energy on si
 
 Then there is the quietest one of all.
 
-You said yes when your whole body said not tonight.
+**You said yes when your whole body said not tonight.**
 
 You thought you were being kind. Your body logged something else. It logged, *my no does not count here.* You can override a no a hundred times with good intentions, and the body keeps the count, because keeping the count is its job.
 
@@ -384,17 +384,17 @@ That was the first thing she said on the call, before I had asked a single quest
 
 She had done the books. The date nights. A tantra weekend that made her cry in a good way for about a fortnight. Then her husband reached for her in the kitchen, her shoulders came up around her ears, and she smiled and kept stirring the pan, and thought, *there it is again, the thing that is wrong with me.*
 
-Nothing was wrong with her. Her body was being accurate.
+**Nothing was wrong with her. Her body was being accurate.**
 
 She had been sold spontaneity. Spark, chemistry, it should just flow. So when it went quiet, she assumed the love had gone, because the love was supposed to keep it flowing all on its own.
 
-That story has it backwards. The body does not open on command, and it never did. It opens inside a container it trusts. Clear walls. A way in. A way back. A guarded body does not let go in open space. It lets go inside structure.
+That story has it backwards. **The body does not open on command, and it never did. It opens inside a container it trusts.** Clear walls. A way in. A way back. A guarded body does not let go in open space. It lets go inside structure.
 
 One of my VIP clients came to my house for a day and said something I have not stopped thinking about. "When I'm in your house, or when I'm with you, I try foods that I would never dare try, because I just feel like I can. If I don't like them, I just tell you, and I just don't eat them. Normally, I wouldn't do that."
 
 Food. Nothing to do with Touch. Which is why it is the best proof I have. She was feeling more because she was somewhere she could try a thing, stop it halfway, and nobody would make her finish it.
 
-That is what a container is.
+**That is what a container is.**
 
 ## Two ways desire arrives
 
@@ -430,11 +430,11 @@ You have probably tried all three.
 
 It is smaller, and much less romantic, than anything you have been sold.
 
-You take the destination off the table.
+**You take the destination off the table.**
 
 Out loud, for a fixed length of time, nothing is allowed to lead anywhere. That is the whole instruction.
 
-Once the body stops predicting the arc, a hand goes back to being a hand. It can finally be read on its own terms, instead of on years of forecast.
+**Once the body stops predicting the arc, a hand goes back to being a hand.** It can finally be read on its own terms, instead of on years of forecast.
 
 Here is a way to start. It takes three minutes.
 
@@ -459,9 +459,9 @@ It gets louder before it gets quieter.
 
 A body overridden for a long time, given a real opening, tells you the size of the backlog all at once. You might cry, or go very still, or feel something you had stopped expecting to feel. Nothing has gone wrong when that happens. That is a channel opening after a long time shut.
 
-Then it gets specific. The pulling away stops being one solid wall and starts arriving with information attached. That kind of contact, at that hour, with that behind it. Specific is workable. Specific can be asked about, and asked for differently.
+Then it gets specific. The pulling away stops being one solid wall and starts arriving with information attached. That kind of contact, at that hour, with that behind it. **Specific is workable.** Specific can be asked about, and asked for differently.
 
-Last, it gets neutral. A hand lands on you and it is just a hand.
+**Last, it gets neutral. A hand lands on you and it is just a hand.**
 
 The woman from the call came back to me some weeks into this. The first time her husband reached for her in the kitchen and her body did not brace, she cried. This time it was not the tantra-weekend kind that fades in a fortnight. Something had moved in the part of her that decides.
 
@@ -477,7 +477,7 @@ Here is the part nobody tells you. You already know how to do this. Think of how
 
 The difference is that with her, your own body gets activated first. Her closing touches something in you. The work is to notice your shoulders come up, and to stay anyway.
 
-Your steadiness is the safest thing you have.
+**Your steadiness is the safest thing you have.**
 
 ## Questions I get asked about The Brace
 
@@ -501,7 +501,7 @@ Your body has spent all day being climbed on, fed from and held by someone who c
 
 Your body braced because it learned something true, once, in a particular place, with a particular person or no person at all. It has not yet been told that this kitchen, this man, this moment is different.
 
-It can learn something else.
+**It can learn something else.**
 
 Are you being touched, or are you feeling it? In The Brace, very little is arriving, and that is your starting point, not your verdict.
 
@@ -541,10 +541,10 @@ This is The Fade.
 Nothing has gone wrong, and nothing braces. Touch is still on offer. Your body just does not reach for it any more.
 
 It starts. Your body picks it up.
-Then somewhere in the middle, you are gone.
+**Then somewhere in the middle, you are gone.**
 You come back at the end and realise you missed most of it.
 
-The wanting went quiet before the Touch did. So even when it is right there, there is no pull towards it. Just a flat, polite yes.
+**The wanting went quiet before the Touch did.** So even when it is right there, there is no pull towards it. Just a flat, polite yes.
 
 People read this as not caring. What it usually is, is a body that stopped expecting anything from Touch a long time ago.
 
@@ -568,9 +568,9 @@ You feel the hand land, and register it from a long way off.
 You leave your body during sex and plan tomorrow's list.
 You look relaxed at dinner while something in you stands guard.
 
-That is a body with no spare room, protecting you the only way it knows.
+**That is a body with no spare room, protecting you the only way it knows.**
 
-Desire cannot move into a body that has no room.
+**Desire cannot move into a body that has no room.**
 
 First you make room.
 
@@ -582,7 +582,7 @@ You are asking a body with a slit of a window to throw the doors open. It cannot
 
 ## Love is not desire
 
-Love and desire are not the same thing. Nobody taught you the difference.
+**Love and desire are not the same thing.** Nobody taught you the difference.
 
 You can love someone completely and feel nothing when his hand lands. Desire does not come back by forcing it. It comes back when your body trusts that a Touch can start, and stop, and ask nothing of you.
 
@@ -600,7 +600,7 @@ You start small, and you build, so that you have a win each time. The mind, the 
 
 *Oh. I can do this.*
 
-Three minutes is the right size. It is a win your body can recognise, and the next one builds on it.
+**Three minutes is the right size.** It is a win your body can recognise, and the next one builds on it.
 
 ## Start smaller than you think
 
@@ -620,7 +620,7 @@ When the three minutes are up, stop on purpose, while it still feels safe. Tomor
 **A self-touch date**
 Do Touch Base first. Then rest one hand on your own forearm for three minutes, and notice the same plain facts.
 
-You are widening the window that desire can walk back through. Feeling it can wait.
+**You are widening the window that desire can walk back through.** Feeling it can wait.
 
 ## If it was electric once
 
@@ -632,7 +632,7 @@ So when the storm of the early months settles, and someone is calm, kind and sti
 
 I know this from the inside. For decades I did not understand what my body was holding. After my children were born I could not bring myself to have sex, or it took a great deal to get anywhere near it. I would cry afterwards, and neither of us knew why. My body was running a programme I could not see, and it did not care that Karim was a safe man.
 
-The quiet months can be the first time a body has ever shared a room with someone safe, and had no idea what to do with that. Many of my clients find tolerating safety the hardest thing of all.
+The quiet months can be the first time a body has ever shared a room with someone safe, and had no idea what to do with that. **Many of my clients find tolerating safety the hardest thing of all.**
 
 ## What to expect
 
@@ -642,13 +642,13 @@ Then you start to notice things. A warmth you had stopped checking for. A moment
 
 One woman I worked with could not receive her husband's attention without turning it straight back onto him. After an attunement with me, she was no longer afraid of his attention. She began directing him in ways she had been too shy to ask for.
 
-Her desire came back when the window got wide enough for it to walk through.
+**Her desire came back when the window got wide enough for it to walk through.**
 
 Another woman had not been intimate with anyone for over five years. After one Touch exercise, something flickered back on. She found herself dancing. Humming. Wanting to touch.
 
 ## If you are the one wondering where she went
 
-She ran out of room.
+**She ran out of room.**
 
 Do not ask for more. Ask for three minutes that lead nowhere, and let her have all of it.
 
@@ -672,7 +672,7 @@ Yes. It is so ordinary that it no longer surprises me when a woman tells me. Fee
 
 You already want it.
 
-Staying is the part nobody built.
+**Staying is the part nobody built.**
 
 Are you being touched, or are you feeling it? In The Fade you are being touched, and the feeling comes and goes. Your question is how long you can stay.
 
@@ -711,7 +711,7 @@ By the time you have worked that out, the moment has gone.
 
 So you do the other thing. You reach. You are the one who starts it, nearly every time, and you are tired. You clearly want him. Wanting alone, every single time, has started to feel like a job. The Touch is there if you ask for it. The reaching is not mutual, and some part of you has started keeping score.
 
-You are the one closing the gap. Every time.
+**You are the one closing the gap. Every time.**
 
 ## Touchblind
 
@@ -725,9 +725,9 @@ It usually starts young. A house where feelings got managed rather than met. Whe
 
 None of that is a flaw in you. It is a body doing exactly what it was trained to do.
 
-Touchblind is a symptom, never a fact. It describes what a body did to survive. It says nothing about who you are.
+**Touchblind is a symptom, never a fact.** It describes what a body did to survive. It says nothing about who you are.
 
-Under the blank is a body that still knows exactly what it wants. It stopped being asked.
+**Under the blank is a body that still knows exactly what it wants. It stopped being asked.**
 
 You cannot think your way back to a signal that was trained out of you. You have to go and find it, in the body, where it has been waiting.
 
@@ -739,9 +739,9 @@ You sense what everyone needs before they ask. You say yes at eleven at night be
 
 When giving is your whole way of staying connected, sex turns into one more thing you manage. It joins the list with making his coffee and remembering his mother's birthday. A body that spends all day supplying what is needed has very little left to find its own wanting, because wanting was never the assignment. Keeping the connection steady was.
 
-You do not have low desire.
+**You do not have low desire.**
 
-You have an unpaid receiving account.
+**You have an unpaid receiving account.**
 
 Desire needs somewhere to land. A body that has given for years without letting anything in has nowhere for wanting to arrive.
 
@@ -761,7 +761,7 @@ Over two events, four women came and told me they must be frigid.
 
 One of them was the MC. She was running the evening with a microphone in her hand, and she was good at it. She said it with a camera pointing at her. *I didn't feel anything. I think I must just be frigid.* She had said the same thing to me the time before.
 
-Nobody in either room was frigid. The mistake was mine.
+**Nobody in either room was frigid. The mistake was mine.**
 
 I had asked women to feel something in a room full of strangers. A room full of strangers has no edges, and a body only stops scanning when it can see the edges of the room it is in. Their bodies were doing exactly the right thing. I had handed them an exercise that needs safety, in the one place that could not give it.
 
@@ -773,7 +773,7 @@ In 1998, an Australian urologist called Helen O'Connell published dissection wor
 
 So for decades, women were diagnosed as the faulty part by people who had not yet looked properly. Nobody asked what room she was in, or whether anyone had ever asked her what she wanted.
 
-The wiring was always fine. What went missing was the asking.
+**The wiring was always fine. What went missing was the asking.**
 
 If you try the wrist now and get very little, you are far from alone, and nothing about you is wrong. Your body turned the dial down to look after you. Try it somewhere with edges. A room with the door closed, your back against something solid.
 
@@ -797,7 +797,7 @@ I had no lemon.
 
 I had planned for every preference I could imagine, and I still could not guess hers. You cannot guess. Not when you love someone. Not when you are trying your hardest. Not when you have brought five different f*king milks.
 
-You have to ask.
+**You have to ask.**
 
 ## Four small things to try
 
@@ -808,9 +808,9 @@ Then choose one place on your own skin. Your forearm is a good start. Touch it o
 
 Now touch the same place a second way, firmer, with more decision in your hand. Thirty seconds again.
 
-One of those will have landed more than the other. That is your body answering a question out loud, perhaps for the first time in years.
+One of those will have landed more than the other. **That is your body answering a question out loud, perhaps for the first time in years.**
 
-Try three or four different places. Some will light up. Some won't. You are building the first page of your own map.
+Try three or four different places. Some will light up. Some won't. **You are building the first page of your own map.**
 
 I use Scrumptious Stroking, and my How to Feel Like a Woman Again course, to work with this. It is the hardest and most useful part. A woman finds she feels very little in one part of her body, and a great deal in another. For some women that was triggering.
 
@@ -891,13 +891,13 @@ It does not resolve in one night. Something moves the first time, though: the mu
 
 After weeks of this, you stop performing your pleasure and start reading it. You stop needing someone else to tell you what you like, because you have started asking your own skin, and it has started answering.
 
-Zeinab, in Beirut, told me afterwards, "I'm no longer looking to others for the answers. I now trust myself." Her marriage rekindled. She asks for what she wants now, without fear of being too much.
+Zeinab, in Beirut, told me afterwards, **"I'm no longer looking to others for the answers. I now trust myself."** Her marriage rekindled. She asks for what she wants now, without fear of being too much.
 
 ## Questions I get asked about The Reach
 
 **How do I ask for the Touch I want?**
 
-Adjust it while it is happening, in plain words. *A bit slower. A bit to the left.* Keep adjusting until it is just right. Asking is a skill, and it starts with saying yes out loud when something lands.
+Adjust it while it is happening, in plain words. *A bit slower. A bit to the left.* Keep adjusting until it is just right. **Asking is a skill, and it starts with saying yes out loud when something lands.**
 
 A woman in my room once told her husband exactly what she wanted. A strawberry, fed to her from his mouth. He pulled a face. "Oh no, that's disgusting." A hard no, in front of me.
 
@@ -909,7 +909,7 @@ I start couples with asking for small things outside the bedroom, because once t
 
 **I already know what is wrong and what would help. Why can't I make myself act?**
 
-Knowing was never the missing step. Acting on it means admitting the relationship is not fine as it is. A common cover story is waiting for him to change first. That keeps you in motion without moving, and it keeps the decision in his hands. It was always yours first.
+**Knowing was never the missing step.** Acting on it means admitting the relationship is not fine as it is. A common cover story is waiting for him to change first. That keeps you in motion without moving, and it keeps the decision in his hands. It was always yours first.
 
 I hear this nearly every day. She already knows the fix. She agrees with me. She does not book it. Being afraid makes sense, and it is allowed.
 
@@ -921,9 +921,9 @@ You wanted to say that you miss being close to her. That you would take a hand o
 
 She is not being unfair. For a long time, a hand from you has come with a destination attached. Her body has learned that if she receives it and does not travel there, there will be an atmosphere to manage later. So she stopped receiving.
 
-Do not try to explain the need. Prove the direction.
+**Do not try to explain the need. Prove the direction.**
 
-Reach with nowhere to go, and then actually go nowhere. A hand on her shoulder as you pass behind her. A palm flat between her shoulder blades. Your fingers brushing hers as you hand something over. Then leave, without a hopeful face waiting to see how it landed.
+**Reach with nowhere to go, and then actually go nowhere.** A hand on her shoulder as you pass behind her. A palm flat between her shoulder blades. Your fingers brushing hers as you hand something over. Then leave, without a hopeful face waiting to see how it landed.
 
 Do this for a fortnight before you say a word.
 
@@ -970,9 +970,9 @@ What you notice is a ceiling. A sense that depth, sensation, pleasure and aliven
 
 You might feel a little guilty about wanting it. People with a lot to be grateful for often do.
 
-Here is the thing to hold on to. Nothing here needs repair.
+Here is the thing to hold on to. **Nothing here needs repair.**
 
-The question at your end is range.
+**The question at your end is range.**
 
 ## Range
 
@@ -980,7 +980,7 @@ Range is how much you can feel, and how long you can stay inside it.
 
 In Chapter 3 you read about a window, the space your body can stay present and feel inside. Yours is already wide. Range is what happens at its far edge, when something good starts to intensify, and you decide without deciding whether to stay.
 
-Most of us leave right when it gets good. A thought arrives. A joke. A sudden need to check something. Your body steps back from more than it is used to holding.
+**Most of us leave right when it gets good.** A thought arrives. A joke. A sudden need to check something. Your body steps back from more than it is used to holding.
 
 ## Remembering a part I had shut down
 
@@ -988,7 +988,7 @@ I lost half my body weight, twice. Then I took burlesque.
 
 I walked in heels. I swayed my hips. I remembered a part of me I had shut down.
 
-More does not have to be a big gesture. Sometimes it is a hip, moving.
+More does not have to be a big gesture. **Sometimes it is a hip, moving.**
 
 ## Three kinds of more
 
@@ -1017,15 +1017,15 @@ On Tuesday she answered him in one word.
 
 On Wednesday she flinched when his hand landed on the small of her back at the sink.
 
-Nothing went wrong on Tuesday. Her body was paying for Sunday.
+**Nothing went wrong on Tuesday. Her body was paying for Sunday.**
 
-A body can only hold so much openness at once. Open past the edge of it, even into something good, especially into something good, and it closes to catch up. It goes back and checks the locks.
+**A body can only hold so much openness at once.** Open past the edge of it, even into something good, especially into something good, and it closes to catch up. It goes back and checks the locks.
 
 She was as surprised by the cold as he was. She could not have told him on Sunday night that Tuesday was coming.
 
 ## If you are the one who got Sunday
 
-You will want to chase it. Do not.
+**You will want to chase it. Do not.**
 
 Reaching harder reads as pressure at the moment she has the least to give. Going cold back tells her the door only stays open if she performs. Asking what is wrong, and then asking again when "I'm fine" arrives, adds the pressure of a test to a body already over its limit.
 
@@ -1041,7 +1041,7 @@ The only real question is whether the door is still open when she does. That par
 
 Here is how to widen your range, and it is small.
 
-Wherever you would normally let go, stay one breath more.
+**Wherever you would normally let go, stay one breath more.**
 
 In a hug, stay past the point where you would normally pat and pull away. Let a goodbye kiss linger. Stay tangled together a moment before you roll apart. One breath is enough.
 
@@ -1059,9 +1059,9 @@ One woman wrote to me after our sessions, *"A lot more of my feelings about sexu
 
 A hand arrives on the small of your back. You feel the weight of it, and the warmth. It lasts longer than you expected, and you stay. You feel it in your knees.
 
-I am 58. I am post-menopausal, and I have the best intimacy of my life.
+**I am 58. I am post-menopausal, and I have the best intimacy of my life.**
 
-It did not arrive on its own. I put it in the diary, and I set a timer.
+**It did not arrive on its own. I put it in the diary, and I set a timer.**
 
 ## Questions I get asked about The Melt
 
@@ -1116,7 +1116,7 @@ When a body does not feel safe, it spends its attention outside itself. On the r
 
 Your Pattern is the shape that takes in you.
 
-Everyone runs one of three, underneath everything else. Each is a strategy that worked once and is still running. None of them is a flaw to fix.
+Everyone runs one of three, underneath everything else. Each is a strategy that worked once and is still running. **None of them is a flaw to fix.**
 
 ## Three differences that tell them apart
 
@@ -1170,7 +1170,7 @@ Somewhere back, there may have been a moment when your own wanting changed somet
 
 If reaching for what you wanted met that flicker, and reaching for what someone else wanted met warmth, the safer route got learned fast.
 
-You learned early that being needed was safer than being wanted. So you got fluent in everyone else, and never learned to read yourself.
+**You learned early that being needed was safer than being wanted. So you got fluent in everyone else, and never learned to read yourself.**
 
 Your strength: you love deeply, and you really notice the person you are with.
 
@@ -1198,7 +1198,7 @@ She had gone on and on, the way capable people do, for years, until her body cou
 
 I asked her when she had last done anything with no purpose attached to it. Nothing to fix, nothing to optimise. She could not remember.
 
-The same vigilance that keeps a Holder scanning for what needs doing is the setting her body uses for Touch, for rest, for someone's hand landing on her with nothing attached. You do not run two systems, one for managing everything and one for receiving affection. You run one. Braced.
+The same vigilance that keeps a Holder scanning for what needs doing is the setting her body uses for Touch, for rest, for someone's hand landing on her with nothing attached. You do not run two systems, one for managing everything and one for receiving affection. **You run one. Braced.**
 
 What moved it for her was small enough to feel almost silly. She started standing in front of her own mirror, looking herself in the eyes, and saying it out loud: *"I love you."* Some mornings she wrote it across the glass in lipstick, so it was still there the next time she looked. Almost embarrassing, she told me, the first few times.
 
@@ -1224,7 +1224,7 @@ Lying there, I made one clear decision, from somewhere underneath all the managi
 
 *No. This is not how I die.*
 
-That was when I understood that being needed had never been the same as being felt.
+**That was when I understood that being needed had never been the same as being felt.**
 
 I would love to tell you the lesson stuck.
 
@@ -1240,15 +1240,15 @@ One word. He never asked me to cook a thing.
 
 Strange, I know, for a Touch expert who spends all day teaching people to hear what is actually being asked.
 
-The moving is the tell. Something lands: a mood in the house, a form that needs signing, a silence at dinner that means somebody is upset. Before it has finished landing, you have turned it into a task with a next step.
+**The moving is the tell.** Something lands: a mood in the house, a form that needs signing, a silence at dinner that means somebody is upset. Before it has finished landing, you have turned it into a task with a next step.
 
 I had a list on the fridge in four colours, because two stopped being enough. Nothing got dropped. Everyone told me I was amazing, and I got praised for it the way this culture praises a woman who never seems to need catching. Fixing is the one version of a stress response the world will pay you for. Terry Real calls it an old stress response, promoted. It does not go away. It gets a promotion.
 
-Feeling a thing takes longer than fixing it. Fix it, and you are done by quarter past eight and out the door.
+**Feeling a thing takes longer than fixing it.** Fix it, and you are done by quarter past eight and out the door.
 
 How you will know. You are good in a crisis, and people call you first. When someone asks how you feel, you tell them what you did about it. Pleasure turns into something to do well. Rest does not come easily, and slowing down can feel like the dangerous thing. You have kept going long after your body asked you to stop, more than once.
 
-In bed, the Operator adjusts the angle, changes the pace, checks the time. I see it in men too, constantly: the one who cannot be next to his partner's silence without offering a solution inside the first minute. Same engine, different paint.
+In bed, the Operator adjusts the angle, changes the pace, checks the time. I see it in men too, constantly: the one who cannot be next to his partner's silence without offering a solution inside the first minute. **Same engine, different paint.**
 
 Is that just being organised? I told myself so for eleven years. Organised is a woman who runs three calendars and never misses a pickup. It is also a woman who cannot remember the last time she let something stay unresolved for an hour without reaching for it. Calm does not have to keep moving to prove it is still there.
 
@@ -1264,7 +1264,7 @@ The question to ask: *What can I feel when I do not have to do anything with it?
 
 You want to feel something real. More than you have ever wanted surface-level Touch.
 
-But when Touch, emotion or sensation actually starts to intensify, your attention wanders. Your body stays in the room. You do not.
+But when Touch, emotion or sensation actually starts to intensify, your attention wanders. **Your body stays in the room. You do not.**
 
 From the outside, you can look completely fine. Relaxed, even. From the inside, you are present enough that nobody worries, and gone enough that the intensity cannot quite reach you.
 
@@ -1280,7 +1280,7 @@ Then life happened, and they turned away from each other. The next time, it was 
 
 That is how it looks from the outside: two people chasing the next thing. What I watched was different. The moment things intensified, they left. Their bodies stayed, and their attention went. They had all the intensity they could ask for, and they could not stay in it long enough to feel it land.
 
-More was never what was missing. What that couple needed was capacity: the ability to stay present inside the intensity they already had.
+**More was never what was missing. What that couple needed was capacity: the ability to stay present inside the intensity they already had.**
 
 How you will know. You love energetic spaces, a workshop, a ceremony, a dance floor, and you can go really high. Afterwards, you struggle to say what you actually felt. During sex your mind goes to tomorrow, to the list, to what he is thinking of you. You need it stronger or faster than last time to feel it at all. From the outside you look relaxed, and inside you have drifted somewhere else. If you caught yourself in three, you know.
 
@@ -1296,11 +1296,11 @@ The question to ask: *Can I feel this, and still be here?*
 
 ## What each one is missing
 
-The Holder needs to learn how to receive.
+**The Holder needs to learn how to receive.**
 
-The Operator needs to learn how to feel instead of handle.
+**The Operator needs to learn how to feel instead of handle.**
 
-The Wanderer needs to learn how to stay, all the way through.
+**The Wanderer needs to learn how to stay, all the way through.**
 
 If you read Chapter 5, you have met these already. They are the three kinds of more. Receiving deeply without turning your attention back. Feeling deeply without managing what happens next. Staying all the way through, instead of leaving right when it gets good.
 
@@ -1581,7 +1581,7 @@ Press your thumb gently against your forefinger. Breathe out slowly. Trace every
 
 That is all. Once you know it, it takes about two minutes. The first time you learn it, it takes a little longer.
 
-What you are teaching your body, through your own skin, is that right now, in this moment, there is no danger. So it can let go.
+**What you are teaching your body, through your own skin, is that right now, in this moment, there is no danger. So it can let go.**
 
 Your breath may start to slow. You may yawn. That yawn is your body telling you it knows it is safe.
 
@@ -1601,7 +1601,7 @@ Your body starts working normally again.
 
 That is why I have people do it time and time and time again. It becomes the anchor you reach for when you are up in your thinking. When you are overwhelmed and stressed, and right before intimacy.
 
-I have taught men who were terrified of flying. After two sessions they flew with no medication and no alcohol, and it still works for them years later. I have used it with couples in the middle of a storm. I have used it with my mother, at the threshold of her last breath. It held.
+**I have taught men who were terrified of flying. After two sessions they flew with no medication and no alcohol, and it still works for them years later.** I have used it with couples in the middle of a storm. I have used it with my mother, at the threshold of her last breath. It held.
 
 One woman told me, *"When I get triggered, I now ask: what would Juliette do?"*
 
@@ -1613,7 +1613,7 @@ A Touch Date is timed, and it is non-sexual. One of you touches, and one of you 
 
 Every Sunday morning, my fiancé Alex and I have our Touch Date. Forty-five to ninety minutes. Phones in another room. A timer on.
 
-People think a timer kills the romance. It does the opposite.
+**People think a timer kills the romance. It does the opposite.**
 
 You will not start there. You will start at three minutes.
 
@@ -1633,9 +1633,9 @@ Touch Base is the anchor that sits alongside all three.
 
 I learned something about walls in an unexpected place. When I worked as a dominatrix, every single scene had a no built into it. Green, yellow, red. A word that stopped everything, agreed before we started.
 
-That no is what made it safe to go anywhere at all.
+**That no is what made it safe to go anywhere at all.**
 
-When you know you can stop, your body can let go.
+**When you know you can stop, your body can let go.**
 
 ## Hearing a no
 
@@ -1645,7 +1645,7 @@ Someone said no, or not now, or can you do it differently, and straight away my 
 
 We are meaning-making machines. A no lands, and within half a second we have written a story about what it says about us.
 
-So a no is just a no. It can mean not now. It can mean not yet. It can mean just no. Very rarely does it mean you are a terrible person.
+**So a no is just a no.** It can mean not now. It can mean not yet. It can mean just no. Very rarely does it mean you are a terrible person.
 
 Here is a game I have played in workshops for years. Play it with your partner, or a friend. Set a timer for five minutes.
 
@@ -1657,7 +1657,7 @@ Then five where you answer whatever is true.
 
 There is one rule. You do not act on any of it. If the answer is yes to a Touch on the neck, you do not do it. You stay with the sensation. That is the practice.
 
-When you can feel your own no, it gets much easier to receive someone else's, and to stop making it about you.
+**When you can feel your own no, it gets much easier to receive someone else's, and to stop making it about you.**
 
 ## The conversation
 
@@ -1751,7 +1751,7 @@ Everything in this book, I learned in my own body first. Before the practices an
 
 You met the first of it in Chapter 1. My uncle had touched me for years before I found the courage, at seven, to tell my mother. When I did, she said, "Oh, that's just what men do." She said it because the same thing had been done to her.
 
-That sentence went into my body as a rule. **This is normal. This is what you put up with.** Nobody asked me whether I wanted to be touched, and nobody asked how it had felt. So I spent a long time being touched without feeling it.
+That sentence went into my body as a rule. **This is normal. This is what you put up with.** **Nobody asked me whether I wanted to be touched, and nobody asked how it had felt.** So I spent a long time being touched without feeling it.
 
 ## The night of the fire
 
@@ -1759,7 +1759,7 @@ When I was eleven, our garage burned down. The fire fighters were there all nigh
 
 That was quite traumatic for an eleven-year-old. It was also not the first time he had been at the centre of my life. He was my first abuser. I did not know that playing doctor was wrong, and it went on for years, until he was sent to juvenile detention.
 
-I tell you this because a child who does not know it is wrong cannot know it is wrong. Her body simply learns what to expect, and carries it into every room she walks into afterwards.
+I tell you this because a child who does not know it is wrong cannot know it is wrong. **Her body simply learns what to expect, and carries it into every room she walks into afterwards.**
 
 ## The night I was fourteen
 
@@ -1777,7 +1777,7 @@ A friend was walking his dog past the house. He saw the lights on and knocked on
 
 I would call it a fourteen-year-old's nervous system finding the fastest road out of a night it had no other way to survive.
 
-I called my father at eight the next morning. He was abroad with family, and I had not wanted to bother anyone. That is what a third child does, sometimes. She does not bother anyone.
+I called my father at eight the next morning. He was abroad with my brother and his wife, and I had not wanted to bother anyone. That is what a third child does, sometimes. She does not bother anyone.
 
 ## What my psyche kept for me
 
@@ -1791,19 +1791,19 @@ I did not find out by thinking. I was 44, at a BDSM workshop in San Francisco, b
 
 Before we began they asked me what I needed for aftercare. I said: "A blanket, water, and someone hugging me to say that I am okay."
 
-The memory came back, in my body, when I was ready and when there was enough around me to hold it. That is how I know, from the inside, what I mean when I say your body is on your side. It was protecting you. It knew what it was doing long before you did.
+The memory came back, in my body, when I was ready and when there was enough around me to hold it. That is how I know, from the inside, what I mean when I say your body is on your side. **It was protecting you. It knew what it was doing long before you did.**
 
-I am telling you this so you know where this work comes from. I am not asking you to go looking for anything. If you have never had a memory, you do not need one. Nothing in this book needs you to uncover a past. We only work with what is in your body today, at the pace it chooses.
+I am telling you this so you know where this work comes from. I am not asking you to go looking for anything. If you have never had a memory, you do not need one. **Nothing in this book needs you to uncover a past.** We only work with what is in your body today, at the pace it chooses.
 
 ## Nobody asked me
 
 Here is where it comes together, for me.
 
-Every time Alex reaches for me, I say two words. "You may." Every single time, years in, with a man I trust completely. The words are for me. They are for the part of me that learned at seven that nobody was going to ask.
+**Every time Alex reaches for me, I say two words. "You may."** Every single time, years in, with a man I trust completely. The words are for me. They are for the part of me that learned at seven that nobody was going to ask.
 
-Every time he waits, and I say it, and he moves, my body collects one more piece of evidence that being reached for can end in being met. One piece at a time. That is how a nervous system changes its mind. It may take years. It is necessary.
+Every time he waits, and I say it, and he moves, my body collects one more piece of evidence that being reached for can end in being met. One piece at a time. **That is how a nervous system changes its mind.** It may take years. It is necessary.
 
-That is why I am so passionate about what I do. Nobody asked me. So now I teach people how to ask, and how to feel their own yes and their own no in their body, not in their head.
+That is why I am so passionate about what I do. **Nobody asked me. So now I teach people how to ask, and how to feel their own yes and their own no in their body, not in their head.**
 
 I do this work so that my daughters do not carry what I carried. They grew up with a mother who knew that what is done to your body is never just what men do, and who taught them to say so. That is the work I am doing for them, and for every woman who reads this.
 
@@ -1823,7 +1823,7 @@ I put one question at the centre of this book, because it is the question my bod
 *A note before you read this chapter. It talks about death, including a chosen death. Read it when you have the space, or skip to Chapter 11. Nothing later in the book depends on it.*
 
 
-Chapter 9 is why I care. This chapter is why I can stay.
+**Chapter 9 is why I care. This chapter is why I can stay.**
 
 ## The first crossing
 
@@ -1865,9 +1865,9 @@ On the day itself she was terrified. I looked into her eyes and told her exactly
 
 She held my gaze, and she went.
 
-Here is what I took from all three. At the end, nobody needs fixing. They need a body beside them that is not afraid. The nervous system does not tell one kind of terror from another. It only knows whether there is someone close who can stay.
+Here is what I took from all three. **At the end, nobody needs fixing. They need a body beside them that is not afraid.** The nervous system does not tell one kind of terror from another. It only knows whether there is someone close who can stay.
 
-That is the same thing I offer in a bedroom, when someone braces and says "stay". It is the same thing I offer on a plane, and at a kitchen counter. A tool that cannot hold at the extremes is only theory. Touch Base held at the threshold of death. It will hold in your Tuesday.
+That is the same thing I offer in a bedroom, when someone braces and says "stay". It is the same thing I offer on a plane, and at a kitchen counter. A tool that cannot hold at the extremes is only theory. **Touch Base held at the threshold of death. It will hold in your Tuesday.**
 
 ## What opens when Touch is the door
 
@@ -1875,7 +1875,7 @@ I used to call myself a Touch expert, and I am. Touch is the door. What happens 
 
 A woman came to me for a half-day private session. At 11:11 she picked up my drum, and spoke a language she has never learned. Later, on my table, her breath stopped. Then her heart. I put my hand on her chest and said, "You can come back now." She came back on one huge breath, and told me she had been lying in a sarcophagus, with gold being poured over her. Not even a week later she texted me: *"Mexico. Tulum. Just happened. And a job offer. All out of the blue."*
 
-I am a conduit. I hold the wire in one hand and yours in the other, and I do not flinch.
+I am a conduit. **I hold the wire in one hand and yours in the other, and I do not flinch.**
 
 ---
 
@@ -1900,7 +1900,7 @@ No one moved. The men in the carriage sat very still and did nothing. A few othe
 
 When I wrote about it on Instagram, so many men replied. *We would have got beaten up, maybe. It is not our fight. I stepped in once and lost my job.*
 
-It was not the only time. On another morning, a man on the Underground put his hand up my dress. Respectable. Pinstripe. On his way into the city, a banker or something near it. A man with a mother, probably a sister, possibly a daughter. Men in good suits on the 8.15 who have decided, somewhere along the line, that this is a thing you may do to a woman on a Tuesday morning. Somebody raised them too.
+It was not the only time. On another morning, a man on the Underground put his hand up my dress. Respectable. Pinstripe. On his way into the city, a banker or something near it. A man with a mother, probably a sister, possibly a daughter. Men in good suits on the 8.15 who have decided, somewhere along the line, that this is a thing you may do to a woman on a Tuesday morning. **Somebody raised them too.**
 
 I understand the fear. I am not telling you this to shame you. I am telling you because it is the world she walks through, every day, in a body that learned to brace long before she met you. When she jumps as you reach for her, or comes home in a terrible mood, she may not be reacting to you at all. She is reacting to everything her body has had to carry, and it has nowhere to put it down except the one place that is safe.
 
@@ -1914,7 +1914,7 @@ I translate what is happening in women's bodies for men who have no idea why the
 
 ## Your presence is never neutral
 
-Your presence is either regulating her or activating her. There is no neutral.
+**Your presence is either regulating her or activating her. There is no neutral.**
 
 That sounds like a lot to carry. It is also good news, because it is the one thing you can change.
 
@@ -1928,19 +1928,19 @@ Here is what most men are never told. Her silence started in her body before it 
 
 Chasing her with questions asks her body to manage you at the exact moment it has no capacity spare. Walking away does the same thing from the other side. So does explaining yourself, and so does getting hurt that she has gone somewhere you cannot follow.
 
-Here is what works. Stay in the room. Drop your own breath. Let your steadiness give her body a different reference point. Her silence responds to presence, and it can change.
+Here is what works. Stay in the room. Drop your own breath. Let your steadiness give her body a different reference point. **Her silence responds to presence, and it can change.**
 
 ## When she says she is fine
 
 She says fine. The smile does not reach her eyes. The yes came a fraction of a second too fast, and her shoulders, which had begun to soften, came back up.
 
-Her mouth voted yes while her body voted no.
+**Her mouth voted yes while her body voted no.**
 
 This is the override. A woman whose clear no once created consequences learns to produce agreement automatically, before her mind has even found the no. She barely notices it herself.
 
 If you ask "are you sure you are okay?", she says yes, and the override deepens. Six days or six months later something erupts that seems to come from nowhere, and you are accused of missing what you were never shown.
 
-Do not interrogate her. Make the room safer than the override. Stay steady when something difficult is named. Stop making her responsible for your reaction. The override loosens over weeks, through evidence.
+Do not interrogate her. **Make the room safer than the override.** Stay steady when something difficult is named. Stop making her responsible for your reaction. The override loosens over weeks, through evidence.
 
 ## Before you reach
 
@@ -1948,7 +1948,7 @@ Ask. Out loud, plainly.
 
 *Where are you right now, on a scale of braced to open?*
 
-One word back is enough. *Braced. Fine. Fried.* Whatever it is, you are not fixing it and you are not taking it personally. You are finding out the weather before you walk outside in it.
+One word back is enough. *Braced. Fine. Fried.* Whatever it is, you are not fixing it and you are not taking it personally. **You are finding out the weather before you walk outside in it.**
 
 If the answer is braced, you do not reach. You just know, and knowing is the whole win. If the answer is open, that is when the hand you have been building evidence for gets to land.
 
@@ -1960,7 +1960,7 @@ A man wrote to me about his wife. They were, in his words, stuck in the roommate
 
 It changed something in her. He listened with what he called unshakable presence, and he told me it helped him know her better, and that she softened.
 
-Try the sentence. Then stop talking.
+**Try the sentence. Then stop talking.**
 
 ## Hover your hands
 
@@ -2178,7 +2178,7 @@ Every one of those failures is in the work I do now. Not one was wasted.
 
 ## I give until my body stops me
 
-You met part of my story in Chapter 9. Here is my core lesson. I give until my body stops me.
+You met part of my story in Chapter 9. Here is my core lesson. **I give until my body stops me.**
 
 A little girl in Holland, drawing a picture for her grandmother to bring the light back into a room. A partner and all his children. Nine months of fainting in and out of hospital. Bacon at half six in the morning for a lunch nobody had asked for. Three podcast interviews on the day of my sister's anniversary, when I never do more than two.
 

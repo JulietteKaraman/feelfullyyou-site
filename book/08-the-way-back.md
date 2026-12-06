@@ -28,7 +28,7 @@ Press your thumb gently against your forefinger. Breathe out slowly. Trace every
 
 That is all. Once you know it, it takes about two minutes. The first time you learn it, it takes a little longer.
 
-What you are teaching your body, through your own skin, is that right now, in this moment, there is no danger. So it can let go.
+**What you are teaching your body, through your own skin, is that right now, in this moment, there is no danger. So it can let go.**
 
 Your breath may start to slow. You may yawn. That yawn is your body telling you it knows it is safe.
 
@@ -48,7 +48,7 @@ Your body starts working normally again.
 
 That is why I have people do it time and time and time again. It becomes the anchor you reach for when you are up in your thinking. When you are overwhelmed and stressed, and right before intimacy.
 
-I have taught men who were terrified of flying. After two sessions they flew with no medication and no alcohol, and it still works for them years later. I have used it with couples in the middle of a storm. I have used it with my mother, at the threshold of her last breath. It held.
+**I have taught men who were terrified of flying. After two sessions they flew with no medication and no alcohol, and it still works for them years later.** I have used it with couples in the middle of a storm. I have used it with my mother, at the threshold of her last breath. It held.
 
 One woman told me, *"When I get triggered, I now ask: what would Juliette do?"*
 
@@ -62,7 +62,7 @@ Every Sunday morning, my fiancé Alex and I have our Touch Date. Forty-five to n
 
 <div class="photo narrow"><img src="img/neck.jpg"><p class="cap">A Sunday Touch Date. One word, and then a hand.</p></div>
 
-People think a timer kills the romance. It does the opposite.
+**People think a timer kills the romance. It does the opposite.**
 
 You will not start there. You will start at three minutes.
 
@@ -82,9 +82,9 @@ Touch Base is the anchor that sits alongside all three.
 
 I learned something about walls in an unexpected place. When I worked as a dominatrix, every single scene had a no built into it. Green, yellow, red. A word that stopped everything, agreed before we started.
 
-That no is what made it safe to go anywhere at all.
+**That no is what made it safe to go anywhere at all.**
 
-When you know you can stop, your body can let go.
+**When you know you can stop, your body can let go.**
 
 ## Hearing a no
 
@@ -94,7 +94,7 @@ Someone said no, or not now, or can you do it differently, and straight away my 
 
 We are meaning-making machines. A no lands, and within half a second we have written a story about what it says about us.
 
-So a no is just a no. It can mean not now. It can mean not yet. It can mean just no. Very rarely does it mean you are a terrible person.
+**So a no is just a no.** It can mean not now. It can mean not yet. It can mean just no. Very rarely does it mean you are a terrible person.
 
 Here is a game I have played in workshops for years. Play it with your partner, or a friend. Set a timer for five minutes.
 
@@ -106,7 +106,7 @@ Then five where you answer whatever is true.
 
 There is one rule. You do not act on any of it. If the answer is yes to a Touch on the neck, you do not do it. You stay with the sensation. That is the practice.
 
-When you can feel your own no, it gets much easier to receive someone else's, and to stop making it about you.
+**When you can feel your own no, it gets much easier to receive someone else's, and to stop making it about you.**
 
 ## The conversation
 

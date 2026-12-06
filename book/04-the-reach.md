@@ -26,7 +26,7 @@ By the time you have worked that out, the moment has gone.
 
 So you do the other thing. You reach. You are the one who starts it, nearly every time, and you are tired. You clearly want him. Wanting alone, every single time, has started to feel like a job. The Touch is there if you ask for it. The reaching is not mutual, and some part of you has started keeping score.
 
-You are the one closing the gap. Every time.
+**You are the one closing the gap. Every time.**
 
 ## Touchblind
 
@@ -38,9 +38,9 @@ It means losing contact with your own needs so completely that you genuinely do 
 
 It usually starts young: a house where feelings got managed and never met, a first experience where your real yes or your real no cost you the room's approval. None of that is a flaw in you. It is a body doing exactly what it was trained to do.
 
-Touchblind is a symptom, never a fact.
+**Touchblind is a symptom, never a fact.**
 
-Under the blank is a body that still knows exactly what it wants. It stopped being asked.
+**Under the blank is a body that still knows exactly what it wants. It stopped being asked.**
 
 You cannot think your way back to a signal that was trained out of you. You have to go and find it, in the body, where it has been waiting.
 
@@ -52,9 +52,9 @@ You sense what everyone needs before they ask. You say yes at eleven at night be
 
 When giving is your whole way of staying connected, sex turns into one more thing you manage. It joins the list with making his coffee and remembering his mother's birthday. A body that spends all day supplying what is needed has very little left to find its own wanting, because wanting was never the assignment. Keeping the connection steady was.
 
-You do not have low desire.
+**You do not have low desire.**
 
-You have an unpaid receiving account.
+**You have an unpaid receiving account.**
 
 Desire needs somewhere to land. A body that has given for years without letting anything in has nowhere for wanting to arrive.
 
@@ -74,7 +74,7 @@ Over two events, four women came and told me they must be frigid.
 
 One of them was the MC. She was running the evening with a microphone in her hand, and she was good at it. She said it with a camera pointing at her. *I didn't feel anything. I think I must just be frigid.* She had said the same thing to me the time before.
 
-Nobody in either room was frigid. The mistake was mine.
+**Nobody in either room was frigid. The mistake was mine.**
 
 I had asked women to feel something in a room full of strangers. A room full of strangers has no edges, and a body only stops scanning when it can see the edges of the room it is in. Their bodies were doing exactly the right thing. I had handed them an exercise that needs safety, in the one place that could not give it.
 
@@ -86,7 +86,7 @@ In 1998, an Australian urologist called Helen O'Connell published dissection wor
 
 So for decades, women were diagnosed as the faulty part by people who had not yet looked properly. Nobody asked what room she was in, or whether anyone had ever asked her what she wanted.
 
-The wiring was always fine. What went missing was the asking.
+**The wiring was always fine. What went missing was the asking.**
 
 If you try the wrist now and get very little, you are far from alone, and nothing about you is wrong. Your body turned the dial down to look after you. Try it somewhere with edges. A room with the door closed, your back against something solid.
 
@@ -110,7 +110,7 @@ I had no lemon.
 
 I had planned for every preference I could imagine, and I still could not guess hers. You cannot guess. Not when you love someone. Not when you are trying your hardest. Not when you have brought five different f*king milks.
 
-You have to ask.
+**You have to ask.**
 
 ## Four small things to try
 
@@ -122,9 +122,9 @@ Then choose one place on your own skin. Your forearm is a good start. Touch it o
 
 Now touch the same place a second way, firmer, with more decision in your hand. Thirty seconds again.
 
-One of those will have landed more than the other. That is your body answering a question out loud, perhaps for the first time in years.
+One of those will have landed more than the other. **That is your body answering a question out loud, perhaps for the first time in years.**
 
-Try three or four different places. Some will light up. Some won't. You are building the first page of your own map.
+Try three or four different places. Some will light up. Some won't. **You are building the first page of your own map.**
 
 I use Scrumptious Stroking, and my How to Feel Like a Woman Again course, to work with this. It is the hardest and most useful part. A woman finds she feels very little in one part of her body, and a great deal in another. For some women that was triggering.
 
@@ -212,13 +212,13 @@ It does not resolve in one night. Something moves the first time, though: the mu
 
 After weeks of this, you stop performing your pleasure and start reading it. You stop needing someone else to tell you what you like, because you have started asking your own skin, and it has started answering.
 
-Zeinab, in Beirut, told me afterwards, "I'm no longer looking to others for the answers. I now trust myself." Her marriage rekindled. She asks for what she wants now, without fear of being too much.
+Zeinab, in Beirut, told me afterwards, **"I'm no longer looking to others for the answers. I now trust myself."** Her marriage rekindled. She asks for what she wants now, without fear of being too much.
 
 ## Questions I get asked about The Reach
 
 **How do I ask for the Touch I want?**
 
-Adjust it while it is happening, in plain words. *A bit slower. A bit to the left.* Keep adjusting until it is just right. Asking is a skill, and it starts with saying yes out loud when something lands.
+Adjust it while it is happening, in plain words. *A bit slower. A bit to the left.* Keep adjusting until it is just right. **Asking is a skill, and it starts with saying yes out loud when something lands.**
 
 A woman in my room once told her husband exactly what she wanted. A strawberry, fed to her from his mouth. He pulled a face. "Oh no, that's disgusting." A hard no, in front of me.
 
@@ -230,7 +230,7 @@ I start couples with asking for small things outside the bedroom, because once t
 
 **I already know what is wrong and what would help. Why can't I make myself act?**
 
-Knowing was never the missing step. Acting on it means admitting the relationship is not fine as it is. A common cover story is waiting for him to change first. That keeps you in motion without moving, and it keeps the decision in his hands. It was always yours first.
+**Knowing was never the missing step.** Acting on it means admitting the relationship is not fine as it is. A common cover story is waiting for him to change first. That keeps you in motion without moving, and it keeps the decision in his hands. It was always yours first.
 
 I hear this nearly every day. She already knows the fix. She agrees with me. She does not book it. Being afraid makes sense, and it is allowed.
 
@@ -242,9 +242,9 @@ You wanted to say that you miss being close to her. That you would take a hand o
 
 She is not being unfair. For a long time, a hand from you has come with a destination attached. Her body has learned that if she receives it and does not travel there, there will be an atmosphere to manage later. So she stopped receiving.
 
-Do not try to explain the need. Prove the direction.
+**Do not try to explain the need. Prove the direction.**
 
-Reach with nowhere to go, and then actually go nowhere. A hand on her shoulder as you pass behind her. A palm flat between her shoulder blades. Your fingers brushing hers as you hand something over. Then leave, without a hopeful face waiting to see how it landed.
+**Reach with nowhere to go, and then actually go nowhere.** A hand on her shoulder as you pass behind her. A palm flat between her shoulder blades. Your fingers brushing hers as you hand something over. Then leave, without a hopeful face waiting to see how it landed.
 
 Do this for a fortnight before you say a word.
 

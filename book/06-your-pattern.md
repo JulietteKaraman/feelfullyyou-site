@@ -20,7 +20,7 @@ When a body does not feel safe, it spends its attention outside itself. On the r
 
 Your Pattern is the shape that takes in you.
 
-Everyone runs one of three, underneath everything else. Each is a strategy that worked once and is still running. None of them is a flaw to fix.
+Everyone runs one of three, underneath everything else. Each is a strategy that worked once and is still running. **None of them is a flaw to fix.**
 
 ## Three differences that tell them apart
 
@@ -74,7 +74,7 @@ Somewhere back, there may have been a moment when your own wanting changed somet
 
 If reaching for what you wanted met that flicker, and reaching for what someone else wanted met warmth, the safer route got learned fast.
 
-You learned early that being needed was safer than being wanted. So you got fluent in everyone else, and never learned to read yourself.
+**You learned early that being needed was safer than being wanted. So you got fluent in everyone else, and never learned to read yourself.**
 
 Your strength: you love deeply, and you really notice the person you are with.
 
@@ -110,7 +110,7 @@ She had gone on and on, the way capable people do, for years, until her body cou
 
 I asked her when she had last done anything with no purpose attached to it. Nothing to fix, nothing to optimise. She could not remember.
 
-The same vigilance that keeps a Holder scanning for what needs doing is the setting her body uses for Touch, for rest, for someone's hand landing on her with nothing attached. You do not run two systems, one for managing everything and one for receiving affection. You run one. Braced.
+The same vigilance that keeps a Holder scanning for what needs doing is the setting her body uses for Touch, for rest, for someone's hand landing on her with nothing attached. You do not run two systems, one for managing everything and one for receiving affection. **You run one. Braced.**
 
 What moved it for her was small enough to feel almost silly. She started standing in front of her own mirror, looking herself in the eyes, and saying it out loud: *"I love you."* Some mornings she wrote it across the glass in lipstick, so it was still there the next time she looked. Almost embarrassing, she told me, the first few times.
 
@@ -136,7 +136,7 @@ Lying there, I made one clear decision, from somewhere underneath all the managi
 
 *No. This is not how I die.*
 
-That was when I understood that being needed had never been the same as being felt.
+**That was when I understood that being needed had never been the same as being felt.**
 
 I would love to tell you the lesson stuck.
 
@@ -152,11 +152,11 @@ One word. He never asked me to cook a thing.
 
 Strange, I know, for a Touch expert who spends all day teaching people to hear what is actually being asked.
 
-The moving is the tell. Something lands: a mood in the house, a form that needs signing, a silence at dinner that means somebody is upset. Before it has finished landing, you have turned it into a task with a next step.
+**The moving is the tell.** Something lands: a mood in the house, a form that needs signing, a silence at dinner that means somebody is upset. Before it has finished landing, you have turned it into a task with a next step.
 
 I had a list on the fridge in four colours, because two stopped being enough. Nothing got dropped. Everyone told me I was amazing, and I got praised for it the way this culture praises a woman who never seems to need catching. Fixing is the one version of a stress response the world will pay you for. Terry Real calls it an old stress response, promoted. It does not go away. It gets a promotion.
 
-Feeling a thing takes longer than fixing it. Fix it, and you are done by quarter past eight and out the door.
+**Feeling a thing takes longer than fixing it.** Fix it, and you are done by quarter past eight and out the door.
 
 ### How you will know
 
@@ -167,7 +167,7 @@ Feeling a thing takes longer than fixing it. Fix it, and you are done by quarter
 - You have kept going long after your body asked you to stop, more than once.
 
 
-In bed, the Operator adjusts the angle, changes the pace, checks the time. I see it in men too, constantly: the one who cannot be next to his partner's silence without offering a solution inside the first minute. Same engine, different paint.
+In bed, the Operator adjusts the angle, changes the pace, checks the time. I see it in men too, constantly: the one who cannot be next to his partner's silence without offering a solution inside the first minute. **Same engine, different paint.**
 
 Is that just being organised? I told myself so for eleven years. Organised is a woman who runs three calendars and never misses a pickup. It is also a woman who cannot remember the last time she let something stay unresolved for an hour without reaching for it. Calm does not have to keep moving to prove it is still there.
 
@@ -185,7 +185,7 @@ The question to ask: *What can I feel when I do not have to do anything with it?
 
 You want to feel something real. More than you have ever wanted surface-level Touch.
 
-But when Touch, emotion or sensation actually starts to intensify, your attention wanders. Your body stays in the room. You do not.
+But when Touch, emotion or sensation actually starts to intensify, your attention wanders. **Your body stays in the room. You do not.**
 
 From the outside, you can look completely fine. Relaxed, even. From the inside, you are present enough that nobody worries, and gone enough that the intensity cannot quite reach you.
 
@@ -201,7 +201,7 @@ Then life happened, and they turned away from each other. The next time, it was 
 
 That is how it looks from the outside: two people chasing the next thing. What I watched was different. The moment things intensified, they left. Their bodies stayed, and their attention went. They had all the intensity they could ask for, and they could not stay in it long enough to feel it land.
 
-More was never what was missing. What that couple needed was capacity: the ability to stay present inside the intensity they already had.
+**More was never what was missing. What that couple needed was capacity: the ability to stay present inside the intensity they already had.**
 
 ### How you will know
 
@@ -230,11 +230,11 @@ The question to ask: *Can I feel this, and still be here?*
 
 ## What each one is missing
 
-The Holder needs to learn how to receive.
+**The Holder needs to learn how to receive.**
 
-The Operator needs to learn how to feel instead of handle.
+**The Operator needs to learn how to feel instead of handle.**
 
-The Wanderer needs to learn how to stay, all the way through.
+**The Wanderer needs to learn how to stay, all the way through.**
 
 If you read Chapter 5, you have met these already. They are the three kinds of more. Receiving deeply without turning your attention back. Feeling deeply without managing what happens next. Staying all the way through, instead of leaving right when it gets good.
 

@@ -56,7 +56,7 @@ Every one of those failures is in the work I do now. Not one was wasted.
 
 ## I give until my body stops me
 
-You met part of my story in Chapter 9. Here is my core lesson. I give until my body stops me.
+You met part of my story in Chapter 9. Here is my core lesson. **I give until my body stops me.**
 
 A little girl in Holland, drawing a picture for her grandmother to bring the light back into a room. A partner and all his children. Nine months of fainting in and out of hospital. Bacon at half six in the morning for a lunch nobody had asked for. Three podcast interviews on the day of my sister's anniversary, when I never do more than two.
 

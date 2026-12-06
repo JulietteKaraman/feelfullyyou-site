@@ -25,10 +25,10 @@ This is The Fade.
 Nothing has gone wrong, and nothing braces. Touch is still on offer. Your body just does not reach for it any more.
 
 It starts. Your body picks it up.
-Then somewhere in the middle, you are gone.
+**Then somewhere in the middle, you are gone.**
 You come back at the end and realise you missed most of it.
 
-The wanting went quiet before the Touch did. So even when it is right there, there is no pull towards it. Just a flat, polite yes.
+**The wanting went quiet before the Touch did.** So even when it is right there, there is no pull towards it. Just a flat, polite yes.
 
 People read this as not caring. What it usually is, is a body that stopped expecting anything from Touch a long time ago.
 
@@ -50,9 +50,9 @@ You feel the hand land, and register it from a long way off.
 You leave your body during sex and plan tomorrow's list.
 You look relaxed at dinner while something in you stands guard.
 
-That is a body with no spare room, protecting you the only way it knows.
+**That is a body with no spare room, protecting you the only way it knows.**
 
-Desire cannot move into a body that has no room.
+**Desire cannot move into a body that has no room.**
 
 First you make room.
 
@@ -64,7 +64,7 @@ You are asking a body with a slit of a window to throw the doors open. It cannot
 
 ## Love is not desire
 
-Love and desire are not the same thing. Nobody taught you the difference.
+**Love and desire are not the same thing.** Nobody taught you the difference.
 
 You can love someone completely and feel nothing when his hand lands. Desire does not come back by forcing it. It comes back when your body trusts that a Touch can start, and stop, and ask nothing of you.
 
@@ -82,7 +82,7 @@ You start small, and you build, so that you have a win each time. The mind, the 
 
 *Oh. I can do this.*
 
-Three minutes is the right size. It is a win your body can recognise, and the next one builds on it.
+**Three minutes is the right size.** It is a win your body can recognise, and the next one builds on it.
 
 ## Start smaller than you think
 
@@ -102,7 +102,7 @@ When the three minutes are up, stop on purpose, while it still feels safe. Tomor
 **A self-touch date**
 Do Touch Base first. Then rest one hand on your own forearm for three minutes, and notice the same plain facts.
 
-You are widening the window that desire can walk back through. Feeling it can wait.
+**You are widening the window that desire can walk back through.** Feeling it can wait.
 
 ## If it was electric once
 
@@ -114,7 +114,7 @@ So when the storm of the early months settles, and someone is calm, kind and sti
 
 I know this from the inside. For decades I did not understand what my body was holding. After my children were born I could not bring myself to have sex, or it took a great deal to get anywhere near it. I would cry afterwards, and neither of us knew why. My body was running a programme I could not see, and it did not care that Karim was a safe man.
 
-The quiet months can be the first time a body has ever shared a room with someone safe, and had no idea what to do with that. Many of my clients find tolerating safety the hardest thing of all.
+The quiet months can be the first time a body has ever shared a room with someone safe, and had no idea what to do with that. **Many of my clients find tolerating safety the hardest thing of all.**
 
 ## What to expect
 
@@ -124,13 +124,13 @@ Then you start to notice things. A warmth you had stopped checking for. A moment
 
 One woman I worked with could not receive her husband's attention without turning it straight back onto him. After an attunement with me, she was no longer afraid of his attention. She began directing him in ways she had been too shy to ask for.
 
-Her desire came back when the window got wide enough for it to walk through.
+**Her desire came back when the window got wide enough for it to walk through.**
 
 Another woman had not been intimate with anyone for over five years. After one Touch exercise, something flickered back on. She found herself dancing. Humming. Wanting to touch.
 
 ## If you are the one wondering where she went
 
-She ran out of room.
+**She ran out of room.**
 
 Do not ask for more. Ask for three minutes that lead nowhere, and let her have all of it.
 
@@ -154,7 +154,7 @@ Yes. It is so ordinary that it no longer surprises me when a woman tells me. Fee
 
 You already want it.
 
-Staying is the part nobody built.
+**Staying is the part nobody built.**
 
 Are you being touched, or are you feeling it? In The Fade you are being touched, and the feeling comes and goes. Your question is how long you can stay.
 

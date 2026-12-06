@@ -8,7 +8,7 @@ Before the practices and before the Touch Map, there were the years it took me t
 
 You met the first of it in Chapter 1. My uncle had touched me for years before I found the courage, at seven, to tell my mother. When I did, she said, "Oh, that's just what men do." She said it because the same thing had been done to her.
 
-That sentence went into my body as a rule. **This is normal. This is what you put up with.** Nobody asked me whether I wanted to be touched, and nobody asked how it had felt. So I spent a long time being touched without feeling it.
+That sentence went into my body as a rule. **This is normal. This is what you put up with.** **Nobody asked me whether I wanted to be touched, and nobody asked how it had felt.** So I spent a long time being touched without feeling it.
 
 ## The night of the fire
 
@@ -16,7 +16,7 @@ When I was eleven, our garage burned down. The fire fighters were there all nigh
 
 That was quite traumatic for an eleven-year-old. It was also not the first time he had been at the centre of my life. He was my first abuser. I did not know that playing doctor was wrong, and it went on for years, until he was sent to juvenile detention.
 
-I tell you this because a child who does not know it is wrong cannot know it is wrong. Her body simply learns what to expect, and carries it into every room she walks into afterwards.
+I tell you this because a child who does not know it is wrong cannot know it is wrong. **Her body simply learns what to expect, and carries it into every room she walks into afterwards.**
 
 ## The night I was fourteen
 
@@ -34,7 +34,7 @@ A friend was walking his dog past the house. He saw the lights on and knocked on
 
 I would call it a fourteen-year-old's nervous system finding the fastest road out of a night it had no other way to survive.
 
-I called my father at eight the next morning. He was abroad with family, and I had not wanted to bother anyone. That is what a third child does, sometimes. She does not bother anyone.
+I called my father at eight the next morning. He was abroad with my brother and his wife, and I had not wanted to bother anyone. That is what a third child does, sometimes. She does not bother anyone.
 
 ## What my psyche kept for me
 
@@ -48,19 +48,19 @@ I did not find out by thinking. I was 44, at a BDSM workshop in San Francisco, b
 
 Before we began they asked me what I needed for aftercare. I said: "A blanket, water, and someone hugging me to say that I am okay."
 
-The memory came back, in my body, when I was ready and when there was enough around me to hold it. That is how I know, from the inside, what I mean when I say your body is on your side. It was protecting you. It knew what it was doing long before you did.
+The memory came back, in my body, when I was ready and when there was enough around me to hold it. That is how I know, from the inside, what I mean when I say your body is on your side. **It was protecting you. It knew what it was doing long before you did.**
 
-I am telling you this so you know where this work comes from. I am not asking you to go looking for anything. If you have never had a memory, you do not need one. Nothing in this book needs you to uncover a past. We only work with what is in your body today, at the pace it chooses.
+I am telling you this so you know where this work comes from. I am not asking you to go looking for anything. If you have never had a memory, you do not need one. **Nothing in this book needs you to uncover a past.** We only work with what is in your body today, at the pace it chooses.
 
 ## Nobody asked me
 
 Here is where it comes together, for me.
 
-Every time Alex reaches for me, I say two words. "You may." Every single time, years in, with a man I trust completely. The words are for me. They are for the part of me that learned at seven that nobody was going to ask.
+**Every time Alex reaches for me, I say two words. "You may."** Every single time, years in, with a man I trust completely. The words are for me. They are for the part of me that learned at seven that nobody was going to ask.
 
-Every time he waits, and I say it, and he moves, my body collects one more piece of evidence that being reached for can end in being met. One piece at a time. That is how a nervous system changes its mind. It may take years. It is necessary.
+Every time he waits, and I say it, and he moves, my body collects one more piece of evidence that being reached for can end in being met. One piece at a time. **That is how a nervous system changes its mind.** It may take years. It is necessary.
 
-That is why I am so passionate about what I do. Nobody asked me. So now I teach people how to ask, and how to feel their own yes and their own no in their body, not in their head.
+That is why I am so passionate about what I do. **Nobody asked me. So now I teach people how to ask, and how to feel their own yes and their own no in their body, not in their head.**
 
 I do this work so that my daughters do not carry what I carried. They grew up with a mother who knew that what is done to your body is never just what men do, and who taught them to say so. That is the work I am doing for them, and for every woman who reads this.
 

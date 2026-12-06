@@ -18,7 +18,7 @@ No one moved. The men in the carriage sat very still and did nothing. A few othe
 
 When I wrote about it on Instagram, so many men replied. *We would have got beaten up, maybe. It is not our fight. I stepped in once and lost my job.*
 
-It was not the only time. On another morning, a man on the Underground put his hand up my dress. Respectable. Pinstripe. On his way into the city, a banker or something near it. A man with a mother, probably a sister, possibly a daughter. Men in good suits on the 8.15 who have decided, somewhere along the line, that this is a thing you may do to a woman on a Tuesday morning. Somebody raised them too.
+It was not the only time. On another morning, a man on the Underground put his hand up my dress. Respectable. Pinstripe. On his way into the city, a banker or something near it. A man with a mother, probably a sister, possibly a daughter. Men in good suits on the 8.15 who have decided, somewhere along the line, that this is a thing you may do to a woman on a Tuesday morning. **Somebody raised them too.**
 
 I understand the fear. I am not telling you this to shame you. I am telling you because it is the world she walks through, every day, in a body that learned to brace long before she met you. When she jumps as you reach for her, or comes home in a terrible mood, she may not be reacting to you at all. She is reacting to everything her body has had to carry, and it has nowhere to put it down except the one place that is safe.
 
@@ -34,7 +34,7 @@ I translate what is happening in women's bodies for men who have no idea why the
 
 ## Your presence is never neutral
 
-Your presence is either regulating her or activating her. There is no neutral.
+**Your presence is either regulating her or activating her. There is no neutral.**
 
 That sounds like a lot to carry. It is also good news, because it is the one thing you can change.
 
@@ -48,19 +48,19 @@ Here is what most men are never told. Her silence started in her body before it 
 
 Chasing her with questions asks her body to manage you at the exact moment it has no capacity spare. Walking away does the same thing from the other side. So does explaining yourself, and so does getting hurt that she has gone somewhere you cannot follow.
 
-Here is what works. Stay in the room. Drop your own breath. Let your steadiness give her body a different reference point. Her silence responds to presence, and it can change.
+Here is what works. Stay in the room. Drop your own breath. Let your steadiness give her body a different reference point. **Her silence responds to presence, and it can change.**
 
 ## When she says she is fine
 
 She says fine. The smile does not reach her eyes. The yes came a fraction of a second too fast, and her shoulders, which had begun to soften, came back up.
 
-Her mouth voted yes while her body voted no.
+**Her mouth voted yes while her body voted no.**
 
 This is the override. A woman whose clear no once created consequences learns to produce agreement automatically, before her mind has even found the no. She barely notices it herself.
 
 If you ask "are you sure you are okay?", she says yes, and the override deepens. Six days or six months later something erupts that seems to come from nowhere, and you are accused of missing what you were never shown.
 
-Do not interrogate her. Make the room safer than the override. Stay steady when something difficult is named. Stop making her responsible for your reaction. The override loosens over weeks, through evidence.
+Do not interrogate her. **Make the room safer than the override.** Stay steady when something difficult is named. Stop making her responsible for your reaction. The override loosens over weeks, through evidence.
 
 ## Before you reach
 
@@ -68,7 +68,7 @@ Ask. Out loud, plainly.
 
 *Where are you right now, on a scale of braced to open?*
 
-One word back is enough. *Braced. Fine. Fried.* Whatever it is, you are not fixing it and you are not taking it personally. You are finding out the weather before you walk outside in it.
+One word back is enough. *Braced. Fine. Fried.* Whatever it is, you are not fixing it and you are not taking it personally. **You are finding out the weather before you walk outside in it.**
 
 If the answer is braced, you do not reach. You just know, and knowing is the whole win. If the answer is open, that is when the hand you have been building evidence for gets to land.
 
@@ -80,7 +80,7 @@ A man wrote to me about his wife. They were, in his words, stuck in the roommate
 
 It changed something in her. He listened with what he called unshakable presence, and he told me it helped him know her better, and that she softened.
 
-Try the sentence. Then stop talking.
+**Try the sentence. Then stop talking.**
 
 ## Hover your hands
 

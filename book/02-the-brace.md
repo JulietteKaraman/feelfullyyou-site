@@ -30,7 +30,7 @@ If you picked this chapter, almost nothing is arriving. A hand lands on you and 
 
 I want you to hear something before anything else.
 
-Whatever this is, it is not a verdict on whether you love him.
+**Whatever this is, it is not a verdict on whether you love him.**
 
 ## A whole room, in ten seconds
 
@@ -52,7 +52,7 @@ Then I told them the cameras were rolling. Backs straightened, all at once.
 
 Nobody decided to do any of that. Nobody had time to.
 
-That is the half second. Your thought about the word came later. Your body moved first.
+That is the half second. Your thought about the word came later. **Your body moved first.**
 
 ## The kitchen
 
@@ -80,7 +80,7 @@ Something in my body started to soften its grip. Not all at once. Enough.
 
 Later, when we were both grounded, he said, "Tell me what happened for you there." I could answer from awareness, instead of reaction.
 
-Intimacy wears down in the small moments. The ones where your body says something, and it either gets met, or gets left.
+**Intimacy wears down in the small moments. The ones where your body says something, and it either gets met, or gets left.**
 
 ## What your body is bracing against
 
@@ -92,7 +92,7 @@ When Touch has meant one thing for long enough, the body stops reading the conta
 
 He puts his arms around you meaning I love you.
 
-Your body receives "here we go again."
+**Your body receives "here we go again."**
 
 Both of those are true accounts of the same fifteen seconds.
 
@@ -116,7 +116,7 @@ If that gets missed too, month after month, the body stops spending energy on si
 
 Then there is the quietest one of all.
 
-You said yes when your whole body said not tonight.
+**You said yes when your whole body said not tonight.**
 
 You thought you were being kind. Your body logged something else. It logged, *my no does not count here.* You can override a no a hundred times with good intentions, and the body keeps the count, because keeping the count is its job.
 
@@ -132,17 +132,17 @@ That was the first thing she said on the call, before I had asked a single quest
 
 She had done the books. The date nights. A tantra weekend that made her cry in a good way for about a fortnight. Then her husband reached for her in the kitchen, her shoulders came up around her ears, and she smiled and kept stirring the pan, and thought, *there it is again, the thing that is wrong with me.*
 
-Nothing was wrong with her. Her body was being accurate.
+**Nothing was wrong with her. Her body was being accurate.**
 
 She had been sold spontaneity. Spark, chemistry, it should just flow. So when it went quiet, she assumed the love had gone, because the love was supposed to keep it flowing all on its own.
 
-That story has it backwards. The body does not open on command, and it never did. It opens inside a container it trusts. Clear walls. A way in. A way back. A guarded body does not let go in open space. It lets go inside structure.
+That story has it backwards. **The body does not open on command, and it never did. It opens inside a container it trusts.** Clear walls. A way in. A way back. A guarded body does not let go in open space. It lets go inside structure.
 
 One of my VIP clients came to my house for a day and said something I have not stopped thinking about. "When I'm in your house, or when I'm with you, I try foods that I would never dare try, because I just feel like I can. If I don't like them, I just tell you, and I just don't eat them. Normally, I wouldn't do that."
 
 Food. Nothing to do with Touch. Which is why it is the best proof I have. She was feeling more because she was somewhere she could try a thing, stop it halfway, and nobody would make her finish it.
 
-That is what a container is.
+**That is what a container is.**
 
 ## Two ways desire arrives
 
@@ -172,11 +172,11 @@ You have probably tried all three.
 
 It is smaller, and much less romantic, than anything you have been sold.
 
-You take the destination off the table.
+**You take the destination off the table.**
 
 Out loud, for a fixed length of time, nothing is allowed to lead anywhere. That is the whole instruction.
 
-Once the body stops predicting the arc, a hand goes back to being a hand. It can finally be read on its own terms, instead of on years of forecast.
+**Once the body stops predicting the arc, a hand goes back to being a hand.** It can finally be read on its own terms, instead of on years of forecast.
 
 Here is a way to start. It takes three minutes.
 
@@ -201,9 +201,9 @@ It gets louder before it gets quieter.
 
 A body overridden for a long time, given a real opening, tells you the size of the backlog all at once. You might cry, or go very still, or feel something you had stopped expecting to feel. Nothing has gone wrong when that happens. That is a channel opening after a long time shut.
 
-Then it gets specific. The pulling away stops being one solid wall and starts arriving with information attached. That kind of contact, at that hour, with that behind it. Specific is workable. Specific can be asked about, and asked for differently.
+Then it gets specific. The pulling away stops being one solid wall and starts arriving with information attached. That kind of contact, at that hour, with that behind it. **Specific is workable.** Specific can be asked about, and asked for differently.
 
-Last, it gets neutral. A hand lands on you and it is just a hand.
+**Last, it gets neutral. A hand lands on you and it is just a hand.**
 
 The woman from the call came back to me some weeks into this. The first time her husband reached for her in the kitchen and her body did not brace, she cried. This time it was not the tantra-weekend kind that fades in a fortnight. Something had moved in the part of her that decides.
 
@@ -219,7 +219,7 @@ Here is the part nobody tells you. You already know how to do this. Think of how
 
 The difference is that with her, your own body gets activated first. Her closing touches something in you. The work is to notice your shoulders come up, and to stay anyway.
 
-Your steadiness is the safest thing you have.
+**Your steadiness is the safest thing you have.**
 
 ## Questions I get asked about The Brace
 
@@ -243,7 +243,7 @@ Your body has spent all day being climbed on, fed from and held by someone who c
 
 Your body braced because it learned something true, once, in a particular place, with a particular person or no person at all. It has not yet been told that this kitchen, this man, this moment is different.
 
-It can learn something else.
+**It can learn something else.**
 
 Are you being touched, or are you feeling it? In The Brace, very little is arriving, and that is your starting point, not your verdict.
 
