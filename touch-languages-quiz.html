@@ -61,6 +61,14 @@
   .btn{display:inline-block;text-decoration:none;cursor:pointer;border:none;font-family:var(--display);font-weight:500;font-size:.98rem;letter-spacing:.01em;padding:14px 32px;border-radius:10px;background:var(--gold-pale);color:var(--teal);transition:transform .2s,background .2s}
   .btn:hover{background:#e7d6a3;transform:translateY(-1px)}
   .btn.block{width:100%;padding:15px 0;text-align:center}
+  /* 6 Dec 2026: the book is the first door after the quiz; Confessions stays as the quiet second */
+  .bookcard{display:flex;gap:26px;align-items:center;max-width:640px;margin:34px auto 0;padding:24px;border:1px solid rgba(221,201,142,.38);border-radius:16px;background:rgba(254,252,250,.04);text-align:left}
+  .bookcard img{width:130px;height:auto;border-radius:4px;box-shadow:0 18px 40px rgba(0,0,0,.45);flex:none}
+  .bookcopy .rlabel{display:block;text-align:left}
+  .bookcopy h3{font-family:var(--display);font-weight:600;font-size:1.55rem;line-height:1.15;margin:6px 0 10px;color:var(--cream,#fefcfa)}
+  .bookcopy p{margin:0 0 18px;line-height:1.55;font-size:1rem}
+  @media (max-width:560px){.bookcard{flex-direction:column;text-align:center;padding:22px 18px}.bookcard img{width:120px}.bookcopy .rlabel{text-align:center}}
+
   .btn[disabled]{opacity:.4;pointer-events:none}
   @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(221,201,142,.45)}70%{box-shadow:0 0 0 16px rgba(221,201,142,0)}100%{box-shadow:0 0 0 0 rgba(221,201,142,0)}}
   .btn.pulse{animation:pulse 2.4s infinite}
@@ -595,6 +603,15 @@ try{if(localStorage.getItem('ffy-consent')==='yes')ffyLoadPixel();}catch(e){}
     <div class="rin">
       <h2 class="bandhead" id="ctaHead" style="text-align:center">Your full reading is in your inbox.</h2>
       <p class="bandtext" style="max-width:42ch;margin:18px auto 0;text-align:center">What it means for you, and a two minute touch from me to start with. Open it now.</p>
+      <div class="bookcard">
+        <img src="/media/where-did-the-touch-go-cover.jpg" alt="Where Did the Touch Go? by Juliette Karaman" width="130" loading="lazy">
+        <div class="bookcopy">
+          <span class="rlabel">After the quiz</span>
+          <h3>Where Did the Touch Go?</h3>
+          <p>Your pattern in full, and the way back. Fourteen chapters, five audio Touches in my voice, and your first 31 days. Your chapter opens first.</p>
+          <a class="btn" id="bookBtn" href="/where-did-the-touch-go?utm_source=quiz&amp;utm_medium=result" onclick="try{gtag('event','quiz_book_click')}catch(e){}">Get the book &middot; &pound;17</a>
+        </div>
+      </div>
       <div id="ctaBtnWrap" style="text-align:center;display:none;margin-top:32px;padding-top:28px;border-top:1px solid rgba(221,201,142,.28)">
         <p class="bandtext" id="ctaBody" style="max-width:42ch;margin:0 auto 20px;text-align:center"></p>
         <a class="btn" id="ctaBtn" href="/scrumptious-confessions-start">Build my first week</a>
