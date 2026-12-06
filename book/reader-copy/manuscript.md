@@ -374,7 +374,7 @@ You thought you were being kind. Your body logged something else. It logged, *my
 
 After enough of them, wanting stops arriving. It does not do this to punish anyone. Desire only comes to a body that trusts its no will be honoured, because desire is the body offering itself, and a body does not offer itself where it has learned it cannot say stop.
 
-None of this is a fault. Every one of these is an intelligent adaptation. Your body read the room and adjusted, the way bodies are built to.
+None of this is a fault. Every one of these is an intelligent adaptation. **Your body read the room and adjusted, the way bodies are built to.**
 
 ## She came to me certain it was her
 

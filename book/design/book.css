@@ -238,7 +238,8 @@ html { font-size:14.2pt !important; line-height:1.64 !important; }
 .cover h1{font-size:56pt}
 .cover .by{font-size:14pt}
 
-.chapter .story{margin:.55in 0 .6in;padding:.14in .1in .02in .3in;border-left:3.4pt solid #0D3535;page-break-inside:auto}
+.chapter .story{margin:.5in 0 .55in;padding:.2in .26in .06in .3in;background:#f3ead6;border-left:4pt solid #0D3535;border-radius:.05in;page-break-inside:auto}
+.chapter .story h2,.chapter .story h3{margin-top:.12in}
 .chapter .story p.storylabel{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:10.5pt;letter-spacing:.24em;text-transform:uppercase;color:#0D3535;margin:0 0 .12in !important;padding:0}
 .chapter .story p.storylabel::before{content:"\2726\00a0\00a0";color:#A88538}
 .chapter .story p{font-size:13.6pt}

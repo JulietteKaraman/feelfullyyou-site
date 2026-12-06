@@ -365,6 +365,36 @@ STORIES = {  # chapter file prefix: [(paragraph starts with, following paragraph
  '11-': [('A woman who is a relationship coach', 2, 'What clients tell me')],
 }
 
+STORY_SECTIONS = {  # chapter prefix: [(h2 title, label)]; '__intro__' = everything before the first h2
+ '01-': [('__intro__', 'A story from a call'), ('How I learned to read a room', 'My story')],
+ '02-': [('The kitchen', 'My story'), ('She came to me certain it was her', 'A client story')],
+ '04-': [('Yes, or nothing', 'My story'), ('Yes, please', 'My story')],
+ '05-': [('Remembering a part I had shut down', 'My story')],
+ '09-': [('The night of the fire', 'My story'), ('The night I was fourteen', 'My story'), ('What my psyche kept for me', 'My story'), ('Nobody asked me', 'My story')],
+ '10-': [('The first crossing', 'My story'), ('The ceremony', 'My story'), ('The moat', 'My story'), ('Anouk', 'My story'), ('My father', 'My story'), ('My mother', 'My story')],
+ '11-': [('The man on the Tube', 'My story'), ('Somebody raises the men', 'My story'), ('What one session could not do', 'A couple I worked with')],
+ '14-': [('This is not an ending', 'A last word')],
+}
+
+def story_sections(body, f):
+    for title, label in STORY_SECTIONS.get(f[:3], []):
+        wrap = lambda inner: '<div class="story"><p class="storylabel">' + label + '</p>' + inner + '</div>'
+        if title == '__intro__':
+            m = re.search(r'<h2', body)
+            if m and m.start() > 0:
+                body = wrap(body[:m.start()]) + body[m.start():]
+            continue
+        m = re.search(r'<h2[^>]*>\s*' + re.escape(title).replace('\\ ', ' ') + r'\s*</h2>', body)
+        if not m:
+            m = re.search(r'<h2[^>]*>[^<]*' + re.escape(title.split()[0]) + r'[^<]*</h2>', body)
+            print('WARN loose match', f, title) if m else print('WARN missing section', f, title)
+        if not m:
+            continue
+        nxt = re.search(r'<h2', body[m.end():])
+        end = m.end() + nxt.start() if nxt else len(body)
+        body = body[:m.start()] + wrap(body[m.start():end]) + body[end:]
+    return body
+
 def stories(body, f):
     for pre, n, label in STORIES.get(f[:3], []):
         ps = list(re.finditer(r'<p(?: class="[^"]*")?>.*?</p>', body, re.S))
@@ -411,6 +441,7 @@ def build():
         for q in PULLS.get(f, []):
             body = add_pull(body, q)
         body = leads(body)
+        body = story_sections(body, f)
         body = stories(body, f)
         if f.startswith('00-'):
             body = before_start(body)
