@@ -227,7 +227,7 @@ That was the moment I recognised that I needed to take care of a lot of people.
 
 I got very good at it.
 
-Years later I was married, with four children, still taking care of everyone. One night our son asked whether he could at least try for boarding school, like his friends. I told him to ask his dad. His dad said, "That's not what I had in mind for you." I saw my son's face fall.
+Years later I was married, with four children, still taking care of everyone. One night our eldest son asked whether he could at least try for boarding school, like his friends. I told him to ask his dad. His dad said, "That's not what I had in mind for you." I saw my son's face fall.
 
 We fought. My husband said, "Maybe we should get divorced."
 
