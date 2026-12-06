@@ -370,14 +370,16 @@ STORY_SECTIONS = {  # chapter prefix: [(h2 title, label)]; '__intro__' = everyth
  '02-': [('The kitchen', 'My story'), ('She came to me certain it was her', 'A client story')],
  '04-': [('Yes, or nothing', 'My story'), ('Yes, please', 'My story')],
  '05-': [('Remembering a part I had shut down', 'My story')],
- '09-': [('The night of the fire', 'My story'), ('The night I was fourteen', 'My story'), ('What my psyche kept for me', 'My story'), ('Nobody asked me', 'My story')],
- '10-': [('The first crossing', 'My story'), ('The ceremony', 'My story'), ('The moat', 'My story'), ('Anouk', 'My story'), ('My father', 'My story'), ('My mother', 'My story')],
+ '09-': [('The night of the fire', 'Nobody asked me', 'My story')],
+ '10-': [('The first crossing', 'My mother', 'My story')],
  '11-': [('The man on the Tube', 'My story'), ('Somebody raises the men', 'My story'), ('What one session could not do', 'A couple I worked with')],
  '14-': [('This is not an ending', 'A last word')],
 }
 
 def story_sections(body, f):
-    for title, label in STORY_SECTIONS.get(f[:3], []):
+    for item in STORY_SECTIONS.get(f[:3], []):
+        title, label = item[0], item[-1]
+        last = item[1] if len(item) == 3 else None
         wrap = lambda inner: '<div class="story"><p class="storylabel">' + label + '</p>' + inner + '</div>'
         if title == '__intro__':
             m = re.search(r'<h2', body)
@@ -390,8 +392,13 @@ def story_sections(body, f):
             print('WARN loose match', f, title) if m else print('WARN missing section', f, title)
         if not m:
             continue
-        nxt = re.search(r'<h2', body[m.end():])
-        end = m.end() + nxt.start() if nxt else len(body)
+        endm = m
+        if last:
+            endm = re.search(r'<h2[^>]*>\s*' + re.escape(last) + r'\s*</h2>', body)
+            if not endm:
+                print('WARN missing end section', f, last); continue
+        nxt = re.search(r'<h2', body[endm.end():])
+        end = endm.end() + nxt.start() if nxt else len(body)
         body = body[:m.start()] + wrap(body[m.start():end]) + body[end:]
     return body
 
