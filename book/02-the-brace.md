@@ -98,9 +98,9 @@ Both of those are true accounts of the same fifteen seconds.
 
 I know how a body learns this. For years I was very good at being touched while being somewhere else entirely. I could be making a shopping list, planning tomorrow, waiting for it to be over. From the outside, nobody would ever have known.
 
-Every time I tolerated a Touch, my body learned something. It learned that a hand arriving means brace. Get through it. Leave if you need to.
+Every time I tolerated a Touch, my body learned something. It learned that **a hand arriving means brace. Get through it. Leave if you need to.**
 
-So years later, a hand I really did want, from someone I loved, landed on me, and my shoulders still climbed. My breath still stopped. My body was doing exactly what I had taught it to do.
+So years later, a hand I really did want, from someone I loved, landed on me, and my shoulders still climbed. My breath still stopped. **My body was doing exactly what I had taught it to do.**
 
 ## The order a body says no
 

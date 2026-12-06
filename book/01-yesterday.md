@@ -22,7 +22,7 @@ She said to me, on the call, "Why can I feel it with a man whose surname I don't
 
 Then, before I had said anything at all: "What is wrong with me?"
 
-Nothing is wrong with her.
+**Nothing is wrong with her.**
 
 I want to say that first, because there is a good chance you recognise some part of this. You might be her. You might be him, standing in a kitchen with your hands suddenly feeling like the wrong thing to be holding. Some weeks you might be both.
 
@@ -30,7 +30,7 @@ I want to say that first, because there is a good chance you recognise some part
 
 All day, at every point of contact, a body asks one question. It asks it below thinking, faster than any thought she could narrate.
 
-What does this cost me?
+**What does this cost me?**
 
 With the instructor, the answer was nothing. No history. No outcome to protect. Nineteen years of meaning were not loaded into one hand on one calf. There was nobody to disappoint and nothing to lose. So her body stayed loose, and the pleasure could move, because the pleasure was free.
 
@@ -41,7 +41,7 @@ Every time she has frozen and watched his face fall.
 The question she can feel inside the Touch, even when he does not mean to ask it.
 The price of getting it wrong again.
 
-Her body read his hands as high stakes. From the outside that looks like she has gone off him. From the inside it is close to the opposite. The more a Touch matters, the more carefully the body guards it. The man she loves most gets the most guarded body, because he is the one she cannot afford to be wrong with.
+Her body read his hands as high stakes. From the outside that looks like she has gone off him. From the inside it is close to the opposite. **The more a Touch matters, the more carefully the body guards it.** The man she loves most gets the most guarded body, because he is the one she cannot afford to be wrong with.
 
 ## The loop
 
@@ -62,7 +62,7 @@ One couple had not had sex in twenty-three years. He had stopped reaching long a
 
 Three months. We took the stakes out of his hands one practice at a time. She called what happened a second honeymoon.
 
-I tell you that because I want you to know where this can go. A body that has closed is waiting for the Touch to cost less.
+I tell you that because I want you to know where this can go. **A body that has closed is waiting for the Touch to cost less.**
 
 ## Yesterday
 
@@ -82,7 +82,7 @@ You do not have to fix any of it. You do not have to decide what it means.
 
 Just notice what your body did with an ordinary day.
 
-Then ask the question this whole book comes back to. Of everything that touched you yesterday, were you being touched, or were you feeling it?
+Then ask the question this whole book comes back to. Of everything that touched you yesterday, **were you being touched, or were you feeling it?**
 
 ## How I learned to read a room
 
@@ -94,7 +94,7 @@ I was a little girl in Holland, and I could feel the tension between the adults 
 
 <div class="photo narrow"><img src="img/little.jpg"><p class="cap">Me, the little one.</p></div>
 
-That is the first thing I ever learned about Touch, though I would not have called it that for fifty years. If I gave something, the room got lighter. If the room got lighter, I was safe.
+That is the first thing I ever learned about Touch, though I would not have called it that for fifty years. **If I gave something, the room got lighter. If the room got lighter, I was safe.**
 
 ### Seven
 
@@ -126,7 +126,7 @@ I did not sleep. I was torn between the family I had built and the woman I was b
 
 We still loved each other. We walked into the lawyer's office having already agreed the houses, the belongings and how we would share the children. Ten years later, every Christmas, we are all at one table, and he is still my best friend.
 
-I divorced my husband without knowing why. My body knew.
+**I divorced my husband without knowing why. My body knew.**
 
 So I went looking. At 44, I was walking around in a red T-shirt that said "orgasm expert". My eldest asked me, very politely, to make my profile private. His friends already thought I was a MILF.
 
