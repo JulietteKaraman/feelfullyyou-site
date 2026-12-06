@@ -32,7 +32,7 @@ Hear me guide you. Tap a button on your phone, or scan the code.
 
 **Say it out loud** (Chapter 4). Tell an empty kitchen how you want to be touched, in detail.
 
-**A Touch Date with a partner** (Chapters 2 and 11). Three minutes. Nothing leads anywhere. Either of you can stop. One word each at the end. Then fifteen minutes, then thirty.
+**A Touch Date with a partner** (Chapters 2 and 11). Three minutes. Nothing leads to sex. Either of you can stop. One word each at the end. Then fifteen minutes, then thirty.
 
 **Stay one breath longer** (Chapter 5). Wherever you would normally let go, stay one breath more.
 

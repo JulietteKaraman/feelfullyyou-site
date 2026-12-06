@@ -44,7 +44,7 @@ Write one word afterwards. If the word is "nothing", write "nothing". After a fe
 
 Keep both. Now say one thing out loud every day about what you want. The tea. The lights. Which side of the bed. Small is fine. Small is the point.
 
-If you have a partner, have your first Touch Date together. Three minutes, with a timer, twice this week. Nothing leads anywhere. Each of you says one word at the end.
+If you have a partner, have your first Touch Date together. Three minutes, with a timer, twice this week. Nothing leads to sex. Each of you says one word at the end.
 
 Once this week, try the conversation. One question, three answers.
 

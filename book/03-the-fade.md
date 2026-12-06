@@ -91,7 +91,7 @@ The way back is the opposite of a grand gesture. You go so small it feels almost
 Try this tonight.
 
 **A Touch Date with a partner**
-Ask him for three minutes of Touch that is not allowed to lead anywhere. A hand on your arm. Your back stroked. You receive, and that is all. Nothing to perform, nothing to give back.
+Ask him for three minutes of Touch that is not allowed to lead to sex. A hand on your arm. Your back stroked. You receive, and that is all. Nothing to perform, nothing to give back.
 
 While it happens, do one thing with your attention. Do not chase whether it feels sexy. Notice what your body is doing, in plain physical facts. Warmth here. Tightness there. A flutter. A held breath. A wish to pull away.
 
@@ -132,7 +132,7 @@ Another woman had not been intimate with anyone for over five years. After one T
 
 **She ran out of room.**
 
-Do not ask for more. Ask for three minutes that lead nowhere, and let her have all of it.
+Do not ask for more. Ask for three minutes that are not allowed to lead to sex, and let her have all of it.
 
 ## Questions I get asked about The Fade
 

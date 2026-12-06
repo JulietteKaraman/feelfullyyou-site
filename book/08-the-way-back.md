@@ -56,7 +56,7 @@ One woman told me, *"When I get triggered, I now ask: what would Juliette do?"*
 
 Everything else in this chapter is the same idea. You do not start with the five-hour session.
 
-A Touch Date is timed, and it is non-sexual. One of you touches, and one of you receives, with nowhere for it to go. You start at three minutes. When three minutes feels easy, you try fifteen. Then thirty. Your body says yes at each step before you take the next.
+A Touch Date is timed, and it is non-sexual. One of you touches, and one of you receives, with sex off the table. You start at three minutes. When three minutes feels easy, you try fifteen. Then thirty. Your body says yes at each step before you take the next.
 
 Every Sunday morning, my fiancé Alex and I have our Touch Date. Forty-five to ninety minutes. Phones in another room. A timer on.
 

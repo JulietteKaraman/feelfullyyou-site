@@ -172,16 +172,16 @@ You have probably tried all three.
 
 It is smaller, and much less romantic, than anything you have been sold.
 
-**You take the destination off the table.**
+**You take sex off the table.**
 
-Out loud, for a fixed length of time, nothing is allowed to lead anywhere. That is the whole instruction.
+Out loud, for a fixed length of time, nothing is allowed to lead to sex. That is the whole instruction. It is still leading somewhere. It is leading to connection.
 
 **Once the body stops predicting the arc, a hand goes back to being a hand.** It can finally be read on its own terms, instead of on years of forecast.
 
 Here is a way to start. It takes three minutes.
 
 **A Touch Date with a partner**
-Set a timer for three minutes. Agree before you begin that nothing will lead anywhere, and that either of you can stop at any time. Then sit, or stand, with a hand resting on an arm or a shoulder. Nothing more. When the timer ends, stop, and each say one word.
+Set a timer for three minutes. Agree before you begin that nothing will lead to sex, and that either of you can stop at any time. Then sit, or stand, with a hand resting on an arm or a shoulder. Nothing more. When the timer ends, stop, and each say one word.
 
 That is a Touch Date. It is the smallest one. If you can, do the self-touch date below first, for a few days, and then ask for this one.
 

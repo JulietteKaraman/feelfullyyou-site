@@ -244,7 +244,7 @@ She is not being unfair. For a long time, a hand from you has come with a destin
 
 **Do not try to explain the need. Prove the direction.**
 
-**Reach with nowhere to go, and then actually go nowhere.** A hand on her shoulder as you pass behind her. A palm flat between her shoulder blades. Your fingers brushing hers as you hand something over. Then leave, without a hopeful face waiting to see how it landed.
+**Reach with no sex attached, and then keep it that way.** A hand on her shoulder as you pass behind her. A palm flat between her shoulder blades. Your fingers brushing hers as you hand something over. Then leave, without a hopeful face waiting to see how it landed.
 
 Do this for a fortnight before you say a word.
 

@@ -430,16 +430,16 @@ You have probably tried all three.
 
 It is smaller, and much less romantic, than anything you have been sold.
 
-**You take the destination off the table.**
+**You take sex off the table.**
 
-Out loud, for a fixed length of time, nothing is allowed to lead anywhere. That is the whole instruction.
+Out loud, for a fixed length of time, nothing is allowed to lead to sex. That is the whole instruction. It is still leading somewhere. It is leading to connection.
 
 **Once the body stops predicting the arc, a hand goes back to being a hand.** It can finally be read on its own terms, instead of on years of forecast.
 
 Here is a way to start. It takes three minutes.
 
 **A Touch Date with a partner**
-Set a timer for three minutes. Agree before you begin that nothing will lead anywhere, and that either of you can stop at any time. Then sit, or stand, with a hand resting on an arm or a shoulder. Nothing more. When the timer ends, stop, and each say one word.
+Set a timer for three minutes. Agree before you begin that nothing will lead to sex, and that either of you can stop at any time. Then sit, or stand, with a hand resting on an arm or a shoulder. Nothing more. When the timer ends, stop, and each say one word.
 
 That is a Touch Date. It is the smallest one. If you can, do the self-touch date below first, for a few days, and then ask for this one.
 
@@ -609,7 +609,7 @@ The way back is the opposite of a grand gesture. You go so small it feels almost
 Try this tonight.
 
 **A Touch Date with a partner**
-Ask him for three minutes of Touch that is not allowed to lead anywhere. A hand on your arm. Your back stroked. You receive, and that is all. Nothing to perform, nothing to give back.
+Ask him for three minutes of Touch that is not allowed to lead to sex. A hand on your arm. Your back stroked. You receive, and that is all. Nothing to perform, nothing to give back.
 
 While it happens, do one thing with your attention. Do not chase whether it feels sexy. Notice what your body is doing, in plain physical facts. Warmth here. Tightness there. A flutter. A held breath. A wish to pull away.
 
@@ -650,7 +650,7 @@ Another woman had not been intimate with anyone for over five years. After one T
 
 **She ran out of room.**
 
-Do not ask for more. Ask for three minutes that lead nowhere, and let her have all of it.
+Do not ask for more. Ask for three minutes that are not allowed to lead to sex, and let her have all of it.
 
 ## Questions I get asked about The Fade
 
@@ -923,7 +923,7 @@ She is not being unfair. For a long time, a hand from you has come with a destin
 
 **Do not try to explain the need. Prove the direction.**
 
-**Reach with nowhere to go, and then actually go nowhere.** A hand on her shoulder as you pass behind her. A palm flat between her shoulder blades. Your fingers brushing hers as you hand something over. Then leave, without a hopeful face waiting to see how it landed.
+**Reach with no sex attached, and then keep it that way.** A hand on her shoulder as you pass behind her. A palm flat between her shoulder blades. Your fingers brushing hers as you hand something over. Then leave, without a hopeful face waiting to see how it landed.
 
 Do this for a fortnight before you say a word.
 
@@ -1609,7 +1609,7 @@ One woman told me, *"When I get triggered, I now ask: what would Juliette do?"*
 
 Everything else in this chapter is the same idea. You do not start with the five-hour session.
 
-A Touch Date is timed, and it is non-sexual. One of you touches, and one of you receives, with nowhere for it to go. You start at three minutes. When three minutes feels easy, you try fifteen. Then thirty. Your body says yes at each step before you take the next.
+A Touch Date is timed, and it is non-sexual. One of you touches, and one of you receives, with sex off the table. You start at three minutes. When three minutes feels easy, you try fifteen. Then thirty. Your body says yes at each step before you take the next.
 
 Every Sunday morning, my fiancé Alex and I have our Touch Date. Forty-five to ninety minutes. Phones in another room. A timer on.
 
@@ -1998,7 +1998,7 @@ Do this together.
 
 **Ask first.** *Do you have three minutes? No agenda.*
 
-**Set the walls.** A timer for three minutes. Nothing leads anywhere. Either of you can stop at any time.
+**Set the walls.** A timer for three minutes. Nothing leads to sex. Either of you can stop at any time.
 
 **Anchor.** Touch Base together. Thumb to forefinger, one slow breath each.
 
@@ -2069,7 +2069,7 @@ Write one word afterwards. If the word is "nothing", write "nothing". After a fe
 
 Keep both. Now say one thing out loud every day about what you want. The tea. The lights. Which side of the bed. Small is fine. Small is the point.
 
-If you have a partner, have your first Touch Date together. Three minutes, with a timer, twice this week. Nothing leads anywhere. Each of you says one word at the end.
+If you have a partner, have your first Touch Date together. Three minutes, with a timer, twice this week. Nothing leads to sex. Each of you says one word at the end.
 
 Once this week, try the conversation. One question, three answers.
 
@@ -2290,7 +2290,7 @@ Everything in this book on one page, so you can find it again.
 
 **Say it out loud** (Chapter 4). Tell an empty kitchen how you want to be touched, in detail.
 
-**A Touch Date with a partner** (Chapters 2 and 11). Three minutes. Nothing leads anywhere. Either of you can stop. One word each at the end. Then fifteen minutes, then thirty.
+**A Touch Date with a partner** (Chapters 2 and 11). Three minutes. Nothing leads to sex. Either of you can stop. One word each at the end. Then fifteen minutes, then thirty.
 
 **Stay one breath longer** (Chapter 5). Wherever you would normally let go, stay one breath more.
 

@@ -114,7 +114,7 @@ Do this together.
 
 **Ask first.** *Do you have three minutes? No agenda.*
 
-**Set the walls.** A timer for three minutes. Nothing leads anywhere. Either of you can stop at any time.
+**Set the walls.** A timer for three minutes. Nothing leads to sex. Either of you can stop at any time.
 
 **Anchor.** Touch Base together. Thumb to forefinger, one slow breath each.
 
