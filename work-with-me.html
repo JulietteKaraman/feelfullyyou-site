@@ -564,6 +564,13 @@ try{if(localStorage.getItem('ffy-consent')==='yes')ffyLoadPixel();}catch(e){}
 @media(max-width:1000px){.wm .lt{min-height:320px}}
 
 /* 7 Dec 2026: streamlined four ways in */
+.d-also{font-size:14px;color:var(--brown);margin:14px 0 0!important}.d-also a{color:var(--ink);text-decoration:underline}
+.ww-book{max-width:900px;margin:10px auto 60px;padding:0 22px;display:grid;grid-template-columns:220px 1fr;gap:40px;align-items:center}
+.ww-book img{width:100%;box-shadow:0 20px 40px -20px rgba(0,0,0,.35)}
+.ww-book h2{font-family:var(--display);font-weight:700;font-size:clamp(1.6rem,3vw,2.1rem);color:var(--ink);margin:0 0 10px}
+.ww-book p{color:var(--brown);line-height:1.6;margin:0 0 16px}
+.ww-book .d-btns{display:flex;gap:10px;flex-wrap:wrap}
+@media(max-width:700px){.ww-book{grid-template-columns:1fr;text-align:center}.ww-book img{max-width:200px;margin:0 auto}.ww-book .d-btns{justify-content:center}}
 .ww-jump{max-width:640px;margin:32px auto 0;display:grid;gap:10px;text-align:left}
 .ww-jump a{display:flex;gap:14px;align-items:center;padding:16px 20px;background:#fff;border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:3px;text-decoration:none;color:var(--ink);font-weight:500;font-size:1.02rem}
 .ww-jump a span{font-family:var(--display);font-weight:700;color:var(--gold-deep)}
@@ -629,9 +636,10 @@ try{if(localStorage.getItem('ffy-consent')==='yes')ffyLoadPixel();}catch(e){}
       <p class="d-n">01 · On your own</p>
       <p class="d-q">You want to begin tonight, at home.</p>
       <h2>Scrumptious Confessions</h2>
-      <p>My app. A confession from me every Monday, your questions answered anonymously every Thursday, and programmes that open for you month by month.</p>
+      <p>My membership, with every one of my programmes inside it, opening for you month by month. Plus a confession from me every Monday, and your questions answered anonymously every Thursday.</p>
       <p class="d-p">£111 a month · 7 days free</p>
       <div class="d-btns"><a class="d-btn" href="/scrumptious-confessions">See Scrumptious Confessions</a></div>
+      <p class="d-also">Or one thing at a time: <a href="/cards">the Cards, £55</a> · <a href="/touch-map">the Touch Map, £197</a></p>
     </div>
   </article>
   <article class="door flip" id="door-2">
@@ -663,10 +671,12 @@ try{if(localStorage.getItem('ffy-consent')==='yes')ffyLoadPixel();}catch(e){}
     <div class="d-tx">
       <p class="d-n">04 · Couples</p>
       <p class="d-q">You want this for the two of you.</p>
-      <h2>Back in Touch</h2>
-      <p>About two hours with me, online. I show you what's really happening between you, and what it will take.</p>
-      <p class="d-p">£1,111</p>
-      <div class="d-btns"><a class="d-btn" href="/back-in-touch">See Back in Touch</a></div>
+      <h2>Back in Touch, then The Beginning</h2>
+      <p>Start with Back in Touch: about two hours with me, online, where I show you what's really happening between you. Then six months together, if you want to go all the way.</p>
+      <div class="d-two">
+        <a class="d-opt" href="/back-in-touch"><b>Back in Touch</b><span>Start here · £1,111</span></a>
+        <a class="d-opt" href="/the-beginning"><b>The Beginning</b><span>Six months · £15,000</span></a>
+      </div>
     </div>
   </article>
 </section>
@@ -675,6 +685,16 @@ try{if(localStorage.getItem('ffy-consent')==='yes')ffyLoadPixel();}catch(e){}
   <p>Not sure which way in is yours?</p>
   <a class="d-btn ghost" href="/touch-reset-quiz">Take the free two-minute quiz</a>
   <p class="ww-free">Not ready yet? <a href="/try-one-free">Try one Touch Point, free &rarr;</a></p>
+</section>
+
+<section class="ww-book">
+  <img src="media/where-did-the-touch-go-cover.jpg" alt="Where Did the Touch Go? book cover" loading="lazy">
+  <div>
+    <p class="ww-kick">My book</p>
+    <h2>Where Did the Touch Go?</h2>
+    <p>Are you being touched, or are you feeling it? Real client stories and simple daily practices, to begin on your own, at your own pace.</p>
+    <div class="d-btns"><a class="d-btn" href="https://buy.stripe.com/cNi8wO21Ja5a3Pv32B0co2I">Buy the book · £17</a> <a class="d-btn ghost" href="/where-did-the-touch-go">Look inside</a></div>
+  </div>
 </section>
 
 <section class="ww-proof">
