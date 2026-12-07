@@ -239,6 +239,14 @@ try{if(localStorage.getItem('ffy-consent')==='yes')ffyLoadPixel();}catch(e){}
         <input type="email" id="email" name="email" placeholder="your@email.com" required>
       </div>
       <div class="field">
+        <label for="i-am">I am a</label>
+        <select id="i-am" name="i-am" required>
+          <option value="" disabled selected>Choose one</option>
+          <option value="Woman">Woman</option>
+          <option value="Man">Man</option>
+        </select>
+      </div>
+      <div class="field">
         <label for="place">What are you applying for?</label>
         <select id="place" name="place" required>
           <option value="" disabled selected>Choose one</option>
