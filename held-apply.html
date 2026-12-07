@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="robots" content="noindex">
+<title>Apply for HELD · Juliette Karaman</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;1,6..96,400&family=Jost:wght@400;500&family=Poppins:wght@700&display=swap">
+<style>
+:root{--green:#0d3535;--cream:#fbf7f1;--sand:#efe5d8;--gold:#ddc98e;--yellow:#f3e2a6;--copper:#b0643c;--ochre:#a88538;--mute:#4a5452;
+--serif:'Bodoni Moda','Didot',Georgia,serif;--sans:'Jost','Futura',Arial,sans-serif;color-scheme:light}
+*{box-sizing:border-box}
+html,body{background:var(--cream)}
+body{margin:0;color:var(--green);font-family:var(--sans);font-size:17px;line-height:1.7;letter-spacing:.03em}
+img{max-width:100%;display:block}
+.bar{background:var(--green);color:#fff;padding:20px max(28px,env(safe-area-inset-left,0px))}
+.bar .logo{font-family:'Poppins',sans-serif;font-weight:700;font-size:19px}.bar .logo b{color:var(--gold)}
+.wrap{display:grid;grid-template-columns:.85fr 1.15fr;min-height:100vh}
+.side{position:relative;background:#070707}
+.side img{position:sticky;top:0;width:100%;height:100vh;object-fit:cover;object-position:center 30%}
+.side .over{position:absolute;left:0;right:0;bottom:0;padding:48px;background:linear-gradient(0deg,rgba(7,7,7,.85),transparent);color:#fff}
+.main{padding:clamp(56px,7vw,100px) clamp(24px,6vw,90px)}
+.caps{font-weight:500;font-size:13px;letter-spacing:.3em;text-transform:uppercase;color:var(--ochre)}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(2.8rem,5vw,4.4rem);line-height:1.05;margin:14px 0 26px}
+h1 i{color:var(--copper)}
+.intro p{max-width:56ch;color:var(--mute);margin:0 0 14px}
+.intro .inv{font-family:var(--serif);font-size:1.5rem;color:var(--green);margin:26px 0 8px}
+form{margin-top:56px}
+.q{padding:30px 0;border-top:1px solid rgba(168,133,56,.3)}
+.ql{display:grid;grid-template-columns:54px 1fr;gap:6px;font-family:var(--serif);font-size:clamp(1.3rem,2vw,1.6rem);line-height:1.3;margin-bottom:16px}
+.qn{color:var(--copper);font-size:1.1rem;padding-top:6px}
+.ql em{color:var(--copper);font-style:normal}
+.hint{display:block;font-family:var(--sans);font-size:15px;color:var(--mute);margin-top:6px;letter-spacing:.02em}
+input[type=text],input[type=email],textarea{width:100%;margin-left:0;font:17px var(--sans);color:var(--green);background:#fff;border:1px solid rgba(13,53,53,.22);border-radius:10px;padding:14px 16px}
+input:focus,textarea:focus{outline:2px solid var(--gold);border-color:var(--gold)}
+.q>input,.q>textarea,.q>.opts{margin-left:54px;width:calc(100% - 54px)}
+.opts{display:flex;flex-wrap:wrap;gap:10px}
+.opt input{position:absolute;opacity:0}
+.opt span{display:inline-block;padding:11px 20px;border:1px solid rgba(13,53,53,.3);border-radius:999px;cursor:pointer;font-size:15.5px;background:#fff}
+.opt input:checked+span{background:var(--green);color:#fff;border-color:var(--green)}
+.opt input:focus-visible+span{outline:2px solid var(--gold)}
+.send{margin-top:44px;text-align:center}
+.send p{font-family:var(--serif);font-size:1.5rem;margin:0 0 24px}
+.pill{background:var(--yellow);color:var(--green);border:0;font:500 14px var(--sans);letter-spacing:.3em;text-transform:uppercase;padding:19px 46px;border-radius:999px;cursor:pointer;box-shadow:0 10px 24px -12px rgba(0,0,0,.4)}
+.pill:hover,.pill:focus-visible{background:var(--gold);outline:none}
+.thanks{text-align:center;padding:80px 0}
+.thanks h2{font-family:var(--serif);font-weight:400;font-size:2.6rem;margin:0 0 16px}
+.note{font-size:13px;color:var(--mute);text-align:center;margin-top:20px}
+@media (max-width:900px){.wrap{grid-template-columns:1fr}.side img{position:relative;height:55vh}.q>input,.q>textarea,.q>.opts{margin-left:0;width:100%}.ql{grid-template-columns:40px 1fr}}
+</style>
+<header class="bar"><a class="logo" href="/" style="color:inherit;text-decoration:none">Feel Fully <b>You</b></a></header>
+<div class="wrap">
+ <aside class="side"><img src="/media/held/ess01.jpg" alt="Juliette with both arms raised, laughing"></aside>
+ <main class="main">
+  <div class="intro">
+   <div class="caps">HELD · Apply for your place</div>
+   <h1>For the one who holds everyone, <i>and is ready to be held.</i></h1>
+   <p>Six months of private mentorship with me. Your place is secured with a deposit, and the rest is paid in full or on a payment plan.</p>
+   <p>If your body is already saying yes, fill this in. It takes about ten minutes, and your answers come straight to me. If we're a fit, I'll send you the next step.</p>
+  </div>
+  <form id="f" name="held-application" method="POST" action="/held-thank-you" data-netlify="true" netlify-honeypot="bot-field"><input type="hidden" name="form-name" value="held-application"><p hidden><label>Leave empty <input name="bot-field"></label></p><div class="q"><label class="ql"><span class="qn">01</span><span>Your full name <em>*</em></span></label><input id="name" type="text" name="name" required placeholder=""></div><div class="q"><label class="ql"><span class="qn">02</span><span>Email <em>*</em></span></label><input id="email" type="email" name="email" required placeholder=""></div><div class="q"><label class="ql"><span class="qn">03</span><span>I am a <em>*</em></span></label><div class="opts"><label class="opt"><input type="radio" name="i-am" value="Woman" required><span>Woman</span></label><label class="opt"><input type="radio" name="i-am" value="Man"><span>Man</span></label></div></div><div class="q"><label class="ql"><span class="qn">04</span><span>Where in the world are you? <em>*</em><span class="hint">So I know if we can meet in person.</span></span></label><input id="where" type="text" name="where" required placeholder=""></div><div class="q"><label class="ql"><span class="qn">05</span><span>Instagram, or wherever you're visible</span></label><input id="socials" type="text" name="socials" placeholder=""></div><div class="q"><label class="ql"><span class="qn">06</span><span>Your relationship right now <em>*</em></span></label><div class="opts"><label class="opt"><input type="radio" name="status" value="Single" required><span>Single</span></label><label class="opt"><input type="radio" name="status" value="Dating"><span>Dating</span></label><label class="opt"><input type="radio" name="status" value="In a relationship"><span>In a relationship</span></label><label class="opt"><input type="radio" name="status" value="Married"><span>Married</span></label><label class="opt"><input type="radio" name="status" value="It's complicated"><span>It's complicated</span></label></div></div><div class="q"><label class="ql"><span class="qn">07</span><span>Tell me about your life right now. Your business or work, love, family, body. <em>*</em><span class="hint">Details. Nothing is too much here.</span></span></label><textarea id="life" name="life" required rows="4" placeholder=""></textarea></div><div class="q"><label class="ql"><span class="qn">08</span><span>What's working well right now? <em>*</em></span></label><textarea id="working" name="working" required rows="4" placeholder=""></textarea></div><div class="q"><label class="ql"><span class="qn">09</span><span>What's not working? <em>*</em><span class="hint">No need to hold back. Call it like it is.</span></span></label><textarea id="not-working" name="not-working" required rows="4" placeholder=""></textarea></div><div class="q"><label class="ql"><span class="qn">10</span><span>What happens in your body when someone reaches for you? <em>*</em></span></label><textarea id="body" name="body" required rows="4" placeholder=""></textarea></div><div class="q"><label class="ql"><span class="qn">11</span><span>What's calling you to work with me privately, now? <em>*</em></span></label><textarea id="why-now" name="why-now" required rows="4" placeholder=""></textarea></div><div class="q"><label class="ql"><span class="qn">12</span><span>What patterns are you done with? <em>*</em></span></label><textarea id="patterns" name="patterns" required rows="4" placeholder=""></textarea></div><div class="q"><label class="ql"><span class="qn">13</span><span>Six months from now, you feel held. What does a day in your life look like?</span></label><textarea id="six-months" name="six-months" rows="4" placeholder=""></textarea></div><div class="q"><label class="ql"><span class="qn">14</span><span>Where are you craving the most support?<span class="hint">Tick all that apply.</span></span></label><div class="opts"><label class="opt"><input type="checkbox" name="support" value="Feeling Touch again"><span>Feeling Touch again</span></label><label class="opt"><input type="checkbox" name="support" value="Letting go of control and being led"><span>Letting go of control and being led</span></label><label class="opt"><input type="checkbox" name="support" value="My relationship or marriage"><span>My relationship or marriage</span></label><label class="opt"><input type="checkbox" name="support" value="My business, and how I lead"><span>My business, and how I lead</span></label><label class="opt"><input type="checkbox" name="support" value="Relationships at work: my team, partners, clients"><span>Relationships at work: my team, partners, clients</span></label><label class="opt"><input type="checkbox" name="support" value="Dating, or letting someone close again"><span>Dating, or letting someone close again</span></label><label class="opt"><input type="checkbox" name="support" value="Panic and anxiety in my body"><span>Panic and anxiety in my body</span></label><label class="opt"><input type="checkbox" name="support" value="Sexual trauma"><span>Sexual trauma</span></label><label class="opt"><input type="checkbox" name="support" value="Being seen, and stopping playing small"><span>Being seen, and stopping playing small</span></label><label class="opt"><input type="checkbox" name="support" value="Turn-on, desire and pleasure"><span>Turn-on, desire and pleasure</span></label><label class="opt"><input type="checkbox" name="support" value="All of it, honestly"><span>All of it, honestly</span></label></div></div><div class="q"><label class="ql"><span class="qn">15</span><span>Have you worked with a therapist, coach or mentor before? What was that like?</span></label><textarea id="before" name="before" rows="4" placeholder=""></textarea></div><div class="q"><label class="ql"><span class="qn">16</span><span>Are you ready to do this, with me beside you? <em>*</em></span></label><div class="opts"><label class="opt"><input type="radio" name="ready" value="Yes, let's go" required><span>Yes, let's go</span></label><label class="opt"><input type="radio" name="ready" value="I'm finding my courage"><span>I'm finding my courage</span></label><label class="opt"><input type="radio" name="ready" value="I want to say yes, and I have a few questions"><span>I want to say yes, and I have a few questions</span></label></div></div><div class="q"><label class="ql"><span class="qn">17</span><span>Are you in a position to invest £12,000 in yourself now? <em>*</em><span class="hint">There is no wrong answer.</span></span></label><div class="opts"><label class="opt"><input type="radio" name="invest" value="Yes, in full" required><span>Yes, in full</span></label><label class="opt"><input type="radio" name="invest" value="Yes, on a payment plan"><span>Yes, on a payment plan</span></label><label class="opt"><input type="radio" name="invest" value="Not right now"><span>Not right now</span></label></div></div><div class="q"><label class="ql"><span class="qn">18</span><span>Anything else I should know before we step into this together?</span></label><textarea id="else" name="else" rows="4" placeholder=""></textarea></div>
+   <div class="send"><p>If your body is a yes, send it, and trust that.</p><button class="pill" type="submit">Send my application</button></div>
+  </form>
+  <div class="thanks" id="t" hidden><div class="caps">Received</div><h2>Thank you.</h2><p>Your answers come straight to me. I'll be in touch personally.</p></div>
+ </main>
+</div>
+
+</html>
