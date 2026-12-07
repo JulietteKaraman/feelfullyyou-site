@@ -727,6 +727,20 @@ try{if(localStorage.getItem('ffy-consent')==='yes')ffyLoadPixel();}catch(e){}
   .mz .credit{padding:60px 24px 70px;font-size:11px}
 }
 </style>
+<style>/* 7 Dec 2026: stop portrait photos being cropped into wide banners */
+.mz .why img{aspect-ratio:3/2;object-position:center}
+.mz .dare img{aspect-ratio:2/3;object-position:center top}
+.mz .turn img{aspect-ratio:auto}
+@media(min-width:1000px){
+  .mz .cover img{object-fit:contain;background:#000}
+  .mz .why img{height:auto;min-height:0;max-height:none;aspect-ratio:3/2;object-fit:cover}
+  .mz .dare{background:#000}
+  .mz .dare img{height:min(92vh,960px);width:auto;max-width:100%;margin:0 auto;aspect-ratio:auto;object-fit:contain}
+  .mz .dare .box{top:calc(min(92vh,960px) - 64px)}
+  .mz .turn .wrap{background:#000}
+  .mz .turn img{height:min(92vh,960px);width:auto;max-width:100%;margin:0 0 0 auto;object-fit:contain}
+}
+</style>
 <div class="mz"><div class="col">
 
 <section class="pg cover">
