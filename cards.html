@@ -332,6 +332,11 @@
 .sm-row a{color:inherit;text-decoration:underline}
 .sm-row span{opacity:.5}
 @media(max-width:640px){.sm-row{flex-direction:column}.sm-row span{display:none}}
+
+.faq-item summary{cursor:pointer;list-style:none;font-family:var(--display,Poppins,sans-serif);font-weight:600;font-size:1.1rem;display:flex;justify-content:space-between;gap:16px;padding:6px 0}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:"+";color:#a88538;font-size:1.3rem}
+.faq-item[open] summary::after{content:"\2013"}
 </style>
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -655,30 +660,24 @@ try{if(localStorage.getItem('ffy-consent')==='yes')ffyLoadPixel();}catch(e){}
     <h2>What you might be wondering.</h2>
   </div>
   <div class="faq-list">
-    <div class="faq-item reveal">
-      <h3>Do we need to download an app?</h3>
+    <details class="faq-item reveal"><summary>Do we need to download an app?</summary>
       <p>The cards are browser-based. They work on any phone, tablet, or laptop. No download required.</p>
-    </div>
-    <div class="faq-item reveal">
-      <h3>Is this a subscription?</h3>
+    </details>
+    <details class="faq-item reveal"><summary>Is this a subscription?</summary>
       <p>One-time payment. Permanent access. No recurring charges.</p>
-    </div>
-    <div class="faq-item reveal">
-      <h3>Can I use these alone?</h3>
+    </details>
+    <details class="faq-item reveal"><summary>Can I use these alone?</summary>
       <p>Yes. Choose On your own and you get five minutes with one prompt. Write one answer, or speak it out loud, then take a breath and give the next.</p>
-    </div>
-    <div class="faq-item reveal">
-      <h3>What is the difference between the decks?</h3>
+    </details>
+    <details class="faq-item reveal"><summary>What is the difference between the decks?</summary>
         <p>They all work the same way: one card, fifteen minutes, three answers. <strong>Couples</strong> is for the two of you. <strong>Friends &amp; Family</strong> is for everyone else. <strong>31 Days Closer</strong> gives you one card a day, already in order. <strong><a href="/trust-and-repair" style="color:inherit">Trust &amp; Repair</a></strong> and the <strong><a href="/holiday-survival-kit" style="color:inherit">Holiday Survival Kit</a></strong> live in the same app.</p>
-    </div>
-    <div class="faq-item reveal">
-      <h3>Can I buy more decks later?</h3>
+    </details>
+    <details class="faq-item reveal"><summary>Can I buy more decks later?</summary>
       <p>Yes. Own one deck and the other is £35, so you never pay twice for the same cards.</p>
-    </div>
-    <div class="faq-item reveal">
-      <h3>Can I get them printed?</h3>
+    </details>
+    <details class="faq-item reveal"><summary>Can I get them printed?</summary>
       <p>Yes, the same prompts come as <a href="/physical-cards" style="color:inherit;text-decoration:underline">printed decks</a>, posted to your door. Everything on this page is the app.</p>
-    </div>
+    </details>
   </div>
 </section>
 
