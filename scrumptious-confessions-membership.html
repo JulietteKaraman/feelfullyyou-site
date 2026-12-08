@@ -326,6 +326,17 @@ summary{color:#fefcfa}
 #final .final .gift b{color:#ddc98e!important}
 #final .final .price small{color:rgba(254,252,250,.72)!important}
 #final .final .note a{color:#ddc98e!important}
+
+/* 8 Dec 2026: slim top menu, same links and order as the Scrumptious Touch Reset page */
+.top{background:var(--bg);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:16px}
+.top .brand{font-family:var(--display);font-weight:600;font-size:18px;color:var(--cream);text-decoration:none;white-space:nowrap}
+.top nav{display:flex;gap:22px}
+.top nav a{font-size:12.5px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--cream);text-decoration:none;white-space:nowrap}
+.top nav a:hover{color:var(--gold)}
+.top nav a.nm{display:none}
+.top nav a[aria-current]{color:var(--gold);border-bottom:1px solid currentColor;padding-bottom:2px}
+@media (max-width:760px){.top nav a.nd{display:none}.top nav a.nm{display:inline}.top nav{gap:16px}.top nav a{font-size:11px;letter-spacing:.12em}.top .brand{font-size:16px}}
 </style>
 <script>
 /* Juliette 19 Nov 2026: card in now, nothing charged and nothing opens until Monday.
@@ -342,6 +353,12 @@ if(Date.now()>=Date.UTC(2026,10,23,0,0,0))document.documentElement.classList.add
 }
 </style></head>
 <body>
+
+<!-- TOP MENU (8 Dec 2026) -->
+<div class="top"><div class="wrap">
+  <a class="brand" href="/">Feel Fully You</a>
+  <nav aria-label="Main navigation"><a class="nd" href="/work-with-me#door-1" aria-current="true">On your own</a><a class="nd" href="/scrumptious-touch-reset">Group</a><a class="nd" href="/work-with-me#door-3">One to one</a><a class="nd" href="/work-with-me#door-4">Couples</a><a class="nm" href="/work-with-me">Work with me</a><a href="/about">About</a></nav>
+</div></div>
 
 <!-- 1. HERO -->
 <header class="hero s-black" id="join">
