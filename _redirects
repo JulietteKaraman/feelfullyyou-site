@@ -5,6 +5,9 @@
 # Root only: the printed deck QR (shop.feelfullyyou.com/cards-1) still goes to the cards via the next line.
 https://shop.feelfullyyou.com/  https://feelfullyyou.com/  301!
 https://shop.feelfullyyou.com/*  https://feelfullyyou.com/my-cards/  301!
+# 8 Dec 2026: Private sessions page taken down (Juliette); one-to-one options live on Work with me.
+/private-sessions       /work-with-me#door-3   301!
+/private-sessions.html  /work-with-me#door-3   301!
 # 2 Nov 2026: the men's funnel bites moved into the app. Stripe's after-payment address stays
 # the same, and past buyers land in the new version too. The old pages stay in the repo as backup.
 /when-she-stops-reaching  https://app.feelfullyyou.com/practice/when-she-stops-reaching  301!
