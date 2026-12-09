@@ -134,7 +134,7 @@ So I went looking. At 44, I was walking around in a red T-shirt that said "orgas
 
 I did not go looking with a plan. I followed one thing, then the next. I trusted it was the next step, the next breadcrumb.
 
-Every training I did, I did first for me. The EMDR. The hypnotherapy. Somatic Experiencing. The death doula work. **I did not collect my trainings. I needed every single one, first to help myself, then to help you.**
+Every training I did, I did first for me. The EMDR. The hypnotherapy. Somatic Experiencing. Working as a dominatrix, where every scene had a no built into it. The death doula work. **I did not collect my trainings. I needed every single one, first to help myself, then to help you.**
 
 Some of it made no sense at all. I trained with a shaman. I did a lot of sacred medicine. I could not have told you why I was sent to a Bufo ceremony, and it is where I learned to channel. You will meet that in Chapter 10. I went anyway, because every step of the way I had learned to trust my body. **Was it a yes, or was it a no?** I did not always need to understand why.
 
