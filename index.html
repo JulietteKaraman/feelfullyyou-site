@@ -479,7 +479,7 @@ try{if(localStorage.getItem('ffy-consent')==='yes')ffyLoadPixel();}catch(e){}
     <p class="sub reveal" style="margin-top:14px">So you can understand what your body is telling you, know what you want, and communicate it.</p>
     <div class="hero-cta reveal">
       <a href="#ways" class="btn light">Find your way in</a>
-      <a href="#about" class="btn ghost" style="border-color:var(--gold-pale);color:var(--gold-pale)">Meet Juliette</a>
+      <a href="/about" class="btn ghost" style="border-color:var(--gold-pale);color:var(--gold-pale)">Meet Juliette</a>
     </div>
     <p class="reveal" style="margin-top:22px;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-pale);font-weight:600">For women &middot; For men &middot; For couples</p>
   </div>
@@ -511,18 +511,41 @@ try{if(localStorage.getItem('ffy-consent')==='yes')ffyLoadPixel();}catch(e){}
   <p class="h2-more"><a href="/work-with-me">See all the ways in, with prices &rarr;</a> &nbsp;·&nbsp; <a href="/touch-reset-quiz">Not sure? Take the free quiz &rarr;</a></p>
 </section>
 
-<section class="h2-method">
-  <div class="h2-mi">
-    <p class="h2-kick">My method</p>
-    <h2>The Touch Reset</h2>
-    <p class="h2-lead">Being touched and actually feeling touch are two different things. Every practice has edges, so your body knows it's safe to stay.</p>
-    <div class="h2-tools">
-      <div><b>Touch Base®</b><span>Thumb to forefinger. "I am safe right now."</span></div>
-      <div><b>Touch Dates</b><span>Timed touch, from three minutes up to thirty.</span></div>
-      <div><b>The Dyad</b><span>One card, fifteen minutes, three answers.</span></div>
-      <div><b>The Touch Map™</b><span>Your body mapped green, orange and red.</span></div>
+<section class="h3m">
+  <style>
+  .h3m{background:#d8dfe1;padding:96px 28px}
+  .h3m-in{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:5fr 7fr;gap:60px;align-items:center}
+  .h3m-ph{position:relative;isolation:isolate}
+  .h3m-ph img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}
+  .h3m-ph:after{content:"";position:absolute;inset:18px -18px -18px 18px;border:1px solid #b08a3e;z-index:-1}
+  .h3m-kick{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#8a6d2c;font-weight:600;margin:0 0 12px}
+  .h3m h2{font-family:var(--display,'Poppins',sans-serif);font-weight:700;font-size:clamp(2.2rem,4.4vw,3.4rem);line-height:1.02;letter-spacing:-.03em;color:#070707;margin:0 0 20px}
+  .h3m-pull{font-family:var(--display,'Poppins',sans-serif);font-weight:700;font-size:clamp(1.3rem,2.3vw,1.75rem);line-height:1.25;color:#8a6d2c;margin:0 0 12px}
+  .h3m-lead{font-size:1.08rem;line-height:1.6;color:#1c1714;margin:0 0 30px;max-width:46ch}
+  .h3m-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .h3m-grid div{background:#fefcfa;padding:22px 22px 20px;border-top:3px solid #b08a3e}
+  .h3m-grid i{display:block;font-style:normal;font-family:var(--display,'Poppins',sans-serif);font-weight:700;font-size:2rem;line-height:1;color:#DDC98E;margin-bottom:8px}
+  .h3m-grid b{display:block;font-family:var(--display,'Poppins',sans-serif);font-size:1.12rem;color:#070707;margin-bottom:6px}
+  .h3m-grid span{font-size:.96rem;line-height:1.55;color:#3a332e}
+  .h3m-links{margin:26px 0 0;font-size:.98rem}
+  .h3m-links a{color:#0D3535;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+  @media(max-width:880px){.h3m-in{grid-template-columns:1fr;gap:40px}.h3m-ph{max-width:420px}.h3m-grid{grid-template-columns:1fr}}
+  </style>
+  <div class="h3m-in">
+    <div class="h3m-ph"><img src="media/activation/hands-heart-bw.jpg" alt="Juliette's hands resting on a body, black and white" loading="lazy"></div>
+    <div>
+      <p class="h3m-kick">My method</p>
+      <h2>The Touch Reset</h2>
+      <p class="h3m-pull">A body that's scanning can't receive touch. It's too busy keeping watch.</p>
+      <p class="h3m-lead">So my method starts with safety, then touch, then a map you keep.</p>
+      <div class="h3m-grid">
+        <div><i>01</i><b>Touch Base®</b><span>Thumb to forefinger. "I am safe right now." Your anchor, before anyone touches you.</span></div>
+        <div><i>02</i><b>The Dyad</b><span>One card, fifteen minutes, a timer. Your body knows the shape of the conversation, so it can stop guarding.</span></div>
+        <div><i>03</i><b>Touch Dates</b><span>Timed touch, from three minutes up to thirty. It ends when the timer ends, so your body can stop watching for the exit.</span></div>
+        <div><i>04</i><b>The Touch Map™</b><span>Your body mapped green, orange and red, once it feels safe enough to tell you.</span></div>
+      </div>
+      <p class="h3m-links"><a href="#ways">Start The Touch Reset: choose your way in &rarr;</a> &nbsp;·&nbsp; <a href="/about">Why I created it &rarr;</a></p>
     </div>
-    <p class="h2-more"><a href="/touch">Discover The Touch Reset &rarr;</a></p>
   </div>
 </section>
 
@@ -588,6 +611,52 @@ try{if(localStorage.getItem('ffy-consent')==='yes')ffyLoadPixel();}catch(e){}
   </div>
   </div>
 </section>
+
+<!-- ============================================================
+     SUBSTACK
+     ============================================================ -->
+<section class="substack-sec">
+  <div class="grid">
+    <a href="https://substack.com/@juliettekaraman" class="feature reveal" aria-label="What the Body Knows on Substack">
+      <img src="/whatthebodyknows.jpg" alt="What the Body Knows" loading="lazy" decoding="async">
+    </a>
+    <div class="copy">
+      <div class="eyebrow reveal" style="margin-bottom:12px">What the Body Knows &middot; my Substack</div>
+      <h2 class="reveal">Where the work <span class="it">goes long.</span></h2>
+      <p class="reveal" style="font-family:var(--display);font-weight:600;font-style:italic;color:var(--ink);font-size:1.15rem;margin:-4px 0 10px">Still following the breadcrumbs.</p>
+      <p class="reveal">Some essays are personal. Some take you inside a session. Some are the methodology itself, opened up so you can see what I am actually doing in the room.</p>
+      <div class="eyebrow reveal" style="margin:30px 0 4px">Start with</div>
+      <div class="starts">
+        <div class="t reveal">Dear Men Who Love Women<span>For the partner who has stopped reaching.</span></div>
+        <div class="t reveal">What Her Body Is Telling You<span>The three signals most couples miss.</span></div>
+        <div class="t reveal">Why It Was So Spicy at the Beginning<span>What felt like love was recognition.</span></div>
+      </div>
+      <a href="https://substack.com/@juliettekaraman" class="btn reveal">Read here</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     THE FINAL TOUCH
+     ============================================================ -->
+<div class="final-touch">
+  <div class="ft-image">
+    <img src="https://feelfullyyou.com/media/687a548bce9e18c2d7e9b2bd.jpeg" alt="The Final Touch" loading="lazy" decoding="async">
+  </div>
+  <div class="ft-copy">
+    <div class="ft-eyebrow reveal">Sacred threshold work</div>
+    <h2 class="reveal">The Final Touch</h2>
+    <p class="reveal">End-of-life presence.</p>
+    <p class="reveal">Sacred threshold work.</p>
+    <p class="reveal">For those preparing to leave, or those loving someone through it.</p>
+    <p class="reveal em">Fully personal. Held with discretion and reverence.</p>
+    <div class="ft-cta reveal">
+      <a href="/contact" class="btn">Enquire About The Final Touch</a>
+      <a href="/grief-duality-process" class="btn ghost" style="border-color:var(--gold-pale);color:var(--gold-pale)">Free grief meditation &rarr;</a>
+    </div>
+    <p class="reveal" style="font-family:'Poppins',sans-serif;font-weight:700;color:var(--gold-pale);font-size:clamp(18px,2.4vw,24px);letter-spacing:-.01em;margin-top:20px">Being touched isn't the same as feeling touch. Patterns can be changed.</p>
+  </div>
+</div>
 
 <section class="press">
   <div class="wrap">

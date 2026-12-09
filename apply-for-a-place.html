@@ -239,6 +239,10 @@ try{if(localStorage.getItem('ffy-consent')==='yes')ffyLoadPixel();}catch(e){}
         <input type="email" id="email" name="email" placeholder="your@email.com" required>
       </div>
       <div class="field">
+        <label for="whatsapp">Your WhatsApp number</label>
+        <input type="tel" id="whatsapp" name="whatsapp" placeholder="So I can message you if we're a fit" autocomplete="tel" required>
+      </div>
+      <div class="field">
         <label for="i-am">I am a</label>
         <select id="i-am" name="i-am" required>
           <option value="" disabled selected>Choose one</option>
@@ -260,11 +264,20 @@ try{if(localStorage.getItem('ffy-consent')==='yes')ffyLoadPixel();}catch(e){}
         <label for="why-now">Why now?</label>
         <textarea id="why-now" name="why-now" placeholder="A line or two is plenty." required></textarea>
       </div>
+      <div class="field">
+        <label for="talk-first">How would you like to talk first?</label>
+        <select id="talk-first" name="talk-first" required>
+          <option value="" disabled selected>Choose one</option>
+          <option value="A call with you">A call with you</option>
+          <option value="Messages on WhatsApp first">Messages on WhatsApp first</option>
+          <option value="I'm ready, send me the payment link">I'm ready, send me the payment link</option>
+        </select>
+      </div>
       <button type="submit" class="submit-btn">Apply for a place</button>
     </form>
     <div id="applyThanks" hidden>
       <h2>I have it.</h2>
-      <p class="sub">You'll hear from me.</p>
+      <p class="sub">Your answers come straight to me. If we're a fit, I'll message you on WhatsApp, and we'll take it from there, on a call if you'd like one.</p>
     </div>
   </div>
 </section>
