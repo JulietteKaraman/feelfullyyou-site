@@ -322,17 +322,15 @@ try{if(localStorage.getItem('ffy-consent')==='yes')ffyLoadPixel();}catch(e){}
       <div class="dropdown more-g">
         <span class="mg-h">Start here</span>
         <a href="/about">About Juliette</a>
+        <a href="/touch">The Method</a>
         <a href="/touch-reset-quiz">Where did the touch go? Free quiz</a>
         <a href="/free-resources">Free Resources</a>
         <span class="mg-h">Read and listen</span>
-        <a href="/podcast">Podcast</a>
         <a href="/essays">Essays</a>
+        <a href="/podcast">Podcast</a>
         <a href="/questions/">Questions</a>
-        <a href="/touch">The Method</a>
-        <span class="mg-h">Media</span>
-        <a href="/media-and-pr">Media &amp; PR</a>
-        <a href="/press">Press</a>
-        <a href="/press-kit">Press kit</a>
+        <span class="mg-h">Press and speaking</span>
+        <a href="/media-and-pr">Speaking, press and press kit</a>
         <span class="mg-sep"></span>
         <a href="/contact">Contact</a>
       </div>
@@ -353,17 +351,15 @@ try{if(localStorage.getItem('ffy-consent')==='yes')ffyLoadPixel();}catch(e){}
   <a href="/shop">Shop</a>
   <span class="mg-h">Start here</span>
   <a href="/about">About Juliette</a>
+  <a href="/touch">The Method</a>
   <a href="/touch-reset-quiz">Where did the touch go? Free quiz</a>
   <a href="/free-resources">Free Resources</a>
   <span class="mg-h">Read and listen</span>
-  <a href="/podcast">Podcast</a>
   <a href="/essays">Essays</a>
+  <a href="/podcast">Podcast</a>
   <a href="/questions/">Questions</a>
-  <a href="/touch">The Method</a>
-  <span class="mg-h">Media</span>
-  <a href="/media-and-pr">Media &amp; PR</a>
-  <a href="/press">Press</a>
-  <a href="/press-kit">Press kit</a>
+  <span class="mg-h">Press and speaking</span>
+  <a href="/media-and-pr">Speaking, press and press kit</a>
   <span class="mg-sep"></span>
   <a href="/contact">Contact</a>
 </nav>
@@ -635,7 +631,17 @@ try{if(localStorage.getItem('ffy-consent')==='yes')ffyLoadPixel();}catch(e){}
 .d-opt span{font-size:14px;color:var(--brown)}
 .d-opt:hover{background:var(--gold);color:#fff}.d-opt:hover span{color:#fff}
 .ww-quiz{text-align:center;padding:40px 22px 60px}
-.ww-quiz2{background:#fbf7f1;padding:70px 24px 80px}
+#door-4 .el-frame{order:2}
+@media(max-width:900px){#door-4 .el-frame{order:0}}
+.ww-book-band{background:#0d3535;padding:80px 0}
+.ww-book-band .ww-book{margin:0 auto;grid-template-columns:1fr 240px}
+.ww-book-band .ww-book img{order:2;box-shadow:0 30px 60px rgba(0,0,0,.45)}
+.ww-book-band .ww-kick{color:#ddc98e}
+.ww-book-band .ww-book h2{color:#fbf7f1}
+.ww-book-band .ww-book p{color:rgba(251,247,241,.82)}
+.ww-book-band .d-btn.ghost{color:#ddc98e;border-color:#ddc98e}
+@media(max-width:700px){.ww-book-band .ww-book{grid-template-columns:1fr}.ww-book-band .ww-book img{order:0}}
+.ww-quiz2{background:#dde3e4;padding:70px 24px 80px}
 .ww-quiz2 .wq-in{max-width:1000px;margin:0 auto;display:grid;grid-template-columns:340px 1fr;gap:60px;align-items:center}
 .ww-quiz2 img{width:100%;height:auto;display:block}
 .ww-quiz2 .wq-kick{font:600 13px/1.4 Inter,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#b08a3e;margin:0 0 12px}
@@ -650,6 +656,20 @@ try{if(localStorage.getItem('ffy-consent')==='yes')ffyLoadPixel();}catch(e){}
 .ww-quiz2 .wq-tp span span{display:block;font-size:14px;line-height:1.45}
 .ww-quiz2 .wq-tp em{display:block;font-style:normal;font:700 .95rem Poppins,sans-serif;color:#b08a3e;margin-top:4px}
 @media(max-width:760px){.ww-quiz2 .wq-tp{margin-left:auto;margin-right:auto}}
+.wm-hero+.cred{padding:22px 28px 26px;border-top:1px solid rgba(176,138,62,.25);border-bottom:1px solid rgba(176,138,62,.25);background:#fbf7f1}
+.wm-hero+.cred .cred-stat{margin-bottom:10px}
+.wm-hero+.cred .logos{margin-bottom:8px}
+.wm-hero+.cred .logos img{filter:brightness(0) opacity(.55)}
+.ww-quiz2.slim{padding:44px 24px 40px}
+.ww-quiz2.slim .wq-in{max-width:1100px;grid-template-columns:120px 1fr 380px;gap:34px}
+.ww-quiz2.slim .wq-in>img{width:120px}
+.ww-quiz2.slim h2{font-size:clamp(1.4rem,2.4vw,1.8rem);margin:0 0 8px}
+.ww-quiz2.slim .wq-txt p{font-size:16px;margin:0 0 14px}
+.ww-quiz2.slim .wq-kick{font-size:12px;margin:0 0 8px}
+.ww-quiz2.slim .wq-tp{margin:0;max-width:none}
+.ww-quiz2.slim .wq-q{text-align:center;font-size:14px;margin:22px 0 0}
+.ww-quiz2.slim .wq-q a{color:inherit;text-decoration:underline;text-decoration-color:#b08a3e;text-underline-offset:3px}
+@media(max-width:900px){.ww-quiz2.slim .wq-in{grid-template-columns:1fr;text-align:center}.ww-quiz2.slim .wq-in>img{margin:0 auto;width:110px}.ww-quiz2.slim .wq-tp{margin:0 auto;max-width:420px}}
 .ww-quiz2 .wq-small{font-size:15px;margin:14px 0 0}
 .ww-quiz2 .wq-small a{color:inherit;text-decoration:underline;text-decoration-color:#b08a3e;text-underline-offset:3px}
 @media(max-width:760px){.ww-quiz2 .wq-in{grid-template-columns:1fr;gap:30px;text-align:center}.ww-quiz2 img{max-width:260px;margin:0 auto}}
@@ -725,6 +745,11 @@ try{if(localStorage.getItem('ffy-consent')==='yes')ffyLoadPixel();}catch(e){}
     </div>
   </div>
 </section>
+<!-- AS SEEN IN STRIP -->
+<style>.ffy-seen{background:linear-gradient(110deg,#9c7631 0%,#c9a65c 22%,#e6d099 40%,#b8913f 58%,#dcc184 78%,#a07a33 100%);padding:22px 20px 24px;text-align:center}.ffy-seen p{margin:0 0 12px;font:600 11px/1.4 Inter,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#fff;opacity:.92}.ffy-seen div{display:flex;flex-wrap:wrap;gap:14px 34px;align-items:center;justify-content:center;max-width:1100px;margin:0 auto}.ffy-seen img{height:22px;width:auto;max-width:104px;object-fit:contain;filter:brightness(0) invert(1);opacity:.95}@media(max-width:600px){.ffy-seen div{gap:12px 22px}.ffy-seen img{height:17px}}</style>
+<section class="ffy-seen" aria-label="As seen in"><p>As seen in</p><div><img src="https://feelfullyyou.com/media/672266601f25a7590d252591.png" alt="Forbes" loading="lazy" decoding="async"><img src="https://feelfullyyou.com/media/6722666046dc7a0bb395dcb1.png" alt="The Times" loading="lazy" decoding="async"><img src="https://feelfullyyou.com/media/672266637253cd083c119486.png" alt="The Telegraph" loading="lazy" decoding="async"><img src="https://feelfullyyou.com/media/672266609ccb72239f428c53.png" alt="Newsweek" loading="lazy" decoding="async"><img src="https://feelfullyyou.com/media/672266600ab7e4e765e90e7f.png" alt="NBC" loading="lazy" decoding="async"><img src="https://feelfullyyou.com/media/67226660306434f9c2828ee5.png" alt="ABC" loading="lazy" decoding="async"><img src="https://feelfullyyou.com/media/672266627253cd865b119485.png" alt="TED" loading="lazy" decoding="async"><img src="https://feelfullyyou.com/media/67226660e141300c3c4236e2.png" alt="Mindvalley" loading="lazy" decoding="async"><img src="https://feelfullyyou.com/media/672266609ccb72e4c5428c52.png" alt="Marie Claire" loading="lazy" decoding="async"><img src="https://feelfullyyou.com/media/6722666030643409dd828ee6.png" alt="ITV" loading="lazy" decoding="async"></div></section>
+
+
 </div>
 
 <section class="h2-ways" id="ways" style="padding-top:10px">
@@ -836,30 +861,6 @@ try{if(localStorage.getItem('ffy-consent')==='yes')ffyLoadPixel();}catch(e){}
 </section>
 </div>
 
-<section class="ww-quiz2">
-  <div class="wq-in">
-    <img src="media/quiz-in-phone.jpg" alt="The free quiz, Where did the touch go?, open on a phone" loading="lazy">
-    <div>
-      <p class="wq-kick">Not sure which way in is yours?</p>
-      <h2>Take the free <em>two-minute quiz.</em></h2>
-      <p>Sixteen quick taps. Your body answers. Then you know where to start.</p>
-      <a class="d-btn" href="/touch-reset-quiz">Take the free quiz</a>
-      <a class="wq-tp" href="/try-one-free"><img src="media/tp-taste-itv-poster.jpg" alt="Juliette feeding a strawberry to a woman with her eyes closed" loading="lazy"><span><small>Not ready yet?</small><strong>Try one Touch Point, free</strong><span>Three minutes, a strawberry, and my voice walking you both through it.</span><em>Free &rarr;</em></span></a>
-      <p class="wq-small">Questions? Email <a href="mailto:support@feelfullyyou.com">support@feelfullyyou.com</a> or message me on Instagram, <a href="https://www.instagram.com/juliettekaraman/">@juliettekaraman</a>.</p>
-    </div>
-  </div>
-</section>
-
-<section class="ww-book">
-  <img src="media/where-did-the-touch-go-cover.jpg" alt="Where Did the Touch Go? book cover" loading="lazy">
-  <div>
-    <p class="ww-kick">My book</p>
-    <h2>Where Did the Touch Go?</h2>
-    <p>Are you being touched, or are you feeling it? Real client stories and simple daily practices, to begin on your own, at your own pace.</p>
-    <div class="d-btns"><a class="d-btn" href="https://buy.stripe.com/cNi8wO21Ja5a3Pv32B0co2I">Buy the book · £17</a> <a class="d-btn ghost" href="/where-did-the-touch-go">Look inside</a></div>
-  </div>
-</section>
-
 <section class="ww-proof">
   <p class="ww-kick">In their own words</p>
   <div class="ww-msgs">
@@ -868,25 +869,43 @@ try{if(localStorage.getItem('ffy-consent')==='yes')ffyLoadPixel();}catch(e){}
     <figure><img src="/media/testimonials/man-no-and-yes-clean.jpg" alt="Message from Victor: As a man at times it is difficult to feel." loading="lazy"><figcaption>Victor</figcaption></figure>
   </div>
 </section>
+
+
+
+
+<section class="ww-book-band"><div class="ww-book">
+  <img src="media/where-did-the-touch-go-cover.jpg" alt="Where Did the Touch Go? book cover" loading="lazy">
+  <div>
+    <p class="ww-kick">My book</p>
+    <h2>Where Did the Touch Go?</h2>
+    <p>Are you being touched, or are you feeling it? Real client stories and simple daily practices, to begin on your own, at your own pace.</p>
+    <div class="d-btns"><a class="d-btn" href="https://buy.stripe.com/cNi8wO21Ja5a3Pv32B0co2I">Buy the book · £17</a> <a class="d-btn ghost" href="/where-did-the-touch-go">Look inside</a></div>
+  </div>
+</div></section>
+
+<section class="ww-quiz2 slim">
+  <div class="wq-in">
+    <img src="media/quiz-in-phone.png" alt="The free quiz, Where did the touch go?, open on a phone" loading="lazy">
+    <div class="wq-txt">
+      <p class="wq-kick">Still not sure which way in is yours?</p>
+      <h2>Take the free <em>two-minute quiz.</em></h2>
+      <p>Sixteen quick taps. Your body answers.</p>
+      <a class="d-btn" href="/touch-reset-quiz">Take the free quiz</a>
+    </div>
+    <a class="wq-tp" href="/try-one-free"><img src="media/tp-taste-itv-poster.jpg" alt="Juliette feeding a strawberry to a woman with her eyes closed" loading="lazy"><span><small>Or try one free</small><strong>One Touch Point, free</strong><span>Three minutes, a strawberry, and my voice.</span><em>Free &rarr;</em></span></a>
+  </div>
+  <p class="wq-q">Questions? Email <a href="mailto:support@feelfullyyou.com">support@feelfullyyou.com</a> or message me on Instagram, <a href="https://www.instagram.com/juliettekaraman/">@juliettekaraman</a>.</p>
+</section>
+
+
+
+
+
+
+
 </main>
 
-<!-- CREDIBILITY -->
-<section class="cred">
-  <p class="cred-stat reveal">As seen and heard in</p>
-  <div class="logos reveal">
-    <img src="https://feelfullyyou.com/media/672266601f25a7590d252591.png" alt="Forbes">
-    <img src="https://feelfullyyou.com/media/6722666046dc7a0bb395dcb1.png" alt="The Times" loading="lazy" decoding="async">
-    <img src="https://feelfullyyou.com/media/672266609ccb72e4c5428c52.png" alt="Marie Claire" loading="lazy" decoding="async">
-    <img src="https://feelfullyyou.com/media/6722666030643409dd828ee6.png" alt="ITV" loading="lazy" decoding="async">
-    <img src="https://feelfullyyou.com/media/672266637253cd083c119486.png" alt="The Telegraph" loading="lazy" decoding="async">
-    <img src="https://feelfullyyou.com/media/672266609ccb72239f428c53.png" alt="Newsweek" loading="lazy" decoding="async">
-    <img src="https://feelfullyyou.com/media/672266600ab7e4e765e90e7f.png" alt="NBC" loading="lazy" decoding="async">
-    <img src="https://feelfullyyou.com/media/67226660306434f9c2828ee5.png" alt="ABC" loading="lazy" decoding="async">
-    <img src="https://feelfullyyou.com/media/672266627253cd865b119485.png" alt="TED" loading="lazy" decoding="async">
-    <img src="https://feelfullyyou.com/media/67226660e141300c3c4236e2.png" alt="Mindvalley" loading="lazy" decoding="async">
-  </div>
-  <p class="pod reveal">Podcast top 2.5% globally</p>
-</section>
+
 
 <footer>
   <div style="margin-bottom:10px;font-family:'Poppins',sans-serif;font-weight:700;color:var(--gold-pale);letter-spacing:-.01em">Feel Fully You</div>
