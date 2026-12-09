@@ -120,6 +120,8 @@ This is why trying harder fails. Relaxing on purpose, being present, talking you
 
 It is also why you can love him and still brace. Love lives in your mind and in your history together. Scanning lives in your nervous system, and your nervous system only listens to what has happened to it, not to what you know.
 
+This is what I mean by the tiger. It is whatever your body is watching for. It might be a person, a mood, a memory, or nothing at all. It does not have to be in the room for the watching to go on.
+
 None of this is a fault. Your body learned to scan because, once, scanning worked. It got you through.
 
 So the work is not to make yourself feel. **The work is to give the watcher nothing left to watch.** The rest of this book does that, and the order it does it in is not an accident.

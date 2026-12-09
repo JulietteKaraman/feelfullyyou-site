@@ -140,7 +140,9 @@ Some of it made no sense at all. I trained with a shaman. I did a lot of sacred 
 
 That trust is why I have been able to hold people at the end of their lives, my own family included.
 
-Looking back, every one of them was a breadcrumb. It is why I sign off every Substack essay the same way: *Still following the breadcrumbs.* They all showed me the same thing from a different side. What happened to my body had left it scanning, keeping watch on something long over.
+Looking back, every one of them was a breadcrumb. It is why I sign off every Substack essay the same way: *Still following the breadcrumbs.* They all showed me the same thing from a different side. What happened to my body had left it scanning. At eighteen, in Spain, five men raped me. I did not remember it for twenty-five years. My body did, and it kept watch the whole time.
+
+**A body that is scanning cannot receive Touch.** The Touch Reset teaches it to feel safe again. Find your pattern. Make it safe first. Then let it land.
 
 **That is what I found, and it is what you are about to learn about your own body.**
 

@@ -69,7 +69,7 @@ On Wednesday she flinched when his hand landed on the small of her back at the s
 
 **Nothing went wrong on Tuesday. Her body was paying for Sunday.**
 
-**A body can only hold so much openness at once.** Open past the edge of it, even into something good, especially into something good, and it closes to catch up. It goes back and checks the locks.
+**A body can only hold so much openness at once.** Open past the edge of it, even into something good, especially into something good, and it closes to catch up. It goes back and checks the locks. That is the watcher, back at its post after a weekend off.
 
 She was as surprised by the cold as he was. She could not have told him on Sunday night that Tuesday was coming.
 

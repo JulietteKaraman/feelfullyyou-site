@@ -8,6 +8,8 @@ You now know where your Touch went, how you are wired, and what to do about it. 
 
 It asks for a few minutes a day. That is the whole plan.
 
+This is step three of The Touch Reset. Step one you have done: you found your pattern. The first two weeks build safety. The last two let it land. By day 31 you will have a map of your own.
+
 Remember the bike, and the gym. You do not start with the five-hour session. You start small, and you collect wins.
 
 <div class="photo narrow"><img src="img/garden.jpg"><p class="cap">Three minutes. That is all it takes to start.</p></div>
@@ -93,6 +95,9 @@ Copy this into your notes, and fill it in.
 - The one thing I will say out loud this week:
 - The one person I will ask:
 - One word for how my body feels now:
+- Where my body says yes:
+- How I like it (pace, pressure):
+- How long I can stay:
 
 When you have filled it in, you have done what most people never do. You have a map.
 

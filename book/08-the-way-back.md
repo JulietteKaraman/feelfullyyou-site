@@ -30,6 +30,8 @@ That is all. Once you know it, it takes about two minutes. The first time you le
 
 **What you are teaching your body, through your own skin, is that right now, in this moment, there is no danger. So it can let go.**
 
+Your body cannot trace a ridge and watch the door at the same time. For those two minutes it is here, in the present, and the present has no tiger in it.
+
 Your breath may start to slow. You may yawn. That yawn is your body telling you it knows it is safe.
 
 ## Why every day, for 31 days
@@ -60,7 +62,7 @@ The Touch Reset has three steps. Find your pattern. Make it safe first. Then let
 
 **Step two: safe first.** Every practice in this chapter takes away something the watcher was watching for. The timer answers *how long will this go on?* The word you can say to stop answers *can I leave?* Sex off the table answers *where is this going?* The phone in another room answers *who is here?* Touch Base tells your body, through your own skin, that right now there is no danger. One by one, the watcher finds nothing to check.
 
-**Step three: it lands.** Only then does the same hand you braced against arrive as a hand. Not as a question. You feel the warmth, and where you want it slower. That is what you keep: a map of where, how, and how long.
+**Step three: it lands.** Only then does the same hand you braced against arrive as a hand. Not as a question. You feel the warmth, and where you want it slower. That is what you keep: a map of where, how, and how long. Chapter 12 helps you write it.
 
 **If you go straight to feeling, you are asking a body that is still on guard to open up.** It will do one of two things. It will shut harder, or it will perform. Many of you have done both, and then decided something was wrong with you.
 
@@ -76,11 +78,11 @@ Every Sunday morning, my fiancé Alex and I have our Touch Date. Forty-five to n
 
 <div class="photo narrow"><img src="img/neck.jpg"><p class="cap">A Sunday Touch Date. One word, and then a hand.</p></div>
 
-**People think a timer kills the romance. It does the opposite.**
+**People think a timer kills the romance. It does the opposite.** A timer answers the question *how long will this go on?* Once the body knows, it can stop watching the clock.
 
 You will not start there. You will start at three minutes.
 
-## Three walls and an anchor
+## Step two: the three walls and an anchor
 
 Back in Chapter 2 you read that a body does not open on command. It opens inside a container it trusts. Clear walls. A way in. A way back.
 

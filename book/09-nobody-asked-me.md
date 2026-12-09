@@ -1,6 +1,6 @@
 # Chapter 9: Nobody Asked Me
 
-*A note before you read this chapter. It talks about childhood sexual abuse and rape. Read it when you have the space, or skip to Chapter 10. Nothing later in the book depends on it.*
+*A note before you read this chapter. It talks about childhood sexual abuse and rape. Read it when you have the space, or skip to Chapter 10. The rest of the book stands without it. This is where it comes from.*
 
 ---
 
@@ -14,7 +14,9 @@ That sentence went into my body as a rule. **This is normal. This is what you pu
 
 When I was eleven, our garage burned down. The fire fighters were there all night. At six in the morning, the police woke me. They had come to arrest a member of my family, who had set several other barns on fire as well.
 
-That was quite traumatic for an eleven-year-old. It was also not the first time he had been at the centre of my life. He was my first abuser. I did not know that playing doctor was wrong, and it went on for years, until he was sent to juvenile detention.
+That was quite traumatic for an eleven-year-old. It was also not the first time he had been at the centre of my life. As a small child I played doctor with him, and I did not know that it was wrong. It went on for years, until he was sent to juvenile detention.
+
+I did not think much of it. My mother had already told me what men do, and my uncle had already taught my body what to put up with, so this went into the same file. **This is normal. This is what you put up with.** So many women my age have a file like that, and never open it.
 
 I tell you this because a child who does not know it is wrong cannot know it is wrong. **Her body simply learns what to expect, and carries it into every room she walks into afterwards.**
 
@@ -40,9 +42,11 @@ I called my father at eight the next morning. He was abroad with my brother and 
 
 There is one more thing I need to tell you, because it is the reason I take your Touch so seriously.
 
-I was abused as a child, by family members. Later, in Spain, when I was eighteen, five men raped me.
+As a child I was touched by people in my family in ways I did not understand, and I filed it under normal, the way so many women my age did. Later, in Spain, when I was eighteen, five men raped me.
 
 For over twenty-five years I did not remember what happened in Spain. My psyche kept it hidden for me. It put it somewhere I could not reach, the way a body will keep something safe until there is enough ground under it to be handled. I was a high-functioning, giving woman with a body that braced, and no story to explain why.
+
+**Now you know what my body was watching.** For twenty-five years it kept watch over a night I could not remember. It did that job so well that I ran a home and a family on top of it. **A body cannot keep watch and feel at the same time.** Safety came first. Pleasure was an extra.
 
 I did not find out by thinking. I was 44, at a BDSM workshop in San Francisco, being flogged between the shoulders, and I knew something was about to pop. So I asked the facilitator and her assistant to both flog me, one with leather and one with suede, so that I could remember. My partner was not able to hold that, and I knew I needed people who could.
 
@@ -59,6 +63,8 @@ Here is where it comes together, for me.
 **Every time Alex reaches for me, I say two words. "You may."** Every single time, years in, with a man I trust completely. The words are for me. They are for the part of me that learned at seven that nobody was going to ask.
 
 Every time he waits, and I say it, and he moves, my body collects one more piece of evidence that being reached for can end in being met. One piece at a time. **That is how a nervous system changes its mind.** It may take years. It is necessary.
+
+"You may" is the whole of step two in two words. It answers the question my body kept asking: *will anyone ask me?* **Safe first. Then it can land.**
 
 That is why I am so passionate about what I do. **Nobody asked me. So now I teach people how to ask, and how to feel their own yes and their own no in their body, not in their head.**
 

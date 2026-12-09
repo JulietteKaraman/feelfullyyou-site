@@ -46,6 +46,16 @@ If you are reading this for the person you love, or with them, Chapter 11 is wri
 
 A word about he and she. I write he and she because most of the people I work with are women and men. Change the words to fit you. The body works the same way.
 
+## The one idea under this book
+
+Everything in these pages comes back to one idea.
+
+**A body that is keeping watch cannot receive Touch.** Safety is a need. Pleasure is an extra.
+
+The Touch Reset teaches your body to feel safe again, so Touch becomes available again. It goes in three steps. Find your pattern. Make it safe first. Then let it land, and keep what you find as a map.
+
+Chapters 2 to 7 are step one. Chapter 8 is step two. Chapter 12 is step three. Chapters 9 and 10 are where it comes from, and why I can hold it.
+
 ## How to read this
 
 Go slowly.

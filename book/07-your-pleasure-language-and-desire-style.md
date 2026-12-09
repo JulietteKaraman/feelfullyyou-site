@@ -14,6 +14,8 @@ Pleasure Language is what turns you on, once you are safe enough to want anythin
 
 Desire Style is the order the wanting arrives in.
 
+That is why this chapter comes after your Pattern. **Safety is a need. Pleasure is an extra.** You can only find out what you like once the watcher has stood down.
+
 ## Credit where it is due
 
 The five Pleasure Languages come from Jaiya's Erotic Blueprints. I am a certified Erotic Blueprint coach, and Jaiya is one of my mentors. She mapped this territory. I did not invent it, and I will not pretend I did. What follows is in my own words, folded into the way I work.

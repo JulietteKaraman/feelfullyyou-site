@@ -26,6 +26,8 @@ A confession on Mondays, in my voice. The things I do not say on Instagram. What
 
 Every time a client needed something, I made something. Meditations. The practices. The Touch Map. For years they were scattered across the place. Now they live in one spot, and one of them opens each month you stay.
 
+I built it the way I would want my own body to be asked. No name on the question. The same day, the same voice, a clear end. That is step two, built into an app.
+
 ## Why I made the cards
 
 Long before there was an app, there were questions. I ran them with clients for years before they were ever printed: first with the SENCO kids who could not tell me what they needed, then with women who had lost their voice, then with couples who had stopped hearing each other. One question, one answer, and the other person allowed only three replies. *Thank you. Clarify that. Summarise that.*

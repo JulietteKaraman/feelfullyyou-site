@@ -22,6 +22,8 @@ Your Pattern is the shape that takes in you.
 
 Everyone runs one of three, underneath everything else. Each is a strategy that worked once and is still running. **None of them is a flaw to fix.**
 
+A body that is keeping watch needs somewhere to point its attention. The Holder watches him. The Operator watches the task. The Wanderer watches the exit. **Three ways of keeping watch, and three different kinds of safe.**
+
 ## Three differences that tell them apart
 
 The quickest way to know which one you are. Three questions, and your answers tend to line up.

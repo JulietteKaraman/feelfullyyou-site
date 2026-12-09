@@ -44,6 +44,8 @@ Your body has a window, a range it can stay present and feel inside. Dan Siegel 
 
 When Touch arrives at the edge of a window narrowed to a slit, your body does the only intelligent thing left. It checks out. It goes numb, because feeling has become more than it can hold right now, even though nothing in you has gone.
 
+Why does the window get so small? Because the watcher takes up the room. Every minute spent keeping watch is a minute not spent inside your body. Years of it leave a slit. **Make it safe first, and the window starts to widen.**
+
 You know the signs, even without names for them.
 
 You feel the hand land, and register it from a long way off.

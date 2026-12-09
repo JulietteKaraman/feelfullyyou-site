@@ -66,10 +66,6 @@ So here is the question one more time. Are you being touched, or are you feeling
 
 All of this is sacred. All of this is welcome.
 
-Warmly,
-
-Juliette
-
 ## This is not an ending
 
 *You have read your way to the last page, and I do not take that lightly.*
@@ -82,13 +78,19 @@ The thing I am proudest of will never be in a programme. It is a family that lea
 
 Two nights ago I had a health scare of my own. There was pain in my heart area and all the way down my left arm. I had been with my father when he had his heart attack, so I knew what I might be looking at. I did an energetic clearing on myself and said out loud, "No. This is not me. This is not mine. This is not how I die."
 
-It was another half landing moment. I put my legs up at a 90 degree angle and breathed, making sure my nervous system got the message. I moved myself out of sympathetic activation, the fight or flight state, and into parasympathetic, the rest state. In other words, I calmed the f*ck down. Then I went to sleep, took two Panadol (Tylenol, if you are reading in America), and kept clearing all through the night. I woke up a little bruised, and certain of one thing. That was a portal. I have been shown one before, in a moat at eighteen months old and in the tunnel and the light I told you about in Chapter 10. This time I knew the door when I saw it. **I did not go through. I chose to stay here.**
+It was another half landing moment. I put my legs up at a 90 degree angle and breathed, making sure my nervous system got the message. I calmed the f*ck down. Then I went to sleep, took two Panadol (Tylenol, if you are reading in America), and kept clearing all through the night. I woke up a little bruised, and certain of one thing. That was a portal. I have been shown one before, in a moat at eighteen months old and in the tunnel and the light I told you about in Chapter 10. This time I knew the door when I saw it. **I did not go through. I chose to stay here.**
 
 Please hear this from me too. Pain like that deserves a doctor as well as a clearing, so call for help first. **Your body speaks long before it shouts, and this whole book has been about learning to hear it.**
 
 If anything in these pages helps one person feel a little more able to be touched, the ripple goes further than I will ever see. Your hand on someone's face tonight is part of it.
 
 The journey is yours to walk, to feel, to savour. **The world is brighter because you are in it.**
+
+If you are not sure where to go next, ask your body. **Is it a yes, or is it a no?** You do not need to know why.
+
+Still following the breadcrumbs,
+
+Juliette
 
 ---
 

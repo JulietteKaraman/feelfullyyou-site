@@ -10,7 +10,7 @@ Biem is my nickname. I will tell you why at the end of this book.
 
 **Chapter 9 is why I care. This chapter is why I can stay.**
 
-## The first crossing
+## The threshold
 
 I need to tell you about the people I have sat beside at the end of their lives, because it is where I learned the most about Touch.
 
@@ -64,7 +64,21 @@ She held my gaze, and she went.
 
 Here is what I took from all three. **At the end, nobody needs fixing. They need a body beside them that is not afraid.** The nervous system does not tell one kind of terror from another. It only knows whether there is someone close who can stay.
 
+I could stay because of everything in Chapter 1. Each training taught me to read one signal in my own body: **yes or no**. At the gate of that farm my body said yes, and I did not need to know why. At my sister's bed I used the same signal. **A body that trusts its own yes and no can stay beside anything.**
+
 That is the same thing I offer in a bedroom, when someone braces and says "stay". It is the same thing I offer on a plane, and at a kitchen counter. A tool that cannot hold at the extremes is only theory. **Touch Base held at the threshold of death. It will hold in your Tuesday.**
+
+## When a woman asks for more
+
+A woman I know came to me and said, "I do not know anyone else who can hold this." She booked a half day. Then she cancelled, because another episode had come up, so we moved it.
+
+On the day she came, she talked, and talked, and talked. Then I got her onto the table and we moved it through. EMDR. Hypnotherapy. My own rapid release, rewire and restore. My hands on her body, the energy, all of it together.
+
+For twenty-four hours afterwards her body let go of everything. She was sick. Her body emptied.
+
+**Some things cannot be talked out. They have to be moved.** A body that has been keeping watch for years needs more than understanding. It needs someone who can stay in the room while it puts the watching down.
+
+Maybe I should put a warning sign on the door. Work with me, and your life cannot stay the same.
 
 ## What opens when Touch is the door
 
@@ -79,3 +93,5 @@ I am a conduit. **I hold the wire in one hand and yours in the other, and I do n
 ## Review notes for Juliette (not part of the book)
 
 **Created 22 Nov 2026** from the death work, the ceremony and the drum story that were in Chapter 9. All your confirmations stand (the VIP client's consent, Bufo named, "her heart stopped", the kitchen scene). The earlier review notes for the sections now in Chapter 9 stay with Chapter 9.
+
+- **Added 9 Dec 2026 (from Juliette):** "When a woman asks for more", a second client story (the half-day session, 24 hours of release) next to the drum story. She is unnamed here. Confirm her consent before print, because she is also the stage host named in Chapter 2.

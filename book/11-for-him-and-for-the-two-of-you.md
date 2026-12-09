@@ -22,6 +22,8 @@ It was not the only time. On another morning, a man on the Underground put his h
 
 I understand the fear. I am not telling you this to shame you. I am telling you because it is the world she walks through, every day, in a body that learned to brace long before she met you. When she jumps as you reach for her, or comes home in a terrible mood, she may not be reacting to you at all. She is reacting to everything her body has had to carry, and it has nowhere to put it down except the one place that is safe.
 
+She has been keeping watch since long before she met you. **Your steadiness is part of what lets her stop.**
+
 ## Somebody raises the men
 
 Somebody raises the men. I think about that a lot, because I raised two of them.

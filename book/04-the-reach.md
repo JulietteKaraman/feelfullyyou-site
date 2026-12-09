@@ -38,6 +38,8 @@ It means losing contact with your own needs so completely that you genuinely do 
 
 It usually starts young: a house where feelings got managed and never met, a first experience where your real yes or your real no cost you the room's approval. None of that is a flaw in you. It is a body doing exactly what it was trained to do.
 
+That was me at four, reading the room for everyone but myself. It made me very good at other people's cues, and very quiet about my own.
+
 **Touchblind is a symptom, never a fact.**
 
 **Under the blank is a body that still knows exactly what it wants. It stopped being asked.**
