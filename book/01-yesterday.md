@@ -124,7 +124,7 @@ We fought. My husband said, "Maybe we should get divorced."
 
 I did not sleep. I was torn between the family I had built and the woman I was becoming. By morning, it felt like twenty kilos had lifted off my shoulders.
 
-We still loved each other. We walked into the lawyer's office having already agreed the houses, the belongings and how we would share the children. Ten years later, every Christmas, we are all at one table, and he is still my best friend.
+We still loved each other. We walked into the lawyer's office having already agreed the houses, the belongings and how we would share the children. Every Christmas since, we have all sat at one table, and he is still my best friend.
 
 **I divorced my husband without knowing why. My body knew.**
 
