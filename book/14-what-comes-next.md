@@ -30,7 +30,7 @@ Eight modules over twelve weeks, with a call with me every week. It runs in four
 
 You have already taken the first steps of the first stage.
 
-A new group starts every month. The first one begins on 18 January 2027, with ten places.
+A new group starts every month. The first one begins on 18 January 2027, with twelve places.
 
 On your phone? Tap: feelfullyyou.com/scrumptious-touch-reset
 
