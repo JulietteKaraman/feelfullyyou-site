@@ -29,6 +29,10 @@
 .el-grid.rev .el-stack .main{margin-left:auto}
 .el-grid.rev .el-stack:before{left:auto;right:28px}
 .el-grid.rev .el-stack .inset{right:auto;left:0}
+/* wide images (e.g. the Substack cover) keep their own shape */
+.el-stack.land{padding-bottom:22%}
+.el-stack.land .main,.el-stack.land:before{aspect-ratio:1456/1048}
+.el-stack.land .inset{width:36%}
 .el-frame{position:relative}
 .el-frame:before{content:"";position:absolute;left:22px;top:22px;right:-22px;bottom:-22px;border:1px solid var(--el-gold);z-index:0}
 .el-frame>*{position:relative;z-index:1}
