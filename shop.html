@@ -235,6 +235,16 @@
   .mobile-nav a.btn{margin:14px 28px 6px;display:block;background:var(--gold);color:#fff;padding:12px 20px;border-radius:2px;font-weight:600;text-align:center;border:none}
   .mobile-nav.open{display:flex}
   @media(max-width:860px){.ham{display:block}.topbar .more-wrap{display:none}.topbar nav > .btn{display:none}}
+.sh-cp{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:70px}
+.sh-cpc{background:rgba(255,255,255,.04);border-top:2px solid var(--el-gold-l);display:grid;grid-template-columns:1fr 1fr;align-items:center}
+.sh-cpc img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}
+.sh-cpc>div{padding:26px 26px}
+.sh-cpc h3{font:600 1.6rem/1.1 Poppins,sans-serif;color:#fbf7f1;margin:0 0 6px}
+.sh-cpc .n{color:var(--el-gold-l);font-weight:600;margin:0 0 10px}
+.sh-cpc p{font-size:16px;line-height:1.55;margin:0 0 10px}
+.sh-cpc .pr{font:700 1.4rem Poppins,sans-serif;color:#fbf7f1;margin:6px 0 16px}
+@media(max-width:900px){.sh-cp{grid-template-columns:1fr}}
+@media(max-width:520px){.sh-cpc{grid-template-columns:1fr}}
 </style>
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -651,14 +661,12 @@ try{if(localStorage.getItem('ffy-consent')==='yes')ffyLoadPixel();}catch(e){}
         <span class="mg-h">Start here</span>
         <a href="/about">About Juliette</a>
         <a href="/touch">The Method</a>
-        <a href="/touch-reset-quiz">Where did the touch go? Free quiz</a>
-        <a href="/free-resources">Free Resources</a>
+        <a href="/free-resources">Free resources and the quiz</a>
         <span class="mg-h">Read and listen</span>
         <a href="/essays">Essays</a>
         <a href="/podcast">Podcast</a>
-        <a href="/questions/">Questions</a>
-        <span class="mg-h">Press and speaking</span>
-        <a href="/media-and-pr">Speaking, press and press kit</a>
+        <span class="mg-sep"></span>
+        <a href="/media-and-pr">Press and speaking</a>
         <span class="mg-sep"></span>
         <a href="/contact">Contact</a>
       </div>
@@ -679,14 +687,12 @@ try{if(localStorage.getItem('ffy-consent')==='yes')ffyLoadPixel();}catch(e){}
   <span class="mg-h">Start here</span>
   <a href="/about">About Juliette</a>
   <a href="/touch">The Method</a>
-  <a href="/touch-reset-quiz">Where did the touch go? Free quiz</a>
-  <a href="/free-resources">Free Resources</a>
+  <a href="/free-resources">Free resources and the quiz</a>
   <span class="mg-h">Read and listen</span>
   <a href="/essays">Essays</a>
   <a href="/podcast">Podcast</a>
-  <a href="/questions/">Questions</a>
-  <span class="mg-h">Press and speaking</span>
-  <a href="/media-and-pr">Speaking, press and press kit</a>
+  <span class="mg-sep"></span>
+  <a href="/media-and-pr">Press and speaking</a>
   <span class="mg-sep"></span>
   <a href="/contact">Contact</a>
 </nav>
@@ -792,18 +798,20 @@ try{if(localStorage.getItem('ffy-consent')==='yes')ffyLoadPixel();}catch(e){}
 </section>
 
 <section class="el-sec dark" id="candles">
-  <div class="el-in sh-candles">
-    <div class="sh-vid"><video src="media/shop/scrumptious-lit.mp4" poster="media/shop/scrumptious-lit.jpg" autoplay muted loop playsinline preload="metadata" aria-label="The Scrumptious candle, lit, on a wooden board"></video></div>
-    <div>
-      <p class="el-kick">Candles</p>
-      <h2 class="el-h">Scrumptious <em>&amp; Pleasure.</em></h2>
-      <p>I have spent thousands on scented candles. Most of them irritated me, or were full of things I didn't want to breathe in. The few I truly loved cost over £100 each.</p>
-      <p>So I started making my own, a quest for a scent I would absolutely love. I talk about pleasure and scrumptiousness all day, so I made two.</p>
-      <p>I couldn't sell what I poured in my own kitchen, so I went to a candle maker, and we created these blends together. I first made them for my VIP clients. Now they're yours too.</p>
-      <div class="sh-c">
-        <div><img src="https://feelfullyyou.com/media/68a863767dc6b0c7506f1075.jpg" alt="The Scrumptious candle" loading="lazy"><h3>Scrumptious</h3><p class="n">Sensual. Seductive. Alive.</p><p>Dark oud, Tuscan leather, Damascus rose.</p><p class="pr">£35</p><a class="el-btn" href="/the-scrumptious-and-pleasure-candles">Order now</a></div>
-        <div><img src="https://feelfullyyou.com/media/68a863767dc6b08bfd6f1076.jpg" alt="The Pleasure candle" loading="lazy"><h3>Pleasure</h3><p class="n">Lush. Velvety. Addictive.</p><p>Blackcurrant, bergamot, sandalwood, warm amber.</p><p class="pr">£35</p><a class="el-btn" href="/the-scrumptious-and-pleasure-candles">Order now</a></div>
+  <div class="el-in">
+    <div class="el-grid sh-ct">
+      <div class="el-frame"><img src="media/shop/candles-oranges-cards.jpg" alt="The Scrumptious candle lit on a dark table with oranges, flowers and the Cards" loading="lazy" style="width:100%;aspect-ratio:3/2;object-fit:cover;display:block"></div>
+      <div>
+        <p class="el-kick">Candles</p>
+        <h2 class="el-h">Scrumptious <em>&amp; Pleasure.</em></h2>
+        <p>I have spent thousands on scented candles. Most of them irritated me, or were full of things I didn't want to breathe in. The few I truly loved cost over £100 each.</p>
+        <p>So I started making my own, a quest for a scent I would absolutely love. I talk about pleasure and scrumptiousness all day, so I made two.</p>
+        <p>I couldn't sell what I poured in my own kitchen, so I went to a candle maker, and we created these blends together. I first made them for my VIP clients. Now they're yours too.</p>
       </div>
+    </div>
+    <div class="sh-cp">
+      <div class="sh-cpc"><img src="media/shop/candle-scrumptious.jpg" alt="The Scrumptious candle, black, lit" loading="lazy"><div><h3>Scrumptious</h3><p class="n">Sensual. Seductive. Alive.</p><p>Dark oud, Tuscan leather, Damascus rose.</p><p class="pr">£35</p><a class="el-btn" href="/the-scrumptious-and-pleasure-candles">Order Scrumptious</a></div></div>
+      <div class="sh-cpc"><img src="media/shop/candle-pleasure.jpg" alt="The Pleasure candle, white, lit on a gold dish" loading="lazy"><div><h3>Pleasure</h3><p class="n">Lush. Velvety. Addictive.</p><p>Blackcurrant, bergamot, sandalwood, warm amber.</p><p class="pr">£35</p><a class="el-btn" href="/the-scrumptious-and-pleasure-candles">Order Pleasure</a></div></div>
     </div>
   </div>
 </section>
