@@ -19,6 +19,23 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="elegant.css">
+<style>
+.h2-ways{background:#fefcfa;text-align:center;padding:70px 22px 80px}
+.h2-ways h2{font-family:Poppins,sans-serif;font-weight:700;font-size:clamp(1.9rem,4vw,2.8rem);color:#070707;letter-spacing:-.02em;margin:0 0 30px}
+.h2-kick{font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:#8a6d2c;margin:0 0 14px}
+.h2-grid{max-width:1140px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.h2-door{position:relative;display:block;min-height:400px;overflow:hidden;border-radius:2px;text-decoration:none;text-align:left;background:#070707}
+.h2-door img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.h2-door::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,7,7,0) 30%,rgba(7,7,7,.9) 75%)}
+.h2-door:hover img{transform:scale(1.04)}
+.h2-dt{position:absolute;z-index:1;left:0;right:0;bottom:0;padding:20px;display:flex;flex-direction:column;gap:6px}
+.h2-dt .n{font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:#ddc98e}
+.h2-dt b{font-family:Poppins,sans-serif;font-size:1.15rem;line-height:1.25;color:#fff}
+.h2-dt .o{font-size:.88rem;color:#fefcfa;opacity:.9}
+@media(max-width:900px){.h2-grid{grid-template-columns:1fr 1fr}.h2-door{min-height:300px}}
+@media(max-width:520px){.h2-grid{grid-template-columns:1fr}}
+</style>
 <style>
   :root{
     --cream:#fefcfa;--cream-2:#f6f4f1;--paper:#fdfbf8;
@@ -631,85 +648,140 @@ try{if(localStorage.getItem('ffy-consent')==='yes')ffyLoadPixel();}catch(e){}
 </style>
 
 <main class="ww">
-<section class="ww-hero">
-  <p class="ww-kick">Work with Juliette</p>
-  <h1>Four ways in.</h1>
-  <div class="ww-why">
-    <p class="ww-why-pull">A body that's scanning can't receive touch.</p>
-    <p>That's why talking about it hasn't fixed it, and trying harder in bed hasn't either. Everything I do starts with making your body feel safe, then teaching it to feel, then giving you a map you keep.</p>
-    <p class="ww-why-small">It's all The Touch Reset. On your own, in a group, with me one to one, or as a couple. <a href="/touch">How The Touch Reset works &rarr;</a></p>
+<div class="el">
+<style>
+.el .wm-hero{padding-top:clamp(120px,13vw,160px)}
+.el .wm-progs{display:grid;grid-template-columns:1fr 1fr;gap:8px 24px;margin:16px 0 18px;padding:0;list-style:none}
+.el .wm-progs a{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid var(--el-line);padding:7px 0;text-decoration:none;color:var(--el-ink);font-size:15.5px}
+.el .wm-progs a b{font-weight:600}
+.el .wm-progs a span{color:var(--el-gold);font-weight:600;white-space:nowrap}
+.el .wm-do{margin:0 0 10px;font-size:16.5px}
+.el .wm-do b{display:block;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--el-gold);margin-bottom:2px}
+.el .dark .wm-do b{color:var(--el-gold-l)}
+.el .wm-price{font-family:Poppins,sans-serif;font-weight:700;font-size:1.3rem;color:var(--el-ink);margin:16px 0 4px}
+.el .wm-small{font-size:15px;margin:8px 0 0}
+.el .wm-small a{color:inherit;text-decoration:underline;text-decoration-color:var(--el-gold);text-underline-offset:3px}
+.el .wm-ladder{display:grid;gap:10px;margin:18px 0 8px}
+.el .wm-ladder a{display:grid;grid-template-columns:1fr auto;gap:2px 16px;padding:16px 20px;border:1px solid rgba(221,201,142,.45);background:rgba(255,255,255,.04);text-decoration:none;color:#fbf7f1;transition:background .3s}
+.el .wm-ladder a:hover{background:rgba(221,201,142,.12)}
+.el .wm-ladder b{font-family:Poppins,sans-serif;font-size:1.08rem}
+.el .wm-ladder span{grid-column:1;font-size:14px;color:rgba(251,247,241,.75)}
+.el .wm-ladder em{grid-column:2;grid-row:1/3;align-self:center;text-align:right;font:normal 700 1.25rem Poppins,sans-serif;color:var(--el-gold-l)}
+.el .wm-ladder em small{display:block;font:500 12px Inter,sans-serif;color:rgba(251,247,241,.7)}
+.el [id^=door]{scroll-margin-top:80px}
+@media(max-width:700px){.el .wm-progs{grid-template-columns:1fr}.el .wm-ladder a{grid-template-columns:1fr}.el .wm-ladder em{grid-column:1;grid-row:auto;text-align:left}}
+</style>
+
+<section class="el-sec wm-hero">
+  <div class="el-in el-grid rev">
+    <div class="el-stack"><img class="main" src="media/held/ess01.jpg" alt="Juliette with her arms up, laughing" loading="eager"><img class="inset" src="media/held/jph04.jpg" alt="Juliette's hands resting on a client's hands" loading="lazy"></div>
+    <div>
+      <p class="el-kick">Work with Juliette</p>
+      <h1 class="el-h" style="font-size:clamp(2.6rem,5.6vw,4.4rem)">Four ways in. <em>One method.</em></h1>
+      <p class="el-lead">A body that's scanning can't receive touch.</p>
+      <p>That's why talking about it hasn't fixed it, and trying harder in bed hasn't either. Everything I do starts with making your body feel safe, then teaching it to feel, then giving you a map you keep.</p>
+      <p class="el-gold">It's all The Touch Reset. On your own, in a group, with me one to one, or as a couple.</p>
+      <p class="wm-small"><a href="/touch">How The Touch Reset works &rarr;</a></p>
+    </div>
   </div>
-  <p class="ww-kick" style="margin-top:44px">Where are you right now?</p>
-  <nav class="ww-jump" aria-label="Which way in is yours?">
-    <a href="#door-1"><span>01</span>You want to begin today, at home.</a>
-    <a href="#door-2"><span>02</span>You're in a relationship, and you want the Touch back.</a>
-    <a href="#door-3"><span>03</span>You want me. Just you and me.</a>
-    <a href="#door-4"><span>04</span>You want this for the two of you.</a>
-  </nav>
+</section>
+</div>
+
+<section class="h2-ways" id="ways" style="padding-top:10px">
+  <p class="h2-kick">Where are you right now?</p>
+  <h2>Which way in is yours?</h2>
+  <div class="h2-grid">
+    <a class="h2-door" href="#door-1"><img src="media/cards-app-kingsx-life.jpg" alt="Juliette holding her phone with the app open" loading="lazy" style="object-position:center 40%"><span class="h2-dt"><span class="n">01 · On your own</span><b>You want to begin today, at home.</b><span class="o">Scrumptious Confessions · £111 a month · 7 days free</span></span></a>
+    <a class="h2-door" href="#door-2"><img src="media/activation/hero-orange-leaves.jpg" alt="" loading="lazy" style="object-position:center 35%"><span class="h2-dt"><span class="n">02 · Group, for women</span><b>You're in a relationship, and you want the Touch back.</b><span class="o">The Scrumptious Touch Reset · waitlist open</span></span></a>
+    <a class="h2-door" href="#door-3"><img src="media/juliette-brick-wall-cream-blazer.jpg" alt="Juliette laughing against a brick wall" loading="lazy" style="object-position:center 15%"><span class="h2-dt"><span class="n">03 · One to one</span><b>You want me. Just you and me.</b><span class="o">Half Day VIP, Surrender or HELD · from £1,500</span></span></a>
+    <a class="h2-door" href="#door-4"><img src="media/activation/alex-juliette-field.jpg" alt="Juliette and Alex holding hands in a field" loading="lazy" style="object-position:center 35%"><span class="h2-dt"><span class="n">04 · Couples</span><b>You want this for the two of you.</b><span class="o">Back in Touch, from £1,111, then The Beginning</span></span></a>
+  </div>
 </section>
 
-<section class="ww-doors">
-  <article class="door" id="door-1">
-    <img src="media/cards-app-kingsx-life.jpg" alt="Juliette holding her phone with the Feel Fully You app open" loading="lazy" style="object-position:center 40%">
-    <div class="d-tx">
-      <p class="d-tag">Most people start here</p>
-      <p class="d-n">01 · On your own</p>
-      <p class="d-q">You want to begin today, at home.</p>
-      <h2>Scrumptious Confessions</h2>
-      <p>My membership, with every one of my programmes inside it, opening for you month by month.</p>
-      <p class="d-do"><b>What you'll do</b>My programmes in the app, at your own pace, wherever you are.</p>
-      <p class="d-do"><b>With me</b>A confession from me every Monday, and your questions answered anonymously every Thursday.</p>
-      <p class="d-p">£111 a month · 7 days free</p>
-      <div class="d-btns"><a class="d-btn" href="/scrumptious-confessions">See Scrumptious Confessions</a></div>
-      <p class="d-also">Or one thing at a time: <a href="/cards">the Cards, £55</a> · <a href="/touch-map">the Touch Map, £197</a></p>
+<div class="el">
+<section class="el-sec sand" id="door-1">
+  <div class="el-in el-grid">
+    <div class="el-frame"><img src="media/cards-app-kingsx-life.jpg" alt="Juliette holding her phone with the Feel Fully You app open" loading="lazy" style="width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 40%"></div>
+    <div>
+      <p class="el-kick">01 · On your own · Most people start here</p>
+      <h2 class="el-h">Scrumptious <em>Confessions</em></h2>
+      <p class="el-lead">You want to begin today, at home.</p>
+      <p>My membership, and where all my smaller programmes live, opening for you month by month, yours to keep. Bought one by one, they come to over £400, and the longer you stay, the more is yours:</p>
+      <ul class="wm-progs">
+        <li><a href="/one-touch"><b>One Touch</b><span>£97</span></a></li>
+        <li><a href="/the-unspoken-distance"><b>The Unspoken Distance</b><span>£97</span></a></li>
+        <li><a href="/sacred-no"><b>The Sacred No</b><span>£55</span></a></li>
+        <li><a href="/scrumptious-confessions"><b>The Scrumptiousness Journal</b><span>£27</span></a></li>
+        <li><a href="/31-touch-points"><b>31 Touch Points</b><span>£27</span></a></li>
+        <li><a href="/trust-and-repair"><b>Trust &amp; Repair</b><span>£22.50</span></a></li>
+        <li><a href="/the-trace"><b>The Trace</b><span>£17</span></a></li>
+        <li><a href="/scrumptious-confessions"><b>The Three Answers</b><span>£17</span></a></li>
+        <li><a href="/scrumptious-confessions"><b>The Approach Ritual</b><span>£17</span></a></li>
+        <li><a href="https://go.feelfullyyou.com/when-she-stops-reaching-discounted-2"><b>When She Stops Reaching</b><span>£17</span></a></li>
+        <li><a href="/31-days-closer"><b>31 Days Closer</b><span>£17</span></a></li>
+        <li><a href="/communication-reboot-kit"><b>Communication Reboot Kit</b><span>£17</span></a></li>
+        <li><a href="/holiday-survival-kit"><b>Holiday Survival Kit</b><span>£17</span></a></li>
+        <li><a href="/full-stop"><b>The Full Stop</b><span>£9</span></a></li>
+      </ul>
+      <p class="wm-do"><b>With me</b>A confession from me every Monday, and your questions answered anonymously every Thursday.</p>
+      <p class="wm-price">£111 a month · 7 days free</p>
+      <p class="wm-small">Try it free for 7 days, and the Holiday Survival Kit is yours to keep, whatever you decide.</p>
+      <div class="el-btns"><a class="el-btn" href="/scrumptious-confessions">See Scrumptious Confessions</a></div>
+      <p class="wm-small">Or one thing at a time: <a href="/cards">the Cards, £55</a> · <a href="/touch-map">the Touch Map, £197</a></p>
     </div>
-  </article>
-  <article class="door flip" id="door-2">
-    <img src="media/activation/hero-orange-leaves.jpg" alt="" loading="lazy" style="object-position:center 40%">
-    <div class="d-tx">
-      <p class="d-n">02 · In a group, for women</p>
-      <p class="d-q">You're in a relationship, and you want the Touch back.</p>
-      <h2>The Scrumptious Touch Reset</h2>
+  </div>
+</section>
+
+<section class="el-sec" id="door-2">
+  <div class="el-in el-grid rev">
+    <div class="el-stack"><img class="main" src="media/activation/hero-orange-leaves.jpg" alt="Juliette among green leaves" loading="lazy" style="object-position:center 35%"><img class="inset" src="media/activation/peonies-on-black.jpg" alt="" loading="lazy"></div>
+    <div>
+      <p class="el-kick">02 · In a group, for women</p>
+      <h2 class="el-h">The Scrumptious <em>Touch Reset</em></h2>
+      <p class="el-lead">You're in a relationship, and you want the Touch back.</p>
       <p>8 modules over 12 weeks, for women who love their partner and want to feel turned on again.</p>
-      <p class="d-do"><b>What you'll do</b>Touch Base®, the Dyad, your pleasure language and your Touch Map, step by step.</p>
-      <p class="d-do"><b>With me</b>A live call with me every week, with other women beside you.</p>
-      <p class="d-p">Waitlist open</p>
-      <div class="d-btns"><a class="d-btn" href="/scrumptious-touch-reset">Join the waitlist</a></div>
+      <p class="wm-do"><b>What you'll do</b>Touch Base®, the Dyad, your pleasure language and your Touch Map, step by step.</p>
+      <p class="wm-do"><b>With me</b>A live call with me every week, with other women beside you.</p>
+      <p class="wm-price">Waitlist open</p>
+      <div class="el-btns"><a class="el-btn" href="/scrumptious-touch-reset">Join the waitlist</a></div>
     </div>
-  </article>
-  <article class="door" id="door-3">
-    <img src="media/juliette-brick-wall-cream-blazer.jpg" alt="Juliette laughing against a brick wall in a cream blazer" loading="lazy" style="object-position:center 15%">
-    <div class="d-tx">
-      <p class="d-n">03 · One to one, for women and men</p>
-      <p class="d-q">You want me. Just you and me.</p>
-      <h2>One to one with me starts at £1,500.</h2>
+  </div>
+</section>
+
+<section class="el-sec dark" id="door-3">
+  <div class="el-in el-grid">
+    <div class="el-stack"><img class="main" src="media/held/jp39.jpg" alt="Juliette working one to one with a client" loading="lazy"><img class="inset" src="media/held/pres06.jpg" alt="Juliette's hands on a client's shoulder" loading="lazy"></div>
+    <div>
+      <p class="el-kick">03 · One to one, for women and men</p>
+      <h2 class="el-h">One to one with me starts at <em>£1,500.</em></h2>
       <p>There are no single sessions and no free calls. If you want me, just you, there are three ways.</p>
-      <p class="d-do"><b>What you'll do</b>We talk it through first, then we go to your body. Your whole body mapped, and tools you take home.</p>
-      <div class="d-ladder">
+      <p class="wm-do"><b>What you'll do</b>We talk it through first, then we go to your body. Your whole body mapped, and tools you take home.</p>
+      <div class="wm-ladder">
         <a href="/half-day-vip-women"><b>Half Day VIP</b><span>Three hours with me, then 7 days of WhatsApp</span><em>£1,500<small>Book and pay</small></em></a>
         <a href="/surrender-experience"><b>The Scrumptious Surrender Experience</b><span>One whole day. You hand it all to me.</span><em>£7,500<small>Apply</small></em></a>
         <a href="/held"><b>HELD</b><span>Six months of me in your corner, through all of it</span><em>£12,000<small>By application</small></em></a>
       </div>
-      <p class="d-also">HELD and the Surrender Experience start with an application. If we're a fit, we talk first, on WhatsApp or on a call, so I really understand what you need.</p>
-      <p class="d-also">Want something different? <a href="https://www.instagram.com/juliettekaraman/">Message me</a>, and I'll tell you honestly if I can put it together.</p>
+      <p class="wm-small">HELD and the Surrender Experience start with an application. If we're a fit, we talk first, on WhatsApp or on a call, so I really understand what you need.</p>
+      <p class="wm-small">Want something different? <a href="https://www.instagram.com/juliettekaraman/">Message me</a>, and I'll tell you honestly if I can put it together.</p>
     </div>
-  </article>
-  <article class="door flip" id="door-4">
-    <img src="media/activation/alex-juliette-field.jpg" alt="Juliette and Alex holding hands in a field" loading="lazy" style="object-position:center 35%">
-    <div class="d-tx">
-      <p class="d-n">04 · Couples</p>
-      <p class="d-q">You want this for the two of you.</p>
-      <h2>Back in Touch, then The Beginning</h2>
-      <p>Start with Back in Touch: about two hours with me, online, where I show you what's really happening between you. Then six months together, if you want to go all the way.</p>
-      <p class="d-do"><b>What you'll do</b>Find the pattern between you. Then, in The Beginning, Touch practices at home and a Touch Map for each of you.</p>
-      <p class="d-do"><b>With me</b>Back in Touch: about two hours, the two of you. The Beginning: three calls a month and WhatsApp in between.</p>
-      <div class="d-two">
-        <a class="d-opt" href="/back-in-touch"><b>Back in Touch</b><span>Start here · £1,111</span></a>
-        <a class="d-opt" href="/the-beginning"><b>The Beginning</b><span>Six months · £15,000</span></a>
-      </div>
-    </div>
-  </article>
+  </div>
 </section>
+
+<section class="el-sec sand" id="door-4">
+  <div class="el-in el-grid rev">
+    <div class="el-frame"><img src="media/activation/alex-juliette-field.jpg" alt="Juliette and Alex holding hands in a field" loading="lazy" style="width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 35%"></div>
+    <div>
+      <p class="el-kick">04 · Couples</p>
+      <h2 class="el-h">Back in Touch, then <em>The Beginning</em></h2>
+      <p class="el-lead">You want this for the two of you.</p>
+      <p>Start with Back in Touch: about two hours with me, online, where I show you what's really happening between you. Then six months together, if you want to go all the way.</p>
+      <p class="wm-do"><b>What you'll do</b>Find the pattern between you. Then, in The Beginning, Touch practices at home and a Touch Map for each of you.</p>
+      <p class="wm-do"><b>With me</b>Back in Touch: about two hours, the two of you. The Beginning: three calls a month and WhatsApp in between.</p>
+      <div class="el-btns"><a class="el-btn" href="/back-in-touch">Back in Touch · £1,111</a><a class="el-btn ghost" href="/the-beginning">The Beginning · £15,000</a></div>
+    </div>
+  </div>
+</section>
+</div>
 
 <section class="ww-quiz">
   <p>Not sure which way in is yours?</p>
