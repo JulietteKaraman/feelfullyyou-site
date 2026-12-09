@@ -52,6 +52,20 @@ That is why I have people do it time and time and time again. It becomes the anc
 
 One woman told me, *"When I get triggered, I now ask: what would Juliette do?"*
 
+## Why it runs in this order
+
+The Touch Reset has three steps. Find your pattern. Make it safe first. Then let it land. People ask me why they cannot skip to the last one. Here is why.
+
+**Step one: your pattern.** You cannot make safe what you cannot name. Chapters 2 to 6 showed you how your body protects you. A body that braces needs a different kind of safety from a body that has faded. Guessing wastes months.
+
+**Step two: safe first.** Every practice in this chapter takes away something the watcher was watching for. The timer answers *how long will this go on?* The word you can say to stop answers *can I leave?* Sex off the table answers *where is this going?* The phone in another room answers *who is here?* Touch Base tells your body, through your own skin, that right now there is no danger. One by one, the watcher finds nothing to check.
+
+**Step three: it lands.** Only then does the same hand you braced against arrive as a hand. Not as a question. You feel the warmth, and where you want it slower. That is what you keep: a map of where, how, and how long.
+
+**If you go straight to feeling, you are asking a body that is still on guard to open up.** It will do one of two things. It will shut harder, or it will perform. Many of you have done both, and then decided something was wrong with you.
+
+Nothing was wrong with you. You were being asked to do step three with step two missing.
+
 ## Capacity is built like fitness
 
 Everything else in this chapter is the same idea. You do not start with the five-hour session.

@@ -102,6 +102,28 @@ Every time I tolerated a Touch, my body learned something. It learned that **a h
 
 So years later, a hand I really did want, from someone I loved, landed on me, and my shoulders still climbed. My breath still stopped. **My body was doing exactly what I had taught it to do.**
 
+## Why a body that is scanning cannot receive
+
+Here is the thing I most want you to take from this chapter. It explains everything else in this book.
+
+**A body that is scanning cannot receive Touch.**
+
+Scanning is what the brace feels like from the inside. Your body runs a quiet check, all the time, on one question: *am I safe?* Where is the door. What mood is he in. Is this the opening move. How long will it go on. You do not decide to do it. It hums underneath everything, like a lift in the wall of a building.
+
+Now put a hand on that body.
+
+To receive a hand, you have to be in the hand. The warmth of it. The weight. Where it is slow, and where it is not. That takes the same part of you that is busy keeping watch, and a body cannot do both at once. It will always choose watching, because watching keeps you alive. **Safety is a need. Pleasure is an extra.**
+
+So the touch goes in as information to be checked, not as something to feel. *Is this friendly? Is it asking for something? Is it the start of something?* The hand could be the most loving one you have ever known, and it still would not land, because the feeling was never given room.
+
+This is why trying harder fails. Relaxing on purpose, being present, talking yourself into the mood: that is your thinking mind giving orders to a body that does not take orders from it. You are asking the watcher to stand down while the thing it watches for is still in the room.
+
+It is also why you can love him and still brace. Love lives in your mind and in your history together. Scanning lives in your nervous system, and your nervous system only listens to what has happened to it, not to what you know.
+
+None of this is a fault. Your body learned to scan because, once, scanning worked. It got you through.
+
+So the work is not to make yourself feel. **The work is to give the watcher nothing left to watch.** The rest of this book does that, and the order it does it in is not an accident.
+
 ## The order a body says no
 
 Your body does not start with the loudest thing it has. It says no in an order, and the order begins very quietly.
