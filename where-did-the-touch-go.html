@@ -813,12 +813,6 @@ main.ix .bigline,main.ix .bk-quote{max-width:34ch}
       <p class="wq-eye">After the quiz · £17</p>
       <h1 class="wq-h1">Where did<em>the touch go?</em></h1>
       <p class="wq-lede">Your body gave you an answer in sixteen taps. This is everything it was telling you, and the way back.</p>
-      <div class="wq-aud" data-src="/audio/touch-taster/sensual.m4a">
-        <button class="wq-play" aria-label="Play the Sensual Touch">&#9654;</button>
-        <span>Try one Touch in my voice</span><small>1:40</small>
-      </div>
-      <div class="wq-speed"><button class="on" data-r="1">1&times;</button><button data-r="1.1">1.1&times;</button><button data-r="1.2">1.2&times;</button><button data-r="1.5">1.5&times;</button></div>
-      <p class="wq-hint">Headphones on, one hand, your own wrist.</p>
       <a href="https://buy.stripe.com/cNi8wO21Ja5a3Pv32B0co2I" class="wq-btn">Get the book · £17</a>
       <p class="wq-small">Instant download · 5 audio Touches · your first 31 days</p>
     </div>
@@ -903,10 +897,10 @@ main.ix .bigline,main.ix .bk-quote{max-width:34ch}
 <section class="wq-wrap">
   <div class="wq-card wq-pad">
     <p class="wq-eye">Questions</p>
-    <details><summary>Do I need a partner?</summary><p>No. The first half is for you on your own. The partner practices wait until you are ready.</p></details>
-    <details><summary>Is it only for women?</summary><p>No. Men read it too. There is a chapter written for the partner, and practices for the two of you when you are both ready.</p></details>
+    <details><summary>Do I need a partner?</summary><p>No. Every practice has a version you can do on your own. The partner versions are there for when you both want them.</p></details>
+    <details><summary>Is it only for women?</summary><p>No. Men read it too. Chapter 11 is written to him, and there are practices for the two of you when you are both ready.</p></details>
     <details><summary>How do I get it?</summary><p>A download link arrives as soon as you pay, and in your email. It opens on your phone, tablet or laptop.</p></details>
-    <details><summary>Does it include difficult material?</summary><p>Yes. My own story includes sexual abuse and loss. It is told plainly, mainly in Chapters 9 and 10, and you can read the book in any order.</p></details>
+    <details><summary>Does it include difficult material?</summary><p>Yes. My own story includes sexual abuse and loss. It is told plainly, briefly in Chapter 1 and fully in Chapters 9 and 10, and you can read the book in any order.</p></details>
     <details><summary>I took the quiz. Where do I start?</summary><p>Your quiz result tells you which of the four places you are in. The book opens with the chapter for it.</p></details>
     <details><summary>What do I do after the book?</summary><p>The book ends with a plan, and an invitation to <a href="/scrumptious-confessions-membership">Scrumptious Confessions</a>, my membership, with 7 days free.</p></details>
   </div>
@@ -970,13 +964,6 @@ document.addEventListener('click', function(e){
   else if (h.indexOf('instagram.com') > -1) gtag('event', 'instagram_click', {link_url: h, page_path: location.pathname});
   else if (h.indexOf('/files/') > -1 || h.indexOf('.pdf') > -1) gtag('event', 'freebie_download', {link_url: h, page_path: location.pathname});
 });
-</script>
-<script>
-(function(){var box=document.querySelector('.wq-aud');if(!box)return;var a=new Audio(box.dataset.src);a.preload='none';var b=box.querySelector('.wq-play');
-b.addEventListener('click',function(){if(a.paused){a.play();b.innerHTML='&#10074;&#10074;'}else{a.pause();b.innerHTML='&#9654;'}});
-a.addEventListener('ended',function(){b.innerHTML='&#9654;'});
-document.querySelectorAll('.wq-speed button').forEach(function(s){s.addEventListener('click',function(){document.querySelectorAll('.wq-speed button').forEach(function(x){x.classList.remove('on')});s.classList.add('on');a.playbackRate=parseFloat(s.dataset.r)})});
-a.addEventListener('play',function(){var on=document.querySelector('.wq-speed button.on');a.playbackRate=parseFloat(on?on.dataset.r:1)});})();
 </script>
 
 <script src="quiz-popup.js" defer></script>
