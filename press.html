@@ -158,6 +158,21 @@
   .mobile-nav.open{display:flex}
   @media(max-width:860px){.ham{display:block}.topbar nav > a:not(.btn){display:none}}
   @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto}.reveal{opacity:1;transform:none}}
+
+/* 9 Dec: elegant tiles (blueprint) */
+.prs{background:#fbf7f1;border-top:0;padding:96px 0}
+.prs.alt{background:#f1e9dc}
+.prs .head{text-align:center;max-width:860px}
+.prs .head h2{max-width:none;font-family:Poppins,sans-serif;font-weight:600;font-size:clamp(2rem,4vw,3rem);line-height:1.06;color:#1c1714;margin:0 auto}
+.prs .head .eyebrow{color:#b08a3e;letter-spacing:.22em}
+.prs .head p{margin:14px auto 0}
+.prs-grid{grid-template-columns:repeat(3,1fr);gap:22px;max-width:1180px}
+.prs-item,.prs.alt .prs-item{background:#fff;border-left:0;border-top:2px solid #b08a3e;border-radius:0;padding:28px 26px 24px;box-shadow:0 18px 40px rgba(60,40,20,.08)}
+.prs-item .outlet{color:#b08a3e;font-size:11px;letter-spacing:.2em}
+.prs-item h3{font-family:Poppins,sans-serif;font-weight:600;font-size:1.08rem;line-height:1.35;color:#1c1714}
+.prs-item:hover{transform:translateY(-4px);box-shadow:0 24px 50px rgba(60,40,20,.14)}
+@media(max-width:980px){.prs-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){.prs-grid{grid-template-columns:1fr}}
 </style>
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -248,7 +263,7 @@ try{if(localStorage.getItem('ffy-consent')==='yes')ffyLoadPixel();}catch(e){}
         <span class="mg-h">Start here</span>
         <a href="/about">About Juliette</a>
         <a href="/touch">The Method</a>
-        <a href="/free-resources">Free resources and the quiz</a>
+        <a href="/free-resources">Free resources and the Touch Reset Quiz</a>
         <span class="mg-h">Read and listen</span>
         <a href="/essays">Essays</a>
         <a href="/podcast">Podcast</a>
@@ -274,7 +289,7 @@ try{if(localStorage.getItem('ffy-consent')==='yes')ffyLoadPixel();}catch(e){}
   <span class="mg-h">Start here</span>
   <a href="/about">About Juliette</a>
   <a href="/touch">The Method</a>
-  <a href="/free-resources">Free resources and the quiz</a>
+  <a href="/free-resources">Free resources and the Touch Reset Quiz</a>
   <span class="mg-h">Read and listen</span>
   <a href="/essays">Essays</a>
   <a href="/podcast">Podcast</a>
