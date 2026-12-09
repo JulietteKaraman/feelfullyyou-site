@@ -132,6 +132,18 @@ So I went looking. At 44, I was walking around in a red T-shirt that said "orgas
 
 <div class="photo"><img src="img/tshirt.jpg"><p class="cap">The T-shirt.</p></div>
 
+I did not go looking with a plan. I followed one thing, then the next. I trusted it was the next step, the next breadcrumb.
+
+Every training I did, I did first for me. The EMDR. The hypnotherapy. Somatic Experiencing. The death doula work. **I did not collect my trainings. I needed every single one, first to help myself, then to help you.**
+
+Some of it made no sense at all. I trained with a shaman. I did a lot of sacred medicine. I could not have told you why I was sent to a Bufo ceremony, and it is where I learned to channel. You will meet that in Chapter 10. I went anyway, because every step of the way I had learned to trust my body. **Was it a yes, or was it a no?** I did not always need to understand why.
+
+That trust is why I have been able to hold people at the end of their lives, my own family included.
+
+Looking back, every one of them was a breadcrumb. It is why I sign off every Substack essay the same way: *Still following the breadcrumbs.* They all showed me the same thing from a different side. What happened to my body had left it scanning, keeping watch on something long over.
+
+**That is what I found, and it is what you are about to learn about your own body.**
+
 It had been trying to tell me in other ways, too. You will hear about the half landing, and the vase, in Chapter 6.
 
 That is why I ask you to start with yesterday and nothing grander. I have been the body in this story. I lived years inside a body that braced against the people closest to it, and I found my way back one signal at a time. It is where the way back begins.
