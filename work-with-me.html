@@ -727,6 +727,20 @@ try{if(localStorage.getItem('ffy-consent')==='yes')ffyLoadPixel();}catch(e){}
 .el .wm-ladder em small{display:block;font:500 12px Inter,sans-serif;color:rgba(251,247,241,.7)}
 .el [id^=door]{scroll-margin-top:80px}
 .el .wm-gap{margin:0 0 8px;font-size:15.5px}
+.el .wm-gap2{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:6px 0 24px}
+.el .wm-gap2>div{padding:18px 20px;background:rgba(255,255,255,.55);border-top:2px solid var(--el-gold)}
+.el .dark .wm-gap2>div{background:rgba(255,255,255,.06)}
+.el .wm-gap2 b{display:block;font:600 11px/1.3 Inter,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--el-gold);margin-bottom:10px}
+.el .dark .wm-gap2 b{color:var(--el-gold-l)}
+.el .wm-gap2 ul{margin:0;padding:0;list-style:none;display:grid;gap:9px}
+.el .wm-gap2 li{font-size:16px;line-height:1.45}
+.el .wm-gap2>div+div li{font-family:Poppins,sans-serif;font-weight:600;color:var(--el-ink)}
+.el .dark .wm-gap2>div+div li{color:#fbf7f1}
+@media(max-width:700px){.el .wm-gap2{grid-template-columns:1fr}}
+.el .wm-shift{margin:4px 0 22px;padding-left:16px;border-left:2px solid var(--el-gold)}
+.el .wm-shift span{display:block;font-size:16px;opacity:.75;font-style:italic;margin-bottom:6px}
+.el .wm-shift strong{display:block;font-family:Poppins,sans-serif;font-weight:600;font-size:clamp(1.15rem,2.2vw,1.4rem);line-height:1.3;color:var(--el-gold)}
+.el .dark .wm-shift strong{color:var(--el-gold-l)}
 .el .wm-tag{display:inline-block;font:600 11px/1 Inter,sans-serif;letter-spacing:.18em;text-transform:uppercase;background:var(--el-gold-l);color:#2b1d10;padding:6px 10px;margin-bottom:8px}
 .el .wm-method{margin:0 0 16px}
 @media(max-width:700px){.el .wm-progs{grid-template-columns:1fr}.el .wm-ladder a{grid-template-columns:1fr}.el .wm-ladder em{grid-column:1;grid-row:auto;text-align:left}}
@@ -772,8 +786,7 @@ try{if(localStorage.getItem('ffy-consent')==='yes')ffyLoadPixel();}catch(e){}
       <p class="el-kick">01 · On your own · Most people start here</p>
       <h2 class="el-h">Scrumptious <em>Confessions</em></h2>
       <p class="el-lead">You want to begin today, at home.</p>
-      <p class="wm-do wm-gap"><b>Now</b>You want to feel more, and you don't know where to start.</p>
-      <p class="wm-do wm-gap"><b>After</b>One small thing to try each week, and your body starts to soften.</p>
+      <div class="wm-gap2"><div><b>Where you are</b><ul><li>You want to feel more, and you don't know where to start.</li><li>Your questions stay in your head at 2am.</li><li>You're not ready to tell anyone yet.</li></ul></div><div><b>Where you'll be</b><ul><li>You ask the question you've never asked anyone, anonymously. Every Thursday, I answer it.</li><li>One small thing each week, and your body starts to soften.</li></ul></div></div>
       <p>My membership, in the FFY app on your phone. What you get:</p>
       <ul class="wm-get">
         <li><b>Every Monday</b>A confession from me, in my voice.</li>
@@ -820,8 +833,7 @@ try{if(localStorage.getItem('ffy-consent')==='yes')ffyLoadPixel();}catch(e){}
       <p class="el-kick">02 · In a group, for women</p>
       <h2 class="el-h">The Scrumptious <em>Touch Reset</em></h2>
       <p class="el-lead">You're in a relationship, and you want the Touch back.</p>
-      <p class="wm-do wm-gap"><b>Now</b>He reaches for you, and your mind is on the email you haven't sent.</p>
-      <p class="wm-do wm-gap"><b>After</b>You hear yourself say: "This. More like this."</p>
+      <div class="wm-gap2"><div><b>Where you are</b><ul><li>He reaches for you, and your mind is on the email you haven't sent.</li><li>You lead everything, including in bed.</li><li>You think getting it back would take hours, or a holiday away.</li></ul></div><div><b>Where you'll be</b><ul><li>A few minutes of timed Touch, and your turn-on comes back.</li><li>You let him lead.</li><li>You hear yourself say: "This. More like this."</li></ul></div></div>
       <p>8 modules over 12 weeks, for women who love their partner and want to feel turned on again.</p>
       <p class="wm-do"><b>What you'll do</b>Touch Base®, the Dyad, your pleasure language and your Touch Map, step by step.</p>
       <p class="wm-do"><b>With me</b>A live call with me every week, with other women beside you.</p>
@@ -836,13 +848,12 @@ try{if(localStorage.getItem('ffy-consent')==='yes')ffyLoadPixel();}catch(e){}
     <div class="el-stack"><img class="main" src="media/held/jp39.jpg" alt="Juliette working one to one with a client" loading="lazy"><img class="inset" src="media/held/pres06.jpg" alt="Juliette's hands on a client's shoulder" loading="lazy"></div>
     <div>
       <p class="el-kick">03 · One to one, for women and men</p>
-      <h2 class="el-h">One to one with me starts at <em>£1,500.</em></h2>
-      <p class="wm-do wm-gap"><b>Now</b>He reaches for you, and something in you braces.</p>
-      <p class="wm-do wm-gap"><b>After</b>You leave feeling safe in your body again. The Half Day VIP is the first way in.</p>
-      <p class="wm-method">There are no single sessions and no free calls. If you want me, just you, there are three ways. With my own method, <a href="/touch#rrrr" style="color:inherit;text-decoration:underline">Rapid Release Rewire Restore®</a>, we clear what's in the way first. Rapid Release Rewire Restore® is the method I built as a trainer of trainers: we break what happened into four parts, what you see, what you tell yourself, where you feel it in your body and the emotion underneath, and clear each one until your body lets go.</p>
+      <h2 class="el-h">Your mind made peace with it. <em>Your body didn't.</em></h2>
+      <div class="wm-gap2"><div><b>Where you are</b><ul><li>He reaches for you, and your shoulders are up before you've decided anything.</li><li>You go through the motions, or you leave your body while it happens.</li><li>You've talked about it, read about it, tried harder. It still doesn't land.</li><li>Or you reach for her, and she goes somewhere you can't follow.</li></ul></div><div><b>Where you'll be</b><ul><li>His hand rests on your back, and you stay.</li><li>You can feel the difference between your yes and your maybe, in your body.</li><li>You trust yourself again.</li></ul></div></div>
+      <p class="wm-method"><b>How we get there:</b> we clear what's in the way first, with my own method, <a href="/touch#rrrr" style="color:inherit;text-decoration:underline">Rapid Release Rewire Restore&reg;</a>. Then your body gets to feel. Start with a Half Day VIP, £1,500, online, wherever you live. No single sessions, no free calls.</p>
       
       <div class="wm-minis wm-oto">
-        <a class="wm-mini" href="/half-day-vip-women"><img src="media/half-day-jp22-working.jpg" alt="Juliette working with clients" loading="lazy" style="object-position:center 30%"><span><span class="wm-tag">Start here: the first way in</span><strong>Half Day VIP</strong><span>3 hours, just you and me, online or near Tunbridge Wells. We talk and clear what you carry, then your whole body gets mapped. You leave with your Touch Map, the Cards app, tools for home and 7 days of WhatsApp with me.</span><em>£1,500 · book and pay · Wednesdays and Fridays. If those days don't work for you, ask me.</em></span></a>
+        <a class="wm-mini" href="/half-day-vip-women"><img src="media/half-day-jp22-working.jpg" alt="Juliette working with clients" loading="lazy" style="object-position:center 30%"><span><span class="wm-tag">Start here: the first way in</span><strong>Half Day VIP</strong><span>3 hours, online, wherever you live. We clear what's in the way, then your whole body gets mapped. Your Touch Map, tools for home and 7 days of WhatsApp with me.</span><em>£1,500 · book and pay · Wednesdays and Fridays. If those days don't work for you, ask me.</em></span></a>
         <a class="wm-mini" href="/surrender-experience"><img src="media/surrender/doors.jpg" alt="The carved doors of the private dungeon" loading="lazy"><span><strong>The Scrumptious Surrender Experience</strong><span>One whole day in Brighton. The morning at No.124 on the seafront, the afternoon in a private dungeon: rope, touch, your whole body mapped. Dinner and the night in the hotel. Then 7 days of WhatsApp and an integration call.</span><em>£7,500 · apply · one place a month</em></span></a>
         <a class="wm-mini" href="/held"><img src="media/held/eso41.jpg" alt="Juliette smiling, sitting on the stairs" loading="lazy" style="object-position:center 25%"><span><strong>HELD</strong><span>Six months, just you and me. A call every week, your Touch Map session, two Half Day VIPs online, WhatsApp with me Monday to Friday, 9 to 6, and everything in Scrumptious Confessions.</span><em>£12,000 · by application</em></span></a>
       </div>
@@ -859,8 +870,7 @@ try{if(localStorage.getItem('ffy-consent')==='yes')ffyLoadPixel();}catch(e){}
       <p class="el-kick">04 · Couples</p>
       <h2 class="el-h">Back in Touch, then <em>The Beginning</em></h2>
       <p class="el-lead">You want this for the two of you.</p>
-      <p class="wm-do wm-gap"><b>Now</b>One of you reaches, and the other one braces.</p>
-      <p class="wm-do wm-gap"><b>After</b>You reach for each other again, and it lands.</p>
+      <div class="wm-gap2"><div><b>Where you are</b><ul><li>One of you reaches, and the other one braces.</li><li>You have the same conversation again and again, and it ends in the same place.</li><li>You're kind, you're busy, and you don't actually touch.</li></ul></div><div><b>Where you'll be</b><ul><li>You reach for each other again, and it lands.</li><li>Touch that doesn't ask for more, and it feels good.</li><li>You feel like a couple again, not roommates.</li></ul></div></div>
       <p>Start with Back in Touch: about two hours with me, online, where I show you what's really happening between you. Then six months together, if you want to go all the way.</p>
       <p class="wm-do"><b>What you'll do</b>Find the pattern between you. Then, in The Beginning, Touch practices at home and a Touch Map for each of you.</p>
       <p class="wm-do"><b>With me</b>Back in Touch: about two hours, the two of you. The Beginning: three calls a month and WhatsApp in between.</p>
