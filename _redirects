@@ -72,7 +72,8 @@ https://shop.feelfullyyou.com/*  https://feelfullyyou.com/my-cards/  301!
 /content-only                   /content-only.html              200
 /work-with-me                   /work-with-me.html              200
 /the-beginning                  /the-beginning.html             200
-/couples-intensive              /couples-intensive.html         200
+/couples-intensive              /back-in-touch                  301!
+/couples-intensive.html         /back-in-touch                  301!
 /womens-intensive               /womens-intensive.html          200
 /womens-six-week-intensive      /the-3-month-intensive          301
 /mens-intensive                 /mens-intensive.html            200
