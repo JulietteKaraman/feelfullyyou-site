@@ -98,11 +98,19 @@ He thanks you and holds your hand for a moment, or holds your gaze, and does not
 
 You have already met some Holders. The woman in Chapter 3 who could not receive her husband's attention without turning it straight back onto him. The woman in Chapter 4 who could tell you exactly how everyone else took their tea.
 
-Another Holder came to me after spending more than a quarter of a million pounds on personal development. She is a relationship coach herself. She was convinced the problem was her husband. He was not following through. He was not showing up. She was tracking him, and not herself.
+Deidre came to me with her husband. She had spent more than a quarter of a million pounds on her own development, and she is a relationship coach herself. (Names and details are changed. The pattern is not.)
 
-I slowed her right down. I taught her to read the first two lines of one of his texts, and to notice what happened in her body. She told me her body was angry. I said that is an emotion, and I kept bringing her back to the felt sense. The temperature. The tightening. The softening. Where it was.
+**Where they were.** When he touched her, all of her attention went to him. His breathing. His mood. Whether he was enjoying it. If something was not right for her, she said nothing and gave more. She was convinced the problem was her husband: he was not following through, he was not showing up. She was tracking him, and not herself. They had stopped really talking.
 
-After a while she noticed her jaw tighten when his name came up on her phone. A pit in her stomach.
+**What we did.** Touch Base first, for both of them. Most people do not realise their nervous system is switched on all day, so before anything else the body has to settle.
+
+Then the felt sense. I asked, "What are you feeling in your body?" She said, "I feel annoyed. I feel angry." That is an emotion, not a sensation, so I slowed her right down and kept bringing her back to the body. The temperature. The tightening. The softening. Where it was. I taught her to read the first two lines of one of his texts and notice what happened in her. After a while she noticed her jaw tighten when his name came up on her phone. A pit in her stomach.
+
+Then Rapid Release Rewire Restore®, which breaks an experience into four parts: what you see, what you tell yourself, where you feel it in your body, and the emotion underneath. Telling the four apart was her turning point.
+
+Then Touch Dates, on a timer, nothing sexual, starting at three minutes. Her attention went on her own skin, not on his face. Alongside them, the cards, using the Dyad. One person speaks. The other only says "Thank you", "Clarify that" or "Summarise that", and they switch on every thank you. A different card each time. One of them was "Tell me what intimacy means to you." They found she needs more holding, he wants more intercourse, and the two of them receive pleasure differently. Last, a Touch Map in three colours: green, orange and red.
+
+**What changed.** Once she stopped watching for what might go wrong with him, she could feel him. Touch landed. For the first time in years, they could actually have a conversation.
 
 She wrote to me afterwards. *"You have given me the biggest gift. I now understand the felt experience of using my body as a compass."*
 
@@ -177,6 +185,14 @@ Is that just being organised? I told myself so for eleven years. Organised is a 
 
 Nothing is asked of you. No response is needed, there is nothing to fix and nowhere to be next. Just this hand, staying. For the first minute you will probably still be doing something with it, waiting for the cue to move on. If the cue does not come, something in your chest can stop bracing for the next task long enough to feel the hand that is there.
 
+Claire came to me with her husband, Jason. (Names and details are changed.)
+
+**Where they were.** Claire has a really high-earning job. Jason earns less. She managed everything, and he had stopped leading.
+
+**What we did.** Touch Base first, so both bodies could settle. Claire wrote a list of the things she liked. Then she let Jason lead. We went back to short Touch Dates, on a timer, with no sex in them. Then one Touch Point a day for thirty days, which is one small touch, every day. The cards came too, using the Dyad. One of them was "Tell me what it means to lead." Alongside it all ran the felt sense, Rapid Release Rewire Restore®, and a Touch Map in green, orange and red.
+
+**What changed.** One small Touch Point a day for thirty days brought them much closer. It showed Jason what to do each day, far more than one long session every six weeks or so ever had.
+
 Your strength: you are highly capable, and things get done because of you.
 
 What is missing: staying with what you feel instead of moving straight on to the next thing.
@@ -204,6 +220,10 @@ Then life happened, and they turned away from each other. The next time, it was 
 That is how it looks from the outside: two people chasing the next thing. What I watched was different. The moment things intensified, they left. Their bodies stayed, and their attention went. They had all the intensity they could ask for, and they could not stay in it long enough to feel it land.
 
 **More was never what was missing. What that couple needed was capacity: the ability to stay present inside the intensity they already had.**
+
+**What we did.** Touch Base first, so their bodies felt safe enough to stay. Then structured touch: learning to ground themselves, slowing the touch right down and bringing the intensity down. The cards came too, using the Dyad. Two of them were "Tell me what I can do to have you feel in your body" and "Tell me one thing that takes you out of your body." Alongside it all ran the felt sense, Rapid Release Rewire Restore®, and a Touch Map in green, orange and red.
+
+**What changed.** [JULIETTE: what changed for this couple? Not yet written. Do not publish until this is filled in.]
 
 ### How you will know
 
