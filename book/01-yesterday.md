@@ -142,6 +142,14 @@ What I loved most was showing them how to make a method their own. The Bruce Lee
 
 A massage therapist would add one thing. An EMDR therapist would add another. I showed them where.
 
+> "Juliette is the most incredible mentor and coach! With her support, I completely up leveled my confidence and ability to create transformation for others."
+>
+> Tova Bielski, coach
+
+> "Juliette has an incredible ability to hold space for you to learn and grow. ... She is the real deal and I was lucky to have her as my coach and mentor."
+>
+> Mary G.
+
 I did the same. I took pieces from everything I had trained in and built one method of my own: Rapid Release Rewire Restore®. You will meet it in the Toolkit.
 
 There is no scarcity in this work. The more people who can help a body feel safe, the better. Take what lands in this book, and make it yours.
