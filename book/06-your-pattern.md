@@ -12,7 +12,7 @@ Three sentences. One of them will make you wince.
 
 *You want depth and real connection.*
 
-If you took the quiz, your Pattern is in your email. If you did not, read the next few pages and see which one gets you.
+If you took The Touch Reset Quiz, your Pattern is in your email. If you did not, read the next few pages and see which one gets you.
 
 ## Pattern is how you protect
 
@@ -54,7 +54,7 @@ The Wanderer wants more intensity: a stronger touch, a bigger experience, someth
 
 You may be reading this as him, or about him. The same three questions work for a partner. Watch where his attention goes, what he does when it is not right, and what he reaches for.
 
-**The quiz asks these very questions.** If you took it, you will recognise them.
+**The Touch Reset Quiz asks these very questions.** If you took it, you will recognise them.
 
 *When touch isn't quite right, you…* Hold it all together (Holder). Fix it and move on (Operator). Drift somewhere else (Wanderer).
 
@@ -156,7 +156,7 @@ Strange, I know, for a Touch expert who spends all day teaching people to hear w
 
 **The moving is the tell.** Something lands: a mood in the house, a form that needs signing, a silence at dinner that means somebody is upset. Before it has finished landing, you have turned it into a task with a next step.
 
-I had a list on the fridge in four colours, because two stopped being enough. Nothing got dropped. Everyone told me I was amazing, and I got praised for it the way this culture praises a woman who never seems to need catching. Fixing is the one version of a stress response the world will pay you for. Terry Real calls it an old stress response, promoted. It does not go away. It gets a promotion.
+I had a list on the fridge in seven colours, because two stopped being enough. Nothing got dropped. Everyone told me I was amazing, and I got praised for it the way this culture praises a woman who never seems to need catching. Fixing is the one version of a stress response the world will pay you for. Terry Real calls it an old stress response, promoted. It does not go away. It gets a promotion.
 
 **Feeling a thing takes longer than fixing it.** Fix it, and you are done by quarter past eight and out the door.
 

@@ -140,6 +140,22 @@ Ask yourself, *What is my body doing right now?* Sensation first. Then the close
 - One conversation.
 - One breath longer, in a hug.
 
+## When a practice isn't enough: Rapid Release Rewire Restore®
+
+Some of what stops Touch from landing is bigger than a practice at home. A body can still flinch at something the mind made peace with years ago.
+
+I'm a trainer of trainers. I've trained in more ways of working with the body and the mind than I can count, and I've put everything into one method of my own: Rapid Release Rewire Restore®.
+
+We go to where it lives. We break what happened into four parts: what you see, what you tell yourself, where you feel it in your body, and the emotion underneath. Then we work with each one until it lets go.
+
+**Release.** What your body has been holding finally moves.
+
+**Rewire.** Your body learns a new response, so it stops bracing when someone reaches for you.
+
+**Restore.** You feel safe in your own skin again, and Touch can get through.
+
+It works online as well as in person, because the work happens in your body. It is the first thing we do in a Half Day VIP with me: feelfullyyou.com/half-day-vip-women
+
 ## More from me
 
 - **What the Body Knows**, my Substack: juliettekaraman.substack.com

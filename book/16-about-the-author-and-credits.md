@@ -2,7 +2,7 @@
 
 <div class="portrait"><img src="img/portrait.jpg"></div>
 
-Juliette Karaman is an intimacy and Touch expert, an EMDR therapist, a hypnotherapist and a Somatic Experiencing practitioner. She teaches The Touch Reset, the method behind this book, and writes What the Body Knows on Substack. She hosts The Scrumptious Woman podcast, is the mother of four, and works mostly online, and in person near Tunbridge Wells and in London.
+Still following the breadcrumbs. Juliette Karaman is a Touch and Intimacy Expert specialising in sexual trauma. She is a trainer of trainers, an EMDR therapist, a registered clinical hypnotherapist and a Somatic Experiencing practitioner, and she created Rapid Release Rewire Restore®, the method she uses to clear what stops a body from feeling Touch. She teaches The Touch Reset, the method behind this book, and writes What the Body Knows on Substack. She hosts The Scrumptious Woman podcast, is the mother of four, and works mostly online, and in person near Tunbridge Wells and in London.
 
 <div class="photo wide"><img src="img/family.jpg"><p class="cap">Christmas, with my family.</p></div>
 

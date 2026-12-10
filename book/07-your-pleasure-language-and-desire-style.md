@@ -70,7 +70,7 @@ Too sensitive. Too fussy. Too much, or too basic. Exhausting, or numb.
 
 If one of those stung, that sting is information.
 
-If you took the quiz, your Pleasure Language is in your email, with your mix in percentages.
+If you took The Touch Reset Quiz, your Pleasure Language is in your email, with your mix in percentages.
 
 Knowing the name of your language is the first movement. It is not the whole map. How it shows up on your skin this week is another question, and that is what the small practices are for.
 

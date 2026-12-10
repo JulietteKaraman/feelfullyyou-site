@@ -34,7 +34,7 @@ You know when something is not quite right. You know it while it is happening. T
 Touch already works, at least some of the time. What you notice is a ceiling. You feel that more depth, more sensation and more aliveness is possible.
 *Start with Chapter 5, The Melt.*
 
-If you have taken the quiz, you already have your answer. It is in your inbox.
+If you have taken The Touch Reset Quiz, you already have your answer. It is in your inbox.
 
 If two of these sound like you, start with the earlier one. The earliest place you get stuck is usually where the rest begins.
 
