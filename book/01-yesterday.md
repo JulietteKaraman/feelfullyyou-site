@@ -136,7 +136,15 @@ I did not go looking with a plan. I followed one thing, then the next. I trusted
 
 Every training I did, I did first for me. The EMDR. The hypnotherapy. Somatic Experiencing. Working as a dominatrix, where every scene had a no built into it. The death doula work. **I did not collect my trainings. I needed every single one, first to help myself, then to help you.**
 
-For a few years I taught at Accelerated Evolution Academy, and then became a trainer of trainers. I coached and tested other trainers, coaches and therapists on these methods. What I loved most was showing them how to make a method their own, the Bruce Lee way: take what you like, make it yours, leave the rest. A massage therapist and an EMDR therapist would each find a different place to add their own practice. There is no scarcity in this work. The more people who can help a body feel safe, the better. It is how I hope you will use this book too. Take what lands, and make it yours.
+For a few years I taught at Accelerated Evolution Academy. Then I became a trainer of trainers. I coached and tested other trainers, coaches and therapists on their methods.
+
+What I loved most was showing them how to make a method their own. The Bruce Lee way. Take what you like. Make it yours. Leave the rest.
+
+A massage therapist would add one thing. An EMDR therapist would add another. I showed them where.
+
+I did the same. I took pieces from everything I had trained in and built one method of my own: Rapid Release Rewire Restore®. You will meet it in the Toolkit.
+
+There is no scarcity in this work. The more people who can help a body feel safe, the better. Take what lands in this book, and make it yours.
 
 Some of it made no sense at all. I trained with a shaman. I did a lot of sacred medicine. I could not have told you why I was sent to a Bufo ceremony, and it is where I learned to channel. You will meet that in Chapter 10. I went anyway, because every step of the way I had learned to trust my body. **Was it a yes, or was it a no?** I did not always need to understand why.
 
