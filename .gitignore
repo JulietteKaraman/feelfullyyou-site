@@ -13,3 +13,5 @@ node_modules/
 *.swp
 .vscode/
 .idea/
+media/shop/found/
+media/shop/raw/
