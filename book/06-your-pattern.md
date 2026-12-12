@@ -231,6 +231,8 @@ In one session, I had him hover his hand over her body, fully clothed, above her
 
 In the three months we worked together afterwards, we looked at their pleasure toolkit. Instead of adding another vibrator, I had them play with crystals and tuning forks.
 
+As one of them put it: *"I didn't realise so much sensation was possible without all the extra tools."*
+
 ### How you will know
 
 - You love energetic spaces, a workshop, a ceremony, a dance floor, and you can go really high.
