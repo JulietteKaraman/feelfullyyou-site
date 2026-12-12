@@ -12,7 +12,9 @@ What I love most is that this is not another book that tells you to do more, lik
 
 What I’ve learned, both personally and through ten years of relationship coaching both singles and couples, is that there is often a gap between what we long for and what our bodies actually do that is rarely culturally talked about or acknowledged. When it is, it’s often projected outwards: “He did it wrong” or “I love him, I just don’t fancy him anymore.” However, it is more usually that your body learned, somewhere during your life, that touch carries a cost. Juliette talks about what is really happening in your body with precision, bringing awareness to things long pushed down: the flinching when your partner’s hand lands, how your jaw sets or your back tightens, or the way your body has already left the room as soon as he makes an approach. From the outside you can look completely present. Inside, there is a whole world of different experiences happening that you’ve been taught to ignore rather than read. In this book, Juliette teaches you how to read those experiences, decode them, and then gives you the language your body needs to be able to do something different.
 
-You’ll want to come back and back to this book. Perhaps you’ll put it down when something stirs and pick it back up when you feel ready for the next clue. The practices will give you the awareness you’ve been seeking. What awaits is not a quick fix, but the quiet return of sensation, of choice, and of a body that can finally feel and receive touch in the way you’ve long wished for.
+You’ll want to come back and back to this book. Perhaps you’ll put it down when something stirs and pick it back up when you feel ready for the next clue. The practices will give you the awareness you’ve been seeking.
+
+*What awaits is not a quick fix, but the quiet return of sensation, of choice, and of a body that can finally feel and receive touch in the way you’ve long wished for.*
 
 <div class="fwphoto"><img src="img/naomi.jpg"></div>
 

@@ -466,6 +466,8 @@ def build():
         if f.startswith('00c-'):
             body = re.sub(r'<p><em>(\u201c|")Read this', r'<p class="whisper"><em>\1Read this', body)
             body = re.sub(r'<p(?: class="[a-z]+")?>What a scrumptious adventure awaits you!</p>', '<p class="fwend">What a scrumptious adventure awaits you!</p>', body)
+        if f.startswith('00d-'):
+            body = re.sub(r'<p><em>What awaits', '<p class="whisper"><em>What awaits', body)
         num = f'<div class="chnum">{n}</div>' if n else '<div class="chnum small">&#10022;</div>'
         opener = f'''<section class="opener" id="{cid}" data-title="{esc(title)}">
           <img class="opimg" src="img/{op}.jpg">
