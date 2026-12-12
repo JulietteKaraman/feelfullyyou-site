@@ -223,7 +223,13 @@ That is how it looks from the outside: two people chasing the next thing. What I
 
 **What we did.** Touch Base first, so their bodies felt safe enough to stay. Then structured touch: learning to ground themselves, slowing the touch right down and bringing the intensity down. The cards came too, using the Dyad. Two of them were "Tell me what I can do to have you feel in your body" and "Tell me one thing that takes you out of your body." Alongside it all ran the felt sense, Rapid Release Rewire Restore®, and a Touch Map in green, orange and red.
 
-**What changed.** [JULIETTE: what changed for this couple? Not yet written. Do not publish until this is filled in.]
+**What changed.** They needed less. Fewer tools, fewer implements. Once their bodies could stay, they could feel their sensations.
+
+Then we brought in the Pleasure Languages. Both of them turned out to be much higher in Energetic than they had realised. They had kept adding more and more, because more was the only way they knew to reach it.
+
+In one session, I had him hover his hand over her body, fully clothed, above her womb. Her body started to move, softly, like a snake uncoiling. She cried. It felt so tender, foreign and yet like coming home.
+
+In the three months we worked together afterwards, we looked at their pleasure toolkit. Instead of adding another vibrator, I had them play with crystals and tuning forks.
 
 ### How you will know
 
