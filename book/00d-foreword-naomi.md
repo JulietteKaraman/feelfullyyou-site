@@ -17,4 +17,4 @@ You’ll want to come back and back to this book. Perhaps you’ll put it down w
 <div class="fwphoto"><img src="img/naomi.jpg"></div>
 
 **Naomi Cambridge**\
-Relationship coach
+Relationship and intimacy coach for over ten years
