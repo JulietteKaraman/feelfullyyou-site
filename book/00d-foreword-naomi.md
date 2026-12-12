@@ -14,5 +14,7 @@ What I’ve learned, both personally and through ten years of relationship coach
 
 You’ll want to come back and back to this book. Perhaps you’ll put it down when something stirs and pick it back up when you feel ready for the next clue. The practices will give you the awareness you’ve been seeking. What awaits is not a quick fix, but the quiet return of sensation, of choice, and of a body that can finally feel and receive touch in the way you’ve long wished for.
 
+<div class="fwphoto"><img src="img/naomi.jpg"></div>
+
 **Naomi Cambridge**\
 Relationship coach
