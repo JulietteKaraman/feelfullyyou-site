@@ -221,7 +221,7 @@ That is how it looks from the outside: two people chasing the next thing. What I
 
 **More was never what was missing. What Mo and Nadine needed was capacity: the ability to stay present inside the intensity they already had.**
 
-**What we did.** Touch Base first, so their bodies felt safe enough to stay. Then structured touch: learning to ground themselves, slowing the touch right down and bringing the intensity down. The Intimacy and Communication Cards came too, using the Dyad. Two of them were "Tell me what I can do to have you feel in your body" and "Tell me one thing that takes you out of your body." Alongside it all ran the felt sense, Rapid Release Rewire Restore®, and a Touch Map in green, orange and red.
+**What we did.** Touch Base first, so their bodies felt safe enough to stay. Then structured touch: learning to ground themselves, slowing the touch right down and bringing the intensity down. The Communication and Intimacy Cards came too, using the Dyad. Two of them were "Tell me what I can do to have you feel in your body" and "Tell me one thing that takes you out of your body." Alongside it all ran the felt sense, Rapid Release Rewire Restore®, and a Touch Map in green, orange and red.
 
 **What changed.** They needed less. Fewer tools, fewer implements. Once their bodies could stay, they could feel their sensations.
 
