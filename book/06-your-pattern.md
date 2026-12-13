@@ -229,9 +229,11 @@ Then we brought in the Pleasure Languages. Both of them turned out to be much hi
 
 In one session, I had him hover his hand over her body, fully clothed, above her womb. Her body started to move, softly, like a snake uncoiling. She cried. It felt so tender, foreign and yet like coming home.
 
-In the three months we worked together afterwards, we looked at their pleasure toolkit. Instead of adding another vibrator, I had them play with crystals and tuning forks.
+In the three months we worked together afterwards, we started exploring different kinds of touch and looked at their pleasure toolkit. Instead of adding another vibrator, I had them play with crystals and tuning forks.
 
 As one of them put it: *"I didn't realise so much sensation was possible without all the extra tools."*
+
+If you want to build a pleasure toolkit of your own, one for each Pleasure Language, that is what I teach in the Touch Map: feelfullyyou.com/touch-map
 
 ### How you will know
 
