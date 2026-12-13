@@ -211,7 +211,7 @@ Maybe, once, feeling everything all the way was too much for the room to hold. T
 
 It worked. It is still working, which is exactly why it is still running.
 
-A couple came to me wanting more intimacy. They had tried plenty. From time to time she would ask him to put on the fire helmet. It made it really exciting, and it was great, for a while.
+Mo and Nadine came to me wanting more intimacy. They had tried plenty. From time to time she would ask him to put on the fire helmet. It made it really exciting, and it was great, for a while.
 
 Then life happened, and they turned away from each other. The next time, it was not just the helmet. "Can we put the fire jacket on as well?" Then tantra weekends. Then BDSM clubs. Each one worked for a while. Each time, the next one needed more just to register.
 
@@ -219,9 +219,9 @@ Then life happened, and they turned away from each other. The next time, it was 
 
 That is how it looks from the outside: two people chasing the next thing. What I watched was different. The moment things intensified, they left. Their bodies stayed, and their attention went. They had all the intensity they could ask for, and they could not stay in it long enough to feel it land.
 
-**More was never what was missing. What that couple needed was capacity: the ability to stay present inside the intensity they already had.**
+**More was never what was missing. What Mo and Nadine needed was capacity: the ability to stay present inside the intensity they already had.**
 
-**What we did.** Touch Base first, so their bodies felt safe enough to stay. Then structured touch: learning to ground themselves, slowing the touch right down and bringing the intensity down. The cards came too, using the Dyad. Two of them were "Tell me what I can do to have you feel in your body" and "Tell me one thing that takes you out of your body." Alongside it all ran the felt sense, Rapid Release Rewire Restore®, and a Touch Map in green, orange and red.
+**What we did.** Touch Base first, so their bodies felt safe enough to stay. Then structured touch: learning to ground themselves, slowing the touch right down and bringing the intensity down. The Intimacy and Communication Cards came too, using the Dyad. Two of them were "Tell me what I can do to have you feel in your body" and "Tell me one thing that takes you out of your body." Alongside it all ran the felt sense, Rapid Release Rewire Restore®, and a Touch Map in green, orange and red.
 
 **What changed.** They needed less. Fewer tools, fewer implements. Once their bodies could stay, they could feel their sensations.
 
