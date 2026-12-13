@@ -32,7 +32,7 @@ I built it the way I would want my own body to be asked. No name on the question
 
 Long before there was an app, there were questions. I ran them with clients for years before they were ever printed: first with the SENCO kids who could not tell me what they needed, then with women who had lost their voice, then with couples who had stopped hearing each other. One question, one answer, and the other person allowed only three replies. *Thank you. Clarify that. Summarise that.*
 
-I printed them as the Communication and Intimacy Cards, and in November 2025 remade them as two much bigger decks. Then Noor built my first app from them, and I built the rest myself.
+I printed them as the Communication & Intimacy Cards, and in November 2025 remade them as two much bigger decks. Then Noor built my first app from them, and I built the rest myself.
 
 ## Why scrumptious
 
@@ -124,6 +124,6 @@ So this is somewhere the little patterns get called out. Gently, with no name on
 
 - **Added 21 Nov 2026 (sixth pass):** a short bridge section "Where it all comes from" before the dying, the conduit and the psyche sections, so the chapter moves from the app into your life on purpose. Chapter 11 is now about 2,900 words, the longest back-of-book chapter. Tell me if you would rather this life material become its own chapter ("Where this comes from") with Confessions kept short, and I will renumber.
 
-- **Added 22 Nov 2026 (from Juliette):** the section "Why I made the cards", from your Notion notes "Decided 20 to 21 Nov" (the history of the cards, told 21 Nov) and your card posts (the SENCO kids, the women who had lost their voice, the couples who stopped hearing each other, the three replies). I left out the prices and the printing costs because the book names no prices, and I did not name the product (your Notion pages use both "Communication and Intimacy Cards" and "Communication and Intimacy Cards"). Please check: (1) "I started with children on the autism spectrum" (that is your SENCO work, and it began before the cards, so I wrote "started" as your history of the work, not the cards). (2) Noor is a real person. Is it fine to name her? (3) Do you want to say what the cards are for in one more line, or add a QR code to the cards page?
+- **Added 22 Nov 2026 (from Juliette):** the section "Why I made the cards", from your Notion notes "Decided 20 to 21 Nov" (the history of the cards, told 21 Nov) and your card posts (the SENCO kids, the women who had lost their voice, the couples who stopped hearing each other, the three replies). I left out the prices and the printing costs because the book names no prices, and I did not name the product (your Notion pages use both "Communication & Intimacy Cards" and "Communication & Intimacy Cards"). Please check: (1) "I started with children on the autism spectrum" (that is your SENCO work, and it began before the cards, so I wrote "started" as your history of the work, not the cards). (2) Noor is a real person. Is it fine to name her? (3) Do you want to say what the cards are for in one more line, or add a QR code to the cards page?
 
-- **Settled by Juliette 22 Nov 2026:** the product is named as on your website, the Communication and Intimacy Cards (Canon, 13 Dec 2026). Noor is named, in your words: without her I would be nowhere.
+- **Settled by Juliette 22 Nov 2026:** the product is named as on your website, the Communication & Intimacy Cards (Canon, 13 Dec 2026). Noor is named, in your words: without her I would be nowhere.
