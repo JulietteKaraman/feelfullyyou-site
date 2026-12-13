@@ -639,6 +639,34 @@ main.wq{position:relative;font-family:Poppins,sans-serif;color:#070707;padding:9
 .wq-quote{font-size:1.3rem!important;font-style:italic;color:#0d3535;line-height:1.4!important}
 .wq-sa{width:110px;height:130px;object-fit:cover;border-radius:60px;border:2px solid #ddc98e;margin:6px auto 0;display:block}
 .wq-who{margin-top:10px!important}
+.wq-sep{border:0;border-top:1px solid #ddc98e;width:60px;margin:26px auto 22px}
+/* v4 visual pass */
+.wq-card.green{background:#0d3535;color:#fefcfa}
+.wq-card.green .wq-h2{color:#fefcfa;font-size:2.35rem;line-height:1.02}
+.wq-card.green .wq-h2 em{color:#ddc98e}
+.wq-card.green .wq-eye{color:#ddc98e}
+.wq-card.green p{color:rgba(254,252,250,.9)}
+.wq-card.green .wq-pull{color:#fefcfa;font-size:1.3rem!important}
+.wq-card.green .wq-pull em{color:#ddc98e}
+.wq-card.green .wq-btn,.wq-card.ochre .wq-btn.inv{background:#ddc98e;color:#0d3535!important}
+.wq-card.ochre{background:#a88538;color:#070707}
+.wq-card.ochre .wq-eye{color:#0d3535}
+.wq-card.ochre .wq-h2{color:#070707;font-size:2.45rem;line-height:1}
+.wq-card.ochre .wq-h2 em{color:#fefcfa}
+.wq-card.ochre p{color:#070707}
+.wq-card.ochre .wq-steps{background:#0d3535;color:#fefcfa;border-radius:16px;padding:16px 18px;margin-top:18px;font-weight:600;line-height:1.5}
+.wq-card.ochre .wq-steps span{display:inline-block;width:1.6em;color:#ddc98e}
+.wq-story{border-radius:18px;overflow:hidden;margin:16px 0;border:1.5px solid #a88538}
+.wq-story .wq-gt{background:#a88538;color:#fefcfa;font-size:11.5px!important;letter-spacing:.2em;text-transform:uppercase;font-weight:600;margin:0!important;padding:8px 18px}
+.wq-before{background:#070707;color:rgba(254,252,250,.82);padding:14px 18px}
+.wq-after{background:#fefcfa;color:#0d3535;padding:14px 18px;font-weight:500}
+.wq-story p.wq-before,.wq-story p.wq-after{margin:0!important}
+.wq-story b{display:block;font-size:11px;letter-spacing:.22em;text-transform:uppercase;margin-bottom:4px;color:#ddc98e}
+.wq-after b{color:#a88538}
+.wq-note{font-size:.85rem!important;color:#6b625a;font-style:italic}
+.wq-list{counter-reset:n}
+.wq-list div{counter-increment:n}
+.wq-list b::before{content:counter(n,decimal-leading-zero);color:#a88538;margin-right:10px;font-weight:600;font-size:.85rem;letter-spacing:.08em}
 .wq-me{width:100%;display:block;height:auto}
 .wq-press{font-size:.88rem!important;color:#99680c;font-style:italic}
 .wq details{border-top:1px solid #e6dcc6;padding:14px 0}
@@ -798,124 +826,169 @@ main.ix .bigline,main.ix .bk-quote{max-width:34ch}
 .tp-hero p{max-width:34ch}
 .sa-photo{width:120px;height:150px;object-fit:cover;border-radius:50% / 40%;border:2px solid #A88538;margin:26px auto 0;display:block}
 </style>
-<main class="wq">
-<div class="wq-bg" aria-hidden="true"></div>
-
-<!-- HERO CARD -->
-<section class="wq-wrap wq-first">
-  <div class="wq-card">
-    <div class="wq-cover"><img src="media/where-did-the-touch-go-cover.jpg" alt="Where Did the Touch Go? by Juliette Karaman"></div>
-    <div class="wq-in">
-      <p class="wq-eye">After The Touch Reset Quiz · £17</p>
-      <h1 class="wq-h1">Where did<em>the touch go?</em></h1>
-      <p class="wq-lede">Your body gave you an answer in sixteen taps. This is everything it was telling you, and the way back.</p>
-      <a href="https://buy.stripe.com/cNi8wO21Ja5a3Pv32B0co2I" class="wq-btn">Get the book · £17</a>
-      <p class="wq-small">Instant download · 5 audio Touches · your first 31 days</p>
-    </div>
-  </div>
-  <div class="wq-which">
-    <p>Which one did you get? <em>Your chapter opens first.</em></p>
-    <div class="wq-opts">
-      <div class="wq-opt"><b>The Brace</b><span>Almost nothing arrives. Your jaw sets before contact has even started.</span></div>
-      <div class="wq-opt"><b>The Fade</b><span>It lands at the beginning. Somewhere in the middle, you are gone.</span></div>
-      <div class="wq-opt"><b>The Reach</b><span>You feel it, and cannot ask for what you want.</span></div>
-      <div class="wq-opt"><b>The Melt</b><span>All of it reaches you, and you want more.</span></div>
-    </div>
-  </div>
-</section>
-<!-- AS SEEN IN STRIP -->
+<style id="bk5">
+main.bk{font-family:Inter,system-ui,sans-serif;color:#2a2a2a;font-size:17px;line-height:1.6;background:#fefcfa;padding:0}
+main.bk *{box-sizing:border-box}
+main.bk h1,main.bk h2,main.bk h3{font-family:Poppins,sans-serif;letter-spacing:-.02em}
+main.bk p{max-width:none}
+.bk .in{max-width:640px;margin:0 auto;padding:0 22px}
+.bk .k{font:600 11.5px/1.3 Inter,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#A88538;margin-bottom:14px;display:block}
+.bk h2{font-size:clamp(2rem,8.6vw,2.9rem);font-weight:800;line-height:1.05;color:#0D3535;margin-bottom:18px}
+.bk h2 em{font-style:normal;color:#A88538;display:block}
+.bk .dk{background:#0D3535;color:#e9e4d8}.bk .dk h2{color:#fefcfa}.bk .dk h2 em{color:#DDC98E}.bk .dk .k{color:#DDC98E}
+.bk .blk{background:#070707;color:#e9e4d8}.bk .blk h2{color:#fefcfa}.bk .blk h2 em{color:#DDC98E}.bk .blk .k{color:#DDC98E}
+.bk .sec{padding:42px 0}
+.bk .pale{background:#f3ecdf}
+.bk .btn5{display:block;text-align:center;background:#A88538;color:#fefcfa;font:700 15px/1 Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:19px 22px;border-radius:3px;margin-top:26px}
+.bk .btn5.gold{background:#DDC98E;color:#070707}
+.bk .sm{font-size:13.5px;opacity:.75;text-align:center;margin-top:12px}
+/* hero */
+.bk .hero{background:#070707 radial-gradient(ellipse at 80% 20%,rgba(13,53,53,.8),rgba(7,7,7,0) 60%);padding:112px 0 54px;color:#fefcfa;text-align:left}
+.bk .hero h1{font-size:clamp(2.6rem,12.4vw,4.3rem);font-weight:800;line-height:1;color:#fefcfa;margin:6px 0 16px}
+.bk .hero h1 em{font-style:normal;color:#DDC98E;display:block}
+.bk .hero .lede{font-size:1.12rem;color:#e9e4d8}
+.bk .hero .cov{width:62%;max-width:300px;margin:30px auto 6px;box-shadow:0 26px 60px rgba(0,0,0,.55);border:1px solid rgba(221,201,142,.4)}
+.bk .which{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:26px}
+.bk .which div{background:rgba(255,255,255,.07);border:1px solid rgba(221,201,142,.3);padding:12px 12px 13px;border-radius:3px}
+.bk .which b{display:block;font:700 15px Poppins,sans-serif;color:#DDC98E;margin-bottom:3px}
+.bk .which span{font-size:13px;line-height:1.4;opacity:.88;display:block}
+/* photo with caption card */
+.bk .ph{position:relative;margin:0}
+.bk .ph img{filter:grayscale(.55) contrast(1.05) brightness(.82);width:100%;height:310px;object-fit:cover;display:block}
+.bk .ph figcaption{position:absolute;left:16px;right:16px;bottom:16px;background:rgba(7,7,7,.82);color:#fefcfa;padding:16px 18px;font:700 1.2rem/1.25 Poppins,sans-serif;letter-spacing:-.01em;border-left:3px solid #A88538}
+.bk .ph figcaption em{font-style:normal;color:#DDC98E;display:block;margin-top:4px}
+/* stats */
+.bk .stats{display:grid;grid-template-columns:repeat(3,1fr);background:#070707;text-align:center;padding:30px 8px}
+.bk .stats b{display:block;font:800 2.4rem/1 Poppins,sans-serif;color:#DDC98E}
+.bk .stats span{display:block;font:600 10.5px/1.35 Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#fefcfa;margin-top:8px}
+/* numbered cards */
+.bk .nc{background:#fefcfa;border-radius:4px;padding:16px 18px;margin-top:10px;border-left:4px solid #A88538;box-shadow:0 8px 24px rgba(13,53,53,.1)}
+.bk .nc b{display:block;font:800 .8rem Inter,sans-serif;letter-spacing:.2em;color:#A88538;margin-bottom:6px}
+.bk .nc h3{font-size:1.35rem;font-weight:800;color:#0D3535;line-height:1.15;margin-bottom:6px}
+.bk .nc p{font-size:1rem;line-height:1.5}
+/* stories */
+.bk .st{background:#fefcfa;color:#2a2a2a;border-radius:4px;overflow:hidden;margin-top:16px}
+.bk .st .t{background:#A88538;color:#fefcfa;font:700 11.5px Inter,sans-serif;letter-spacing:.18em;text-transform:uppercase;padding:10px 18px}
+.bk .st .b{background:#070707;color:#e9e4d8;padding:16px 18px;font-size:.98rem;line-height:1.5}
+.bk .st .a{padding:16px 18px;font-size:1.02rem;line-height:1.5;color:#0D3535;font-weight:500}
+.bk .st i{display:block;font:700 10.5px Inter,sans-serif;letter-spacing:.2em;text-transform:uppercase;font-style:normal;color:#A88538;margin-bottom:4px}
+.bk .st .a i{color:#0D3535}
+.bk .note{font-size:.9rem;opacity:.75;margin-top:14px}
+/* peek */
+.bk .peek5{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:22px}
+.bk .peek5 img{width:100%;border:1px solid #cfd6d8;box-shadow:0 8px 20px rgba(13,53,53,.18)}
+/* quotes */
+.bk .q{font:700 1.35rem/1.3 Poppins,sans-serif;letter-spacing:-.01em;color:#fefcfa}
+.bk .qa{display:flex;align-items:center;gap:14px;margin-top:16px}
+.bk .qa img{width:64px;height:78px;object-fit:cover;border-radius:50% / 40%;border:2px solid #DDC98E;flex:none}
+.bk .qa p{font-size:.95rem;line-height:1.35;color:#DDC98E}.bk .qa b{color:#fefcfa;display:block}
+.bk hr.s{border:0;border-top:1px solid rgba(221,201,142,.35);margin:34px 0}
+/* faq */
+.bk details{border-bottom:1px solid #cfd6d8;padding:16px 0}
+.bk summary{font:700 1.05rem/1.3 Poppins,sans-serif;color:#0D3535;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:14px}
+.bk summary::-webkit-details-marker{display:none}.bk summary::after{content:"+";color:#A88538;font-size:1.4rem;line-height:1}
+.bk details[open] summary::after{content:"\2212"}
+.bk details p{margin-top:10px;font-size:1rem}
+.bk .ffy-seen.wq-seen{max-width:none;margin:0;border-radius:0;box-shadow:none;padding:22px 20px}
+.bk .gl{list-style:none;margin:8px 0 0}.bk .gl li{padding:13px 0;border-bottom:1px solid #d8c9a2;font-size:1.02rem;line-height:1.45}.bk .gl b{color:#0D3535}.bk .tm{margin-top:14px}.bk .tm img{width:100%;border-radius:6px;box-shadow:0 8px 22px rgba(0,0,0,.25)}.bk .tm span{display:block;font:600 11px Inter,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#DDC98E;margin:8px 0 0}.bk .tx{font-size:1.1rem;margin-bottom:14px}
+.bk .tx b{color:inherit}
+.bk .bk-wide{margin:0}
+@media(min-width:760px){.bk .ph img{height:520px}}
+</style>
 <style>.ffy-seen{background:linear-gradient(110deg,#9c7631 0%,#c9a65c 22%,#e6d099 40%,#b8913f 58%,#dcc184 78%,#a07a33 100%);padding:22px 20px 24px;text-align:center}.ffy-seen p{margin:0 0 12px;font:600 11px/1.4 Inter,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#fff;opacity:.92}.ffy-seen div{display:flex;flex-wrap:wrap;gap:14px 34px;align-items:center;justify-content:center;max-width:1100px;margin:0 auto}.ffy-seen img{height:22px;width:auto;max-width:104px;object-fit:contain;filter:brightness(0) invert(1);opacity:.95}@media(max-width:600px){.ffy-seen div{gap:12px 22px}.ffy-seen img{height:17px}}.ffy-seen.wq-seen{position:relative;z-index:1;max-width:540px;margin:0 auto 34px;border-radius:14px;background:linear-gradient(110deg,#9c7631 0%,#c9a65c 22%,#e6d099 40%,#b8913f 58%,#dcc184 78%,#a07a33 100%)!important;box-shadow:0 20px 50px rgba(0,0,0,.35)}.ffy-seen.wq-seen div{gap:12px 22px}.ffy-seen.wq-seen img{height:16px}</style>
+<main class="bk">
+<section class="hero"><div class="in">
+  <span class="k" style="color:#DDC98E">After The Touch Reset Quiz</span>
+  <h1>Where did<em>the touch go?</em></h1>
+  <p class="lede">Your body gave you an answer in sixteen taps. This is everything it was telling you, and the small, structured way back to feeling it.</p>
+  <img class="cov" src="media/where-did-the-touch-go-cover.jpg" alt="Where Did the Touch Go? by Juliette Karaman">
+  <a class="btn5 gold" href="https://buy.stripe.com/cNi8wO21Ja5a3Pv32B0co2I">Get the book &middot; &pound;17</a>
+  <p class="sm" style="color:#e9e4d8">Instant download &middot; 5 audio Touches &middot; your first 31 days</p>
+  <div class="which">
+    <div><b>The Brace</b><span>Almost nothing arrives.</span></div>
+    <div><b>The Fade</b><span>It lands, then you are gone.</span></div>
+    <div><b>The Reach</b><span>You feel it, and cannot ask.</span></div>
+    <div><b>The Melt</b><span>You feel it all, and want more.</span></div>
+  </div>
+</div></section>
 <section class="ffy-seen wq-seen" aria-label="As seen in"><p>As seen in</p><div><img src="https://feelfullyyou.com/media/672266601f25a7590d252591.png" alt="Forbes" loading="lazy" decoding="async"><img src="https://feelfullyyou.com/media/6722666046dc7a0bb395dcb1.png" alt="The Times" loading="lazy" decoding="async"><img src="https://feelfullyyou.com/media/672266637253cd083c119486.png" alt="The Telegraph" loading="lazy" decoding="async"><img src="https://feelfullyyou.com/media/672266609ccb72239f428c53.png" alt="Newsweek" loading="lazy" decoding="async"><img src="https://feelfullyyou.com/media/672266600ab7e4e765e90e7f.png" alt="NBC" loading="lazy" decoding="async"><img src="https://feelfullyyou.com/media/67226660306434f9c2828ee5.png" alt="ABC" loading="lazy" decoding="async"><img src="https://feelfullyyou.com/media/67226660e141300c3c4236e2.png" alt="Mindvalley" loading="lazy" decoding="async"><img src="https://feelfullyyou.com/media/672266609ccb72e4c5428c52.png" alt="Marie Claire" loading="lazy" decoding="async"><img src="https://feelfullyyou.com/media/6722666030643409dd828ee6.png" alt="ITV" loading="lazy" decoding="async"></div></section>
 
+<figure class="ph"><img src="media/juliette-essence-retreat-room.jpg" alt="Juliette speaking at a women's retreat" loading="lazy"><figcaption>Nobody asked me either.<em>So now I teach people how to ask.</em></figcaption></figure>
 
-<!-- SOUND FAMILIAR -->
-<section class="wq-wrap">
-  <div class="wq-card wq-pad">
-    <p class="wq-eye">Sound familiar?</p>
-    <h2 class="wq-h2">You love him.<em>Your body goes quiet anyway.</em></h2>
-    <p>He reaches for you and something in you tightens. Or it lands, and halfway through you are somewhere else. Or you feel everything, and cannot find the words to say what you want.</p>
-    <p>It is not low desire. For most women it is a body that was never asked.</p>
-    <p class="wq-pull">Nobody asked me either. <em>So now I teach people how to ask.</em></p>
-    <a href="https://buy.stripe.com/cNi8wO21Ja5a3Pv32B0co2I" class="wq-btn">Get the book · £17</a>
-  </div>
-</section>
+<section class="sec"><div class="in">
+  <span class="k">Sound familiar?</span>
+  <h2>He reaches for you.<em>Something in you closes.</em></h2>
+  <p class="tx">You say yes while your body says not tonight, and you smile, and nobody knows. You understand exactly what is happening, and your body has not caught up.</p>
+  <p class="tx"><b>Your body went quiet because nobody ever asked it what it needs.</b></p>
+</div></section>
 
-<!-- INSIDE -->
-<section class="wq-wrap">
-  <div class="wq-card wq-pad">
-    <p class="wq-eye">What is inside</p>
-    <h2 class="wq-h2">Your body,<em>in fourteen chapters.</em></h2>
-    <div class="wq-list">
-      <div><b>Your Pattern</b><span>Holder, Operator or Wanderer, and what it does to Touch.</span></div>
-      <div><b>Your Pleasure Language</b><span>Energetic, Sensual, Sexual, Kinky or Shapeshifter, with 23 things to try in yours.</span></div>
-      <div><b>Your desire style</b><span>Whether wanting comes first for you, or follows Touch.</span></div>
-      <div><b>The way back</b><span>Touch Base, the three-minute Touch Date, and how to say yes, no or maybe out loud.</span></div>
-      <div><b>The cards</b><span>Twelve "Tell me" prompts for the conversations you have been avoiding.</span></div>
-      <div><b>For him, and the two of you</b><span>A chapter written for the partner, and practices to share when you are ready.</span></div>
-      <div><b>Your first 31 days</b><span>A plan you can start tonight.</span></div>
-      <div><b>Five audio Touches in my voice</b><span>One for each Pleasure Language, so you can hear what it is like to be guided.</span></div>
-    </div>
-  </div>
-</section>
 
-<!-- PEEK -->
-<section class="wq-wrap wq-wide">
-  <p class="wq-onbg">A look inside. <em>Short pages, big type, slow and warm.</em></p>
-  <div class="wq-peek">
-    <figure><img src="media/wdtg-peek-cards.jpg" alt="Which one is you? page" loading="lazy"><figcaption>Which one is you?</figcaption></figure>
-    <figure><img src="media/wdtg-peek-opener.jpg" alt="Chapter 2 opener, The Brace" loading="lazy"><figcaption>Your chapter opens here</figcaption></figure>
-    <figure><img src="media/wdtg-peek-slow.jpg" alt="Go slowly page" loading="lazy"><figcaption>Go slowly</figcaption></figure>
-  </div>
-</section>
+<section class="sec dk"><div class="in">
+  <span class="k">Why it happens</span>
+  <h2>A body that is scanning<em>cannot receive Touch.</em></h2>
+  <p class="tx">While part of you watches his breathing, his mood, the clock, the list, nobody is left at the surface to feel his hand. Touch arrives and finds no one home.</p>
+  <p class="tx">You were sold spontaneity. You were never given structure. The way back has three steps, in this order: <b style="color:#DDC98E">find your pattern, make it safe first, then let it land.</b></p>
+</div></section>
 
-<!-- FOREWORD -->
-<section class="wq-wrap">
-  <div class="wq-card wq-pad wq-center">
-    <p class="wq-eye">From the foreword</p>
-    <p class="wq-quote">&ldquo;Read this. It&rsquo;s going to crack the code to what&rsquo;s been keeping you locked up.&rdquo;</p>
-    <img src="media/sue-ann-maccara.jpg" alt="Sue-Ann MacCara" class="wq-sa" loading="lazy">
-    <p class="wq-who"><b>Sue-Ann MacCara</b><br>Master coach and trainer</p>
-    <a href="https://buy.stripe.com/cNi8wO21Ja5a3Pv32B0co2I" class="wq-btn">Get the book · £17</a>
-  </div>
-</section>
 
-<!-- ME -->
-<section class="wq-wrap">
-  <div class="wq-card">
-    <img src="media/31dc-juliette-kingsx.jpg" alt="Juliette Karaman" class="wq-me" loading="lazy">
-    <div class="wq-pad">
-      <p class="wq-eye">Who I am</p>
-      <h2 class="wq-h2">I&rsquo;m Juliette,<em>touch and intimacy expert.</em></h2>
-      <p>For years I helped people through the hardest things Touch can hold, from first dates to deathbeds. This book is everything I have learned, in the order I would teach it to you.</p>
-      <p class="wq-press">As seen on ITV, and in Forbes, The Times, Marie Claire, the Telegraph and Newsweek</p>
-    </div>
-    <img src="media/wdtg-women-circle.jpg" alt="Juliette reading to a circle of women at a live women's retreat" class="wq-me" loading="lazy">
-  </div>
-</section>
+<section class="sec blk"><div class="in">
+  <span class="k">What changes</span>
+  <h2>From watching<em>to feeling.</em></h2>
+  <div class="st"><div class="t">The Holder &middot; Deidre</div><div class="b"><i>Before</i>When her husband touched her, all her attention went to him. They had stopped really talking.</div><div class="a"><i>After</i>Three minutes at a time, with her attention on her own skin. She could feel him, and they could talk.</div></div>
+  <div class="st"><div class="t">The Operator &middot; Claire and Jason</div><div class="b"><i>Before</i>Claire managed everything. Jason had stopped leading.</div><div class="a"><i>After</i>One small Touch Point a day for thirty days brought them closer than one long session every six weeks ever had.</div></div>
+  <div class="st"><div class="t">The Wanderer &middot; Mo and Nadine</div><div class="b"><i>Before</i>The fire helmet, the tantra weekends, the clubs. Each one needed more just to register.</div><div class="a"><i>After</i>They needed less. A hand hovering over her clothed body was enough. She cried. It felt tender, foreign and like coming home.</div></div>
+  <p class="note">Names and details are changed. The pattern is not.</p>
+  <a class="btn5 gold" href="https://buy.stripe.com/cNi8wO21Ja5a3Pv32B0co2I">Get the book &middot; &pound;17</a>
+</div></section>
 
-<!-- FAQ -->
-<section class="wq-wrap">
-  <div class="wq-card wq-pad">
-    <p class="wq-eye">Questions</p>
-    <details><summary>Do I need a partner?</summary><p>No. Every practice has a version you can do on your own. The partner versions are there for when you both want them.</p></details>
-    <details><summary>Is it only for women?</summary><p>No. Men read it too. Chapter 11 is written to him, and there are practices for the two of you when you are both ready.</p></details>
-    <details><summary>How do I get it?</summary><p>A download link arrives as soon as you pay, and in your email. It opens on your phone, tablet or laptop.</p></details>
-    <details><summary>Does it include difficult material?</summary><p>Yes. My own story includes sexual abuse and loss. It is told plainly, briefly in Chapter 1 and fully in Chapters 9 and 10, and you can read the book in any order.</p></details>
-    <details><summary>I took The Touch Reset Quiz. Where do I start?</summary><p>Your quiz result tells you which of the four places you are in. The book opens with the chapter for it.</p></details>
-    <details><summary>What do I do after the book?</summary><p>The book ends with a plan, and an invitation to <a href="/scrumptious-confessions-membership">Scrumptious Confessions</a>, my membership, with 7 days free.</p></details>
-  </div>
-</section>
 
-<!-- CLOSE -->
-<section class="wq-wrap wq-last">
-  <div class="wq-card wq-pad wq-center">
-    <h2 class="wq-h2">Are you being touched,<em>or are you feeling it?</em></h2>
-    <p>Start with three minutes, and you will know.</p>
-    <a href="https://buy.stripe.com/cNi8wO21Ja5a3Pv32B0co2I" class="wq-btn">Get the book · £17</a>
-    <p class="wq-small">Instant digital download · One payment</p>
-  </div>
-</section>
+<section class="sec"><div class="in">
+  <span class="k">What you get</span>
+  <h2>Your body,<em>in fourteen chapters.</em></h2>
+  <figure class="ph" style="margin:18px -22px 6px"><img src="media/cards-app-kingsx-life.jpg" alt="Juliette holding a phone showing a Communication and Intimacy Card" loading="lazy" style="height:300px;object-position:50% 45%"><figcaption>The Communication and Intimacy Cards.<em>One prompt. Fifteen minutes. Three answers.</em></figcaption></figure>
+  <ul class="gl"><li><b>Your Pattern and Pleasure Language.</b> With 23 things to try in yours.</li><li><b>Twelve prompts from my Communication and Intimacy Cards</b>, for the conversations you have been avoiding.</li><li><b>Five audio Touches in my voice.</b> Hear what it is like to be guided.</li><li><b>Your first 31 days.</b> Three minutes at a time, starting tonight. A chapter for him too.</li></ul>
+</div></section>
 
+<section class="sec blk"><div class="in">
+  <span class="k">From women who did the Touches with me</span>
+  <h2>In their<em>own words.</em></h2>
+  <div class="tm"><img src="media/tp-testimonial-touch.jpg" alt="Client message about the Touch exercises" loading="lazy"><span>After the Touch exercises</span></div>
+  <div class="tm"><img src="media/tp-testimonial-justine.jpg" alt="Message from Justine" loading="lazy"><span>Justine</span></div>
+  <div class="tm"><img src="media/tp-testimonial-receiving.jpg" alt="Client message about receiving" loading="lazy"><span>Receiving, with her husband</span></div>
+  <a class="btn5 gold" href="https://buy.stripe.com/cNi8wO21Ja5a3Pv32B0co2I">Get the book &middot; &pound;17</a>
+</div></section>
+
+<section class="sec dk"><div class="in">
+  <span class="k">From the forewords</span>
+  <p class="q">&ldquo;Read this. It&rsquo;s going to crack the code to what&rsquo;s been keeping you locked up.&rdquo;</p>
+  <div class="qa"><img src="media/sue-ann-maccara.jpg" alt="Sue-Ann MacCara" loading="lazy"><p><b>Sue-Ann MacCara</b>Master coach and trainer</p></div>
+  <hr class="s">
+  <p class="q">&ldquo;This is not another book that tells you to do more, like 90&rsquo;s Cosmo &lsquo;How to turn him on,&rsquo; plan a better date, or buy some sexy lingerie.&rdquo;</p>
+  <div class="qa"><img src="media/naomi-cambridge.jpg" alt="Naomi Cambridge" loading="lazy"><p><b>Naomi Cambridge</b>Relationship and intimacy coach for over ten years</p></div>
+</div></section>
+
+<figure class="ph"><img src="media/31dc-juliette-kingsx.jpg" alt="Juliette Karaman laughing" loading="lazy" style="object-position:50% 30%"><figcaption>I&rsquo;m Juliette.<em>Touch and intimacy expert.</em></figcaption></figure>
+<section class="sec"><div class="in">
+  <p class="tx">I am a trainer of trainers, and I was the woman who could not feel her own body. I know this from the inside. This book is everything I have learned, in the order I would teach it to you.</p>
+  <p class="tx" style="font-size:.95rem;font-style:italic;opacity:.8">As seen on ITV, and in Forbes, The Times, Marie Claire, the Telegraph and Newsweek.</p>
+</div></section>
+
+<section class="sec pale"><div class="in">
+  <span class="k">Questions</span>
+  <details><summary>Do I need a partner?</summary><p>No. Every practice has a version you can do on your own.</p></details>
+  <details><summary>Is it only for women?</summary><p>No. Men read it too. Chapter 11 is written to him.</p></details>
+  <details><summary>How do I get it?</summary><p>A download link arrives as soon as you pay, and in your email. It opens on your phone, tablet or laptop.</p></details>
+  <details><summary>Does it include difficult material?</summary><p>Yes. My own story includes sexual abuse and loss. It is told plainly, briefly in Chapter 1 and fully in Chapters 9 and 10, and you can read the book in any order.</p></details>
+  <details><summary>I took The Touch Reset Quiz. Where do I start?</summary><p>Your result tells you which of the four places you are in. The book opens with that chapter.</p></details>
+  <details><summary>What do I do after the book?</summary><p>The book ends with a plan, and an invitation to <a href="/scrumptious-confessions-membership" style="text-decoration:underline">Scrumptious Confessions</a>, my membership, with 7 days free.</p></details>
+</div></section>
+
+<figure class="ph"><img src="media/wdtg-women-circle.jpg" alt="Juliette reading to a circle of women" loading="lazy"><figcaption>Are you being touched,<em>or are you feeling it?</em></figcaption></figure>
+<section class="sec dk" style="text-align:center"><div class="in">
+  <p class="tx">Start with three minutes tonight. Nothing sexual. Notice what your body does, and you will know.</p>
+  <a class="btn5 gold" href="https://buy.stripe.com/cNi8wO21Ja5a3Pv32B0co2I">Get the book &middot; &pound;17</a>
+  <p class="sm">Instant digital download &middot; One payment</p>
+</div></section>
 </main>
 
 <div class="sticky" id="sticky">
