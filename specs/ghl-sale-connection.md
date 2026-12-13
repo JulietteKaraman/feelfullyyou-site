@@ -24,3 +24,10 @@ E1. Sent twice: tags and access do not duplicate. E2. Unknown product: the known
 
 ## Definition of done
 D1. Wrong or missing key refused. D2. Each product does exactly its row. D3. test:true makes no outside calls beyond none. D4. Live test with a real GHL sale, after Miles's team connects it.
+
+## 13 Dec 2026: the three Complete Kits
+Miles's Version B checkouts add one kit per funnel. A kit line item now delivers its three add-ons (checked before single product names):
+- The Complete Trace Kit: The Fifteen Minutes After, When She Stops Reaching, The 45-Minute Connection Ritual
+- The Complete When She Stops Reaching Kit: The Full Stop, The Trace, 31 Touch Points (app access)
+- The Complete 31 Touch Points Kit (also "The Complete Touch Points Kit"): The Trace, 31 Days Closer, The 45-Minute Connection Ritual
+Before the fix: the Trace kit matched nothing, and the other two delivered only the front product. Dry-run tested locally 13 Dec (test:true, 5 cases, all correct). Not deployed until Juliette's yes (batched push rule).

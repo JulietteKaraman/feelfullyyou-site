@@ -49,9 +49,23 @@ async function ownsTouchPoints(email, apiKey) {
   return false;
 }
 
-function findProduct(name) {
+// 13 Dec 2026: Miles's Version B checkouts sell each funnel's three add-ons as one
+// "Complete ... Kit". A kit name must be checked BEFORE single products: otherwise
+// "The Complete When She Stops Reaching Kit" would only deliver When She Stops Reaching,
+// and "The Complete Trace Kit" would match nothing at all.
+const KITS = [
+  { label: 'The Complete Trace Kit', match: ['complete trace kit'], gives: ['The Fifteen Minutes After', 'When She Stops Reaching', 'The 45-Minute Connection Ritual'] },
+  { label: 'The Complete When She Stops Reaching Kit', match: ['complete when she stops reaching kit'], gives: ['The Full Stop', 'The Trace', '31 Touch Points'] },
+  { label: 'The Complete 31 Touch Points Kit', match: ['complete 31 touch points kit', 'complete touch points kit'], gives: ['The Trace', '31 Days Closer', 'The 45-Minute Connection Ritual'] },
+];
+
+// Returns every product a line item stands for: one for a single product, three for a kit.
+function findProducts(name) {
   const n = norm(name);
-  return PRODUCTS.find((p) => p.match.some((m) => n.includes(m)));
+  const kit = KITS.find((k) => k.match.some((m) => n.includes(m)));
+  if (kit) return kit.gives.map((label) => PRODUCTS.find((p) => p.label === label));
+  const p = PRODUCTS.find((x) => x.match.some((m) => n.includes(m)));
+  return p ? [p] : [];
 }
 
 function readEmail(b) {
@@ -119,8 +133,9 @@ exports.handler = async function (event) {
   const known = [];
   const unknown = [];
   for (const n of names) {
-    const p = findProduct(n);
-    if (p) { if (!known.includes(p)) known.push(p); } else unknown.push(n);
+    const found = findProducts(n);
+    if (!found.length) { unknown.push(n); continue; }
+    for (const p of found) if (!known.includes(p)) known.push(p);
   }
   const boughtTouchPoints = known.some((p) => p.tagId === TOUCH_POINTS_TAG_ID);
   const plan = {
