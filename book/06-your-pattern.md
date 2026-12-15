@@ -12,7 +12,7 @@ Three sentences. One of them will make you wince.
 
 *You want depth and real connection.*
 
-If you took The Touch Reset Quiz, your Pattern is in your email. If you did not, read the next few pages and see which one gets you.
+If you took The Touch Reset Quiz, your Pattern is in your email. If you did not, you can take it at feelfullyyou.com/touch-reset-quiz, or read the next few pages and see which one gets you.
 
 ## Pattern is how you protect
 

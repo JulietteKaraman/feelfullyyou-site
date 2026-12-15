@@ -8,7 +8,7 @@ You now know where your Touch went, how you are wired, and what to do about it. 
 
 It asks for a few minutes a day. That is the whole plan.
 
-This is step three of The Touch Reset. Step one you have done: you found your pattern. The first two weeks build safety. The last two let it land. By day 31 you will have a map of your own.
+This is step three of The Touch Reset. Step one is finding your pattern, and by now you have a good idea of yours. If you want it confirmed, the quiz is at feelfullyyou.com/touch-reset-quiz. The first two weeks build safety. The last two let it land. By day 31 you will have a map of your own.
 
 Remember the bike, and the gym. You do not start with the five-hour session. You start small, and you collect wins.
 
