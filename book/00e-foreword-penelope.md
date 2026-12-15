@@ -12,15 +12,15 @@ Her transparency and authenticity permeate Where Did the Touch Go. Drawing on he
 
 What distinguishes this book is the way Juliette weaves her deeply vulnerable personal experiences and intuitive knowing with scientific grounding.
 
-**As a psychologist who has studied the nervous system and healing for 40 years, I trust this work.** And, I have lived it. I am a doer, a woman warrior who pushes through. Following two major orthopedic surgeries just six months apart, I had no choice but to slow down and listen to my body. It was a challenge, but essential to my healing. Juliette's work helped me understand why my nervous system had shut down and offered me a way to pace my pain and recovery. I learned to honor my yes’s and my no’s.
+*As a psychologist who has studied the nervous system and healing for 40 years, I trust this work.*
+
+And, I have lived it. I am a doer, a woman warrior who pushes through. Following two major orthopedic surgeries just six months apart, I had no choice but to slow down and listen to my body. It was a challenge, but essential to my healing. Juliette's work helped me understand why my nervous system had shut down and offered me a way to pace my pain and recovery. I learned to honor my yes’s and my no’s.
 
 Juliette has reminded me that listening to the body is not a passive act, but an entirely different kind of intelligence. She has helped me understand that slowing down is not giving up, that honoring my limits is not a weakness, and that healing asks for a different kind of courage than simply pushing through. I continue to learn from her that gentleness is not the opposite of strength; it is its own profound expression.
 
 I have treasured our collaboration and friendship, and continue to learn from her courage.
 
-This book is an invitation to come home to the body, to trust its wisdom, and to rediscover what becomes possible when we truly listen. It is a gift to anyone seeking a deeper relationship with themselves and with intimacy.
-
-*Perhaps one of life's enduring lessons is that we never finish learning to listen to the wisdom of our bodies.*
+This book is an invitation to come home to the body, to trust its wisdom, and to rediscover what becomes possible when we truly listen. It is a gift to anyone seeking a deeper relationship with themselves and with intimacy. Perhaps one of life's enduring lessons is that we never finish learning to listen to the wisdom of our bodies.
 
 Thank you, Juliette!
 
