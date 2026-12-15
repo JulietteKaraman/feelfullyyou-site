@@ -11,6 +11,7 @@ HERE = os.path.abspath('.')
 CH = [
  ('00c-foreword.md', '', 'Foreword', 'opA', 'Read this. It is going to crack the code to what has been keeping you locked up.'),
  ('00d-foreword-naomi.md', '', 'Foreword from Naomi Cambridge', 'opA', 'This is not another book that tells you to do more.'),
+ ('00e-foreword-penelope.md', '', 'Foreword from Dr. Penelope Neckowitz', 'opA', 'This book is an invitation to come home to the body, to trust its wisdom.'),
  ('00-before-you-start.md', '', 'Before you start', 'op0', 'Are you being touched, or are you feeling it?'),
  ('01-yesterday.md', '1', 'Yesterday', 'op1', 'Then notice which of them you felt.'),
  ('02-the-brace.md', '2', 'The Brace', 'op2', 'There is no tiger in the room.'),
@@ -468,6 +469,8 @@ def build():
             body = re.sub(r'<p(?: class="[a-z]+")?>What a scrumptious adventure awaits you!</p>', '<p class="fwend">What a scrumptious adventure awaits you!</p>', body)
         if f.startswith('00d-'):
             body = re.sub(r'<p><em>What awaits', '<p class="whisper"><em>What awaits', body)
+        if f.startswith('00e-'):
+            body = re.sub(r'<p><em>Perhaps one of life', '<p class="whisper"><em>Perhaps one of life', body)
         num = f'<div class="chnum">{n}</div>' if n else '<div class="chnum small">&#10022;</div>'
         opener = f'''<section class="opener" id="{cid}" data-title="{esc(title)}">
           <img class="opimg" src="img/{op}.jpg">
