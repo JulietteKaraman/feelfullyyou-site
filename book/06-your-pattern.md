@@ -14,6 +14,8 @@ Three sentences. One of them will make you wince.
 
 If you took The Touch Reset Quiz, your Pattern is in your email. If you did not, you can take it at feelfullyyou.com/touch-reset-quiz, or read the next few pages and see which one gets you.
 
+<div class="qr"><a href="https://feelfullyyou.com/touch-reset-quiz"><img src="img/quiz-qr.png"></a><p>Scan to take The Touch Reset Quiz, or go to <a href="https://feelfullyyou.com/touch-reset-quiz">feelfullyyou.com/touch-reset-quiz</a></p></div>
+
 ## Pattern is how you protect
 
 When a body does not feel safe, it spends its attention outside itself. On the room. On everyone else. On what is going on out there.

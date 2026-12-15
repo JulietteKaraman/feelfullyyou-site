@@ -252,3 +252,5 @@ html { font-size:14.2pt !important; line-height:1.64 !important; }
 .toc li{margin:.055in 0;font-size:12pt}.toc h2.tochead{margin:0 0 .25in}
 
 .tbmark{height:.9em;width:.9em;vertical-align:-.1em;margin-right:.18em}
+.qr{margin:.2in 0 .3in;text-align:center;page-break-inside:avoid}.qr img{width:1.25in;height:1.25in}.qr p{font-size:11pt;font-style:italic;color:#A88538;margin:.06in 0 0 !important;text-align:center}
+.qr a{color:#A88538;text-decoration:none}.qr p a{border-bottom:.5pt solid #A88538}

@@ -36,6 +36,8 @@ Touch already works, at least some of the time. What you notice is a ceiling. Yo
 
 If you have taken The Touch Reset Quiz, you already have your answer. It is in your inbox. If you have not, you can take the quiz at feelfullyyou.com/touch-reset-quiz, or read on and see which one gets you.
 
+<div class="qr"><a href="https://feelfullyyou.com/touch-reset-quiz"><img src="img/quiz-qr.png"></a><p>Scan to take The Touch Reset Quiz, or go to <a href="https://feelfullyyou.com/touch-reset-quiz">feelfullyyou.com/touch-reset-quiz</a></p></div>
+
 If two of these sound like you, start with the earlier one. The earliest place you get stuck is usually where the rest begins.
 
 Read your chapter first. Then read the others in any order you like. Each one will show you something about yourself, and about the people you love.
