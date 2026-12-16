@@ -394,9 +394,84 @@ footer{padding:36px 20px calc(36px + env(safe-area-inset-bottom,0px));text-align
 </ul>
 <p class="start">The first module goes live on Monday 18 January 2027, and our first call is on Sunday 24 January. Twelve places.</p>
 <h2>The price</h2>
-<p class="price">The first 3 places: £1,497 in full, or 3 monthly payments of £555.</p>
-<p class="start">After that, the price goes up as places fill. Places 4 to 6 are £1,997 (or 3 x £740), places 7 to 9 are £2,497 (or 3 x £925), and the last three are £2,997 (or 3 x £1,111).</p>
-<div class="ctas"><a class="btn" href="https://buy.stripe.com/8x25kCbCjgty3Pv5aJ0co2D">Pay £1,497 in full</a><a class="btn ghost" href="https://buy.stripe.com/7sY4gyfSz1yE99PeLj0co2E">Pay in 3 × £555</a></div>
+<p class="tk-intro">The price goes up as places fill. The first women to say yes pay the least.</p>
+<div class="tk-count" aria-label="Places left"><span class="tk-dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="tk-left"><b>12</b> of 12 places left</span></div>
+<div class="tickets" id="tickets" data-sold="0">
+  <div class="tk is-open" data-from="1" data-to="3" data-full="https://buy.stripe.com/8x25kCbCjgty3Pv5aJ0co2D" data-plan="https://buy.stripe.com/7sY4gyfSz1yE99PeLj0co2E" data-amount="1,497" data-monthly="555">
+    <span class="tk-places">Places 1 to 3</span><span class="tk-state">3 of 3 left</span>
+    <p class="tk-price">£1,497</p><p class="tk-plan">or 3 x £555</p>
+    <span class="tk-stamp" aria-hidden="true">Claimed</span>
+  </div>
+  <div class="tk is-next" data-from="4" data-to="6" data-amount="1,997" data-monthly="740">
+    <span class="tk-places">Places 4 to 6</span><span class="tk-state">Opens next</span>
+    <p class="tk-price">£1,997</p><p class="tk-plan">or 3 x £740</p>
+    <span class="tk-stamp" aria-hidden="true">Claimed</span>
+  </div>
+  <div class="tk is-locked" data-from="7" data-to="9" data-amount="2,497" data-monthly="925">
+    <span class="tk-places">Places 7 to 9</span><span class="tk-state">Locked</span>
+    <p class="tk-price">£2,497</p><p class="tk-plan">or 3 x £925</p>
+    <span class="tk-stamp" aria-hidden="true">Claimed</span>
+  </div>
+  <div class="tk is-locked" data-from="10" data-to="12" data-amount="2,997" data-monthly="1,111">
+    <span class="tk-places">Places 10 to 12</span><span class="tk-state">Locked</span>
+    <p class="tk-price">£2,997</p><p class="tk-plan">or 3 x £1,111</p>
+    <span class="tk-stamp" aria-hidden="true">Claimed</span>
+  </div>
+</div>
+<p class="tk-now" id="tk-now">Claim one of the first 3 places at £1,497.</p>
+<div class="ctas" id="tk-ctas"><a class="btn" id="tk-full" href="https://buy.stripe.com/8x25kCbCjgty3Pv5aJ0co2D">Pay £1,497 in full</a><a class="btn ghost" id="tk-plan" href="https://buy.stripe.com/7sY4gyfSz1yE99PeLj0co2E">Pay in 3 × £555</a></div>
+<style>
+.tk-intro{margin-top:14px;color:var(--soft)}
+.tk-count{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin:26px 0 22px;font-size:15px;letter-spacing:.06em;color:var(--soft)}
+.tk-count b{color:var(--gold);font-family:var(--display);font-size:20px}
+.tk-dots{display:flex;gap:6px}
+.tk-dots i{width:14px;height:14px;border-radius:50%;border:1.5px solid var(--gold);display:block}
+.tk-dots i.gone{background:var(--copper);border-color:var(--copper)}
+.tickets{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.tk{position:relative;overflow:hidden;border:1px solid var(--line);border-radius:4px;padding:20px 18px 22px;background:var(--night-2);display:flex;flex-direction:column;gap:6px;transition:transform .3s}
+.tk-places{font-size:13px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--soft)}
+.tk-state{align-self:flex-start;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;padding:4px 10px;border-radius:99px;border:1px solid var(--line);color:var(--soft)}
+.tk-price{font-family:var(--display);font-weight:600;font-size:clamp(1.8rem,3vw,2.3rem);line-height:1.1;color:var(--ink);margin-top:10px}
+.tk-plan{font-size:15px;color:var(--soft);margin-top:0}
+.tk-stamp{display:none;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%) rotate(-14deg);font-family:var(--display);font-weight:700;font-size:20px;letter-spacing:.16em;text-transform:uppercase;color:var(--copper);border:3px solid var(--copper);padding:6px 16px;border-radius:4px;background:rgba(13,12,11,.75)}
+.tk.is-open{border:2px solid var(--gold);background:linear-gradient(160deg,var(--green-2),var(--night-2));transform:translateY(-6px);box-shadow:0 14px 34px rgba(0,0,0,.45)}
+.tk.is-open .tk-state{background:var(--gold);color:var(--night);border-color:var(--gold)}
+.tk.is-open .tk-price{color:var(--gold)}
+.tk.is-next .tk-state{color:var(--gold);border-color:var(--gold)}
+.tk.is-locked{opacity:.55}
+.tk.is-claimed .tk-price,.tk.is-claimed .tk-plan{text-decoration:line-through;opacity:.45}
+.tk.is-claimed .tk-stamp{display:block}
+.tk.is-claimed .tk-state{display:none}
+.tk-now{margin:26px 0 4px;font-family:var(--display);font-weight:600;color:var(--ink)}
+@media(max-width:900px){.tickets{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:480px){.tickets{grid-template-columns:1fr}.tk.is-open{transform:none}}
+@media(prefers-reduced-motion:reduce){.tk{transition:none}}
+</style>
+<script>
+(function(){
+  /* To update: change data-sold on #tickets to the number of places sold (0 to 12). */
+  var box=document.getElementById('tickets'); if(!box) return;
+  var sold=Math.max(0,Math.min(12,parseInt(box.getAttribute('data-sold'),10)||0));
+  var cards=[].slice.call(box.querySelectorAll('.tk')), open=null;
+  cards.forEach(function(c){
+    var from=+c.dataset.from, to=+c.dataset.to, st=c.querySelector('.tk-state');
+    c.classList.remove('is-open','is-next','is-locked','is-claimed');
+    if(sold>=to){c.classList.add('is-claimed');}
+    else if(!open){open=c;c.classList.add('is-open');var left=to-Math.max(sold,from-1);st.textContent=left+' of 3 left';}
+    else if(open && !box.querySelector('.is-next')){c.classList.add('is-next');st.textContent='Opens next';}
+    else{c.classList.add('is-locked');st.textContent='Locked';}
+  });
+  var dots=box.parentNode.querySelectorAll('.tk-dots i');
+  for(var i=0;i<dots.length;i++){ if(i<sold) dots[i].classList.add('gone'); }
+  var leftEl=box.parentNode.querySelector('.tk-left b'); if(leftEl) leftEl.textContent=12-sold;
+  var now=document.getElementById('tk-now'), full=document.getElementById('tk-full'), plan=document.getElementById('tk-plan');
+  if(!open){ now.textContent='All 12 places are taken. Ask me about the next group.'; document.getElementById('tk-ctas').innerHTML='<a class="btn" href="https://www.instagram.com/juliettekaraman/">DM me on Instagram</a>'; return; }
+  var amt=open.dataset.amount, mo=open.dataset.monthly, places=open.querySelector('.tk-places').textContent.toLowerCase();
+  now.textContent='Claim one of '+places+' at £'+amt+'.';
+  if(open.dataset.full){ full.href=open.dataset.full; plan.href=open.dataset.plan; full.textContent='Pay £'+amt+' in full'; plan.textContent='Pay in 3 × £'+mo; }
+  else { document.getElementById('tk-ctas').innerHTML='<a class="btn" href="https://www.instagram.com/juliettekaraman/">DM me to claim your place</a>'; }
+})();
+</script>
 <div class="vip"><p><b>Want a Half Day VIP with me too?</b><br>3 hours together, online. The first three women to add it pay £1,000 (normally £1,500). Add it when you pay in full, or straight after joining.</p></div>
 <p class="note">Questions first? Email me at <a href="mailto:support@feelfullyyou.com">support@feelfullyyou.com</a>, or DM me on Instagram, <a href="https://www.instagram.com/juliettekaraman/">@juliettekaraman</a>.</p>
 </div></section>
