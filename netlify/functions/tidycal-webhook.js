@@ -1,139 +1,119 @@
-// TidyCal → Kit webhook handler
-// Fires when someone books a call → tags them in Kit → reminder sequence starts
+// TidyCal → Kit webhook handler (rewritten 16 Dec 2026 for TidyCal's signed webhooks)
 //
-// ENV VARS NEEDED (Netlify → Site Settings → Environment Variables):
-//   KIT_API_KEY — Kit v4 API key (same one subscribe.js uses)
+// When someone books (and pays for) a mapped TidyCal booking type, the booker is
+// added to Kit and tagged. No Kit sequence is started: TidyCal itself sends the
+// confirmation and reminder emails. Unmapped booking types are ignored, so a
+// podcast guest or a free call never lands on the email list by accident.
 //
-// HOW TO SET UP IN TIDYCAL:
-//   TidyCal → Settings → Webhooks → Add webhook
-//   URL: https://feelfullyyou.com/.netlify/functions/tidycal-webhook
-//   Events: booking.created
+// ENV VARS (Netlify → Site configuration → Environment variables):
+//   KIT_API_KEY             Kit v4 API key (same one subscribe.js uses)
+//   TIDYCAL_WEBHOOK_SECRET  the whsec_... secret TidyCal shows ONCE when the webhook is created
+//
+// TIDYCAL SETUP (Settings → Integrations → Automations & API → Webhooks → Add webhook):
+//   URL:   https://feelfullyyou.com/.netlify/functions/tidycal-webhook
+//   Scope: Back in Touch couples call   Events: booking.created
+//
+// Docs: https://tidycal.com/developer/docs (Webhooks). Signature header:
+//   TidyCal-Signature: t=<unix>,v1=<hex HMAC-SHA256 of `${t}.${rawBody}` keyed with the full whsec_ secret>
+
+const crypto = require('crypto');
 
 const KIT_V4 = 'https://api.kit.com/v4';
+const BUYER_TAG_ID = 21472382; // "Buyer", applied to every paid booking (same as stripe-webhook.js)
 
-// ─── BOOKING TYPE MAP ─────────────────────────────────────────────────────────
-// Map TidyCal booking_type name → Kit tag ID + sequence ID
-// The "name" here must match exactly what your TidyCal booking type is called.
+// Keyed by TidyCal booking type url_slug (stable even if the title changes).
 const BOOKING_MAP = {
-  // Pattern Session (booked after £597 Stripe payment)
-  'The Pattern Session': {
-    tagId: 20896797,      // "pattern-session-buyer"
-    sequenceId: null,
-    label: 'Pattern Session booked'
+  'back-in-touch-call': {
+    label: 'Back in Touch booked',
+    tagIds: [27457165, BUYER_TAG_ID], // "Bought: Back in Touch", "Buyer"
   },
-  // In Touch Taster Audit (15-min free call)
-  'In Touch Taster Audit': {
-    tagId: null,          // add an "audit-booked" tag if you want — or leave null
-    sequenceId: 2812532,  // Newsletter Intro for now — replace with a call-prep sequence
-    label: 'AUDIT call booked'
-  },
-  // Intensive consult / discovery call
-  'Intensive Consult': {
-    tagId: 20794261,      // "6 week intensive"
-    sequenceId: 2812532,
-    label: 'Intensive consult booked'
-  },
-  // VIP Day
-  'VIP Day': {
-    tagId: 20794294,      // "at/dt vip day"
-    sequenceId: 2812532,
-    label: 'VIP Day booked'
-  },
-  // The Beginning (couples)
-  'The Beginning': {
-    tagId: 20794243,      // "beginning 1"
-    sequenceId: 2812532,
-    label: 'The Beginning booked'
-  }
 };
 
-async function addToKit(email, firstName, tagId, sequenceId, apiKey) {
-  const headers = {
-    'X-Kit-Api-Key': apiKey,
-    'Content-Type': 'application/json',
-    'Accept': 'application/json'
-  };
+function verifySignature(rawBody, header, secret) {
+  if (!header || !secret) return false;
+  const parts = Object.fromEntries(
+    header.split(',').map((p) => p.trim().split('=')).filter((kv) => kv.length === 2)
+  );
+  const t = parts.t;
+  const v1 = parts.v1;
+  if (!/^\d+$/.test(t || '') || !/^[0-9a-f]+$/i.test(v1 || '')) return false;
+  if (Math.abs(Date.now() / 1000 - Number(t)) > 300) return false; // replay window
+  const expected = crypto.createHmac('sha256', secret).update(`${t}.${rawBody}`).digest('hex');
+  const a = Buffer.from(expected, 'hex');
+  const b = Buffer.from(v1, 'hex');
+  return a.length === b.length && crypto.timingSafeEqual(a, b);
+}
 
-  // Ensure subscriber exists
-  await fetch(`${KIT_V4}/subscribers`, {
+async function kit(path, body, apiKey) {
+  const res = await fetch(`${KIT_V4}${path}`, {
     method: 'POST',
-    headers,
-    body: JSON.stringify({ email_address: email, first_name: firstName || '' })
+    headers: { 'X-Kit-Api-Key': apiKey, 'Content-Type': 'application/json', Accept: 'application/json' },
+    body: JSON.stringify(body),
   });
-
-  if (tagId) {
-    await fetch(`${KIT_V4}/tags/${tagId}/subscribers`, {
-      method: 'POST',
-      headers,
-      body: JSON.stringify({ email_address: email })
-    });
-  }
-
-  if (sequenceId) {
-    await fetch(`${KIT_V4}/sequences/${sequenceId}/subscribers`, {
-      method: 'POST',
-      headers,
-      body: JSON.stringify({ email_address: email })
-    });
+  if (!res.ok) {
+    const text = await res.text().catch(() => '');
+    throw new Error(`Kit ${path} ${res.status} ${text.slice(0, 200)}`);
   }
 }
 
-exports.handler = async function(event) {
-  if (event.httpMethod !== 'POST') {
-    return { statusCode: 405, body: 'Method Not Allowed' };
-  }
+exports.handler = async function (event) {
+  if (event.httpMethod !== 'POST') return { statusCode: 405, body: 'Method Not Allowed' };
 
-  // ─── Shared-secret gate (TidyCal has no signed webhooks) ─────────────────────
-  // FAIL-SAFE: only enforced once TIDYCAL_TOKEN is set in Netlify env. Until then
-  // this endpoint stays open (so bookings never silently break), but it logs a
-  // warning. TO SECURE: set TIDYCAL_TOKEN in Netlify → Site Settings → Environment
-  // Variables, then set the TidyCal webhook URL to end with ?token=<that value>.
-  const requiredToken = process.env.TIDYCAL_TOKEN;
-  if (requiredToken) {
-    const given = (event.queryStringParameters && event.queryStringParameters.token) || '';
-    if (given !== requiredToken) {
-      console.error('TidyCal webhook: missing/invalid token — rejected');
-      return { statusCode: 401, body: 'Invalid token' };
-    }
-  } else {
-    console.warn('TIDYCAL_TOKEN not set — webhook is UNAUTHENTICATED. Set it in Netlify to secure this endpoint.');
-  }
-
-  const apiSecret = process.env.KIT_API_KEY || process.env.KIT_API_SECRET;
-  if (!apiSecret) {
-    console.error('KIT_API_KEY env var not set');
+  const secret = process.env.TIDYCAL_WEBHOOK_SECRET;
+  const apiKey = process.env.KIT_API_KEY || process.env.KIT_API_SECRET;
+  if (!secret || !apiKey) {
+    console.error('tidycal-webhook: TIDYCAL_WEBHOOK_SECRET or KIT_API_KEY not set');
     return { statusCode: 500, body: 'Server not configured' };
+  }
+
+  const rawBody = event.isBase64Encoded ? Buffer.from(event.body || '', 'base64').toString('utf8') : event.body || '';
+  const headers = Object.fromEntries(Object.entries(event.headers || {}).map(([k, v]) => [k.toLowerCase(), v]));
+  if (!verifySignature(rawBody, headers['tidycal-signature'], secret)) {
+    console.error('tidycal-webhook: bad or missing signature, rejected');
+    return { statusCode: 401, body: 'Invalid signature' };
   }
 
   let payload;
   try {
-    payload = JSON.parse(event.body);
+    payload = JSON.parse(rawBody);
   } catch {
     return { statusCode: 400, body: 'Invalid JSON' };
   }
 
-  // TidyCal webhook payload shape: { booking: { contact: { email, name }, booking_type: { name } } }
-  const booking = payload?.booking || payload;
-  const email = booking?.contact?.email || booking?.email || '';
-  const fullName = booking?.contact?.name || booking?.name || '';
-  const firstName = fullName.split(' ')[0];
-  const bookingTypeName = booking?.booking_type?.name || booking?.booking_type || '';
+  if (payload.type === 'webhook.test') {
+    console.log('tidycal-webhook: test event received and verified');
+    return { statusCode: 200, body: JSON.stringify({ ok: true, test: true }) };
+  }
+  if (payload.type !== 'booking.created') {
+    return { statusCode: 200, body: JSON.stringify({ ok: true, ignored: payload.type }) };
+  }
 
+  const data = payload.data || {};
+  const slug = data.booking_type?.url_slug || '';
+  const mapping = BOOKING_MAP[slug];
+  if (!mapping) {
+    console.log(`tidycal-webhook: booking type "${slug}" not mapped, ignored`);
+    return { statusCode: 200, body: JSON.stringify({ ok: true, ignored: slug }) };
+  }
+
+  const email = (data.contact?.email || '').trim();
+  const firstName = (data.contact?.name || '').trim().split(/\s+/)[0] || '';
   if (!email) {
-    console.error('No email in TidyCal webhook:', JSON.stringify(payload).slice(0, 300));
-    return { statusCode: 200, body: 'No email found — skipped' };
+    console.error('tidycal-webhook: booking with no contact email, skipped');
+    return { statusCode: 200, body: 'No email, skipped' };
   }
 
-  const mapping = BOOKING_MAP[bookingTypeName];
-
-  if (mapping) {
-    console.log(`${mapping.label} — adding ${email} to Kit`);
-    await addToKit(email, firstName, mapping.tagId, mapping.sequenceId, apiSecret);
-    return { statusCode: 200, body: JSON.stringify({ ok: true, booking: mapping.label }) };
+  try {
+    await kit('/subscribers', { email_address: email, first_name: firstName }, apiKey);
+    for (const tagId of mapping.tagIds) {
+      await kit(`/tags/${tagId}/subscribers`, { email_address: email }, apiKey);
+    }
+  } catch (err) {
+    // 500 makes TidyCal retry later; tagging the same person twice is harmless.
+    console.error(`tidycal-webhook: ${mapping.label}, Kit failed: ${err.message}`);
+    return { statusCode: 500, body: 'Kit error, will retry' };
   }
 
-  // Fallback: unknown booking type — still capture them
-  console.log(`Unknown booking type "${bookingTypeName}" for ${email} — adding to Kit with no tag`);
-  await addToKit(email, firstName, null, 2812532, apiSecret);
-  return { statusCode: 200, body: JSON.stringify({ ok: true, note: `unknown booking type: ${bookingTypeName}` }) };
+  console.log(`tidycal-webhook: ${mapping.label}, booker added and tagged in Kit (event ${payload.id})`);
+  return { statusCode: 200, body: JSON.stringify({ ok: true, booking: mapping.label }) };
 };
