@@ -2,332 +2,132 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>The Touch Reset Quiz · Where Did The Touch Go? | Juliette Karaman</title>
-<meta name="description" content="Being touched is not the same as feeling it. Five minutes, and you find out where the touch actually went, and what has been holding it there.">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>The Touch Reset Quiz · Where Did the Touch Go? | Juliette Karaman</title>
+<meta name="description" content="Being touched isn't the same as feeling touch. Eleven quick taps, and you find out where the touch went, and what your body is doing with it.">
 <link rel="canonical" href="https://feelfullyyou.com/touch-reset-quiz">
-<meta property="og:title" content="Where Did The Touch Go? · The Touch Reset Quiz">
-<meta property="og:description" content="Being touched is not the same as feeling it. Five minutes, and you find out where the touch actually went, and what has been holding it there.">
+<meta property="og:title" content="The Touch Reset Quiz · Where Did the Touch Go?">
+<meta property="og:description" content="Are you being touched, or are you feeling it? Eleven quick taps, one honest answer.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://feelfullyyou.com/touch-reset-quiz">
 <meta property="og:image" content="https://feelfullyyou.com/touch-reset-quiz-embrace-og.jpg">
 <meta property="og:site_name" content="Feel Fully You">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Where Did The Touch Go? · The Touch Reset Quiz">
-<meta name="twitter:description" content="Being touched is not the same as feeling it. Five minutes, and you find out where the touch actually went, and what has been holding it there.">
+<meta name="twitter:title" content="The Touch Reset Quiz · Where Did the Touch Go?">
+<meta name="twitter:description" content="Are you being touched, or are you feeling it? Eleven quick taps, one honest answer.">
 <meta name="twitter:image" content="https://feelfullyyou.com/touch-reset-quiz-embrace-og.jpg">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Inter:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --cream:#fefcfa;--paper:#fdfbf8;--ink:#1c1714;--brown:#5d4a33;
-    --gold:#a88538;--gold-deep:#99680c;--gold-soft:#b4a074;--gold-pale:#ddc98e;
-    --teal:#0d3535;--teal-deep:#061a1a;--line-dark:#1d3a39;--blue:#c8d8dc;
-    --sand:#f2ead9;--cream-2:#f6f4f1;--line:#e3dccf;
-    --display:'Poppins',system-ui,sans-serif;--body:'Inter',system-ui,sans-serif;
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
-  body{background:var(--teal-deep);color:var(--cream);font-family:var(--body);font-size:1.0625rem;line-height:1.62;-webkit-font-smoothing:antialiased;overflow-x:hidden;min-height:100vh;display:flex;flex-direction:column}
-  a{color:inherit}
-  ::selection{background:var(--gold);color:#fff}
+html,body{margin:0;background:#070707}
+#dq{position:fixed;inset:0;z-index:50;background:#070707;color:#F6EFE0;font-family:Poppins,system-ui,sans-serif;overflow:hidden;-webkit-user-select:none;user-select:none}
+#dq.gone{display:none}
+#dq .ph{position:absolute;inset:-4%;background-position:center;background-size:cover;background-repeat:no-repeat;opacity:0;
+  filter:brightness(calc(var(--b,.4) + .32)) contrast(1.04) grayscale(var(--gr,.85)) sepia(var(--sep,0));transform:scale(var(--z,1.04));
+  transition:opacity 1s ease,filter .25s ease,transform 1.2s cubic-bezier(.2,.8,.2,1)}
+#dq .ph.on{opacity:1}
+#dq .veil{position:absolute;inset:0;pointer-events:none;background:radial-gradient(120% 60% at 50% 110%,rgba(7,7,7,.82) 25%,rgba(7,7,7,0) 68%),linear-gradient(180deg,rgba(7,7,7,.55) 0%,rgba(7,7,7,0) 24%)}
+#dq .veil.deep{background:rgba(7,7,7,.42)}
+#dq .glow{position:absolute;left:50%;bottom:-30vh;width:120vw;height:70vh;transform:translateX(-50%);border-radius:50%;pointer-events:none;background:radial-gradient(closest-side,rgba(194,154,78,var(--g,0)),rgba(194,154,78,0))}
+#dq .top{position:absolute;top:0;left:0;right:0;padding:calc(22px + env(safe-area-inset-top)) 22px 0;display:flex;justify-content:space-between;align-items:center;z-index:3}
+#dq .brand{font-weight:500;letter-spacing:.32em;font-size:.66rem;text-transform:uppercase;color:#DDC98E}
+#dq .step{font-weight:400;letter-spacing:.2em;font-size:.7rem;color:rgba(246,239,224,.9)}
+#dq .bars{position:absolute;top:calc(56px + env(safe-area-inset-top));left:22px;right:22px;display:flex;gap:5px;z-index:3}
+#dq .bars i{flex:1;height:1px;background:rgba(221,201,142,.22);transition:background .4s}
+#dq .bars i.on{background:#DDC98E}
+#dq .snd{position:absolute;right:22px;top:calc(72px + env(safe-area-inset-top));z-index:3;background:none;border:0;color:rgba(246,239,224,.85);font:400 .6rem Poppins;letter-spacing:.24em;text-transform:uppercase;cursor:pointer;padding:6px 0}
+#dq .screen{position:absolute;inset:0;z-index:2;display:none}
+#dq .screen.on{display:block;animation:dqin .8s cubic-bezier(.2,.8,.2,1) both}
+@keyframes dqin{from{opacity:0}to{opacity:1}}
+#dq .k{font-weight:500;letter-spacing:.34em;font-size:.72rem;text-transform:uppercase;color:#DDC98E}
+#dq h1,#dq h2{font-weight:500;letter-spacing:-.01em;margin:0;text-shadow:0 2px 18px rgba(7,7,7,.55)}
+#dq h1{font-size:clamp(1.7rem,7vw,2.6rem);line-height:1.18;margin-top:14px}
+#dq h1 em,#dq h2 em{font-style:italic;color:#DDC98E}
+#dq .prompt{position:absolute;left:0;right:0;top:calc(110px + env(safe-area-inset-top));text-align:center;padding:0 26px}
+#dq .dial{position:absolute;left:0;right:0;bottom:calc(22px + env(safe-area-inset-bottom));display:flex;flex-direction:column;align-items:center;touch-action:none;cursor:grab}
+#dq .dial svg{width:min(88vw,380px);height:auto;overflow:visible}
+#dq .word{margin-top:-58px;font-weight:500;font-size:1.65rem;font-style:italic;min-height:2.4rem;transition:color .2s,transform .2s}
+#dq .word.hot{color:#EEDE80;transform:scale(1.06)}
+#dq .hint{margin-top:10px;font-weight:400;letter-spacing:.24em;font-size:.66rem;text-transform:uppercase;color:rgba(246,239,224,.85);transition:opacity .4s}
+#dq .btn-g{background:none;border:1px solid #DDC98E;color:#DDC98E;border-radius:99px;padding:12px 32px;font:600 .8rem Poppins,sans-serif;letter-spacing:.3em;text-transform:uppercase;cursor:pointer;transition:opacity .5s,background .25s,color .25s}
+#dq .btn-g:hover,#dq .btn-g.fill{background:#DDC98E;color:#070707}
+#dq .next{margin-top:16px;opacity:0;pointer-events:none}
+#dq .next.show{opacity:1;pointer-events:auto}
+#dq .center{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);text-align:center;padding:0 28px}
+#dq #sTap .center,#dq #sGate .center{top:calc(96px + env(safe-area-inset-top));bottom:calc(16px + env(safe-area-inset-bottom));transform:none;display:flex;flex-direction:column;overflow-y:auto;scrollbar-width:none}
+#dq #sTap .center::-webkit-scrollbar{display:none}
+#dq #sTap .center>:first-child,#dq #sGate .center>:first-child{margin-top:auto}
+#dq #sTap .center>:last-child,#dq #sGate .center>:last-child{margin-bottom:auto}
+#dq .center p.sub{font-weight:400;font-size:1.02rem;color:rgba(246,239,224,.95);margin:16px auto 0;max-width:32ch;line-height:1.6;text-shadow:0 1px 12px rgba(7,7,7,.6)}
+#dq .taps{display:flex;flex-direction:column;gap:10px;max-width:380px;margin:26px auto 0;width:100%}
+#dq .tap{background:rgba(7,7,7,.55);border:1px solid rgba(221,201,142,.4);color:#F6EFE0;border-radius:24px;padding:13px 20px;font:400 .95rem/1.4 Poppins,sans-serif;cursor:pointer;transition:background .25s,color .25s,transform .2s,opacity .3s;backdrop-filter:blur(4px)}
+#dq .tap:hover{border-color:#EEDE80}
+#dq .tap.pick{background:#DDC98E;color:#070707;transform:scale(1.03)}
+#dq .taps.done .tap:not(.pick){opacity:.25}
+#dq .test{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:#EEDE80;margin-top:14px}
+#dq input.mail{width:100%;max-width:360px;box-sizing:border-box;margin:22px auto 0;display:block;background:rgba(7,7,7,.55);border:1px solid rgba(221,201,142,.4);border-radius:99px;color:#F6EFE0;padding:13px 20px;font:400 1rem Poppins,sans-serif;-webkit-user-select:text;user-select:text}
+#sIntro .popcard{max-width:440px;margin:0 auto;background:#fefcfa;border-radius:22px;overflow:hidden;box-shadow:0 30px 80px -20px rgba(0,0,0,.7)}
+#sIntro .popph{height:230px;background:url('/touch-reset-quiz-bw.jpg') 50% 24%/cover no-repeat;position:relative}
+#sIntro .popph:after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:28px;background:linear-gradient(rgba(254,252,250,0),#fefcfa)}
+#sIntro .popin{padding:14px 24px 26px;position:relative}
+#sIntro .k{color:#7a6236!important;font-weight:600!important;letter-spacing:.3em}
+#sIntro h1{color:#0D3535!important;font-weight:600!important;text-shadow:none!important;font-size:2rem;line-height:1.08;margin:8px 0 6px}
+#sIntro .trq{color:#A88538;font-style:italic;margin:0 0 10px;font-size:1.05rem}
+#sIntro .gq{color:#0D3535;font-weight:600;font-size:1.12rem;line-height:1.35;margin:0 0 8px}
+#sIntro p.sub{color:#1c1714!important;text-shadow:none!important;font-size:.95rem;margin:0 0 6px}
+#sIntro .btn-g.fill{background:#0D3535!important;color:#fefcfa!important;border-color:#0D3535!important;letter-spacing:.24em;padding:14px 34px}
+#sIntro .test{color:#A88538}
 
-  .topbar{background:var(--teal);height:60px;display:flex;align-items:center;justify-content:center}
-  .topbar .brand{font-family:var(--display);font-weight:600;font-size:15px;letter-spacing:.04em;color:var(--cream);text-decoration:none}
-  .topbar .brand b{color:var(--gold-pale);font-weight:600}
+/* result */
+#res{display:none;min-height:100vh;background:#070707;color:#F6EFE0;font-family:Poppins,system-ui,sans-serif;padding:calc(28px + env(safe-area-inset-top)) max(20px,env(safe-area-inset-right)) calc(60px + env(safe-area-inset-bottom)) max(20px,env(safe-area-inset-left))}
+#res .wrap{max-width:640px;margin:0 auto}
+#res .k{font-weight:500;letter-spacing:.3em;font-size:.7rem;text-transform:uppercase;color:#DDC98E}
+#res h1{font-weight:600;font-size:clamp(1.8rem,7vw,2.6rem);line-height:1.15;margin:12px 0 4px;text-wrap:balance}
+#res .state{font-size:1rem;color:#DDC98E;font-style:italic;margin:0 0 26px}
+#res .card{border:1px solid rgba(221,201,142,.25);border-radius:18px;padding:20px 22px;margin:0 0 18px;background:rgba(246,239,224,.03)}
+#res .back p{margin:0 0 10px;line-height:1.6}
+#res .back q{color:#EEDE80;font-style:italic;quotes:"\201C" "\201D"}
+#res .book p{margin:0 0 10px;line-height:1.65;color:rgba(246,239,224,.92)}
+#res .book .src{font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;color:#DDC98E;margin-bottom:10px}
+#res .insight{font-size:1.1rem;line-height:1.5;color:#EEDE80;margin:0}
+#res .start{font-weight:600;font-size:1.05rem;margin:14px 0 0;color:#F6EFE0}
+#res .bookend{text-align:center;font-size:1.25rem;font-weight:500;margin:30px 0 30px;line-height:1.4;color:#F6EFE0}
+#res ul.mirl{list-style:none;margin:6px 0 0;padding:0}
+#res ul.mirl li{display:flex;justify-content:space-between;gap:12px;padding:9px 2px;border-bottom:1px solid rgba(221,201,142,.2);font-size:.95rem}
+#res ul.mirl li b{font-weight:500;color:rgba(254,252,250,.6);white-space:nowrap}
+#res ul.mirl li b.hot{color:#EEDE80}
+#res .road{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-top:10px}
+#res .road div{border:1px solid rgba(221,201,142,.25);border-radius:12px;padding:10px 6px;text-align:center;font-size:.72rem;line-height:1.3;color:rgba(246,239,224,.6)}
+#res .road div b{display:block;font-size:1.3rem;color:rgba(221,201,142,.7);margin-bottom:4px}
+#res .road div.here{border-color:#EEDE80;color:#F6EFE0;background:rgba(238,222,128,.08)}
+#res .road div.here b{color:#EEDE80}
+#res .roadq{font-size:.92rem;margin:12px 0 0;color:rgba(246,239,224,.85)}
+#res .cta{display:inline-block;margin-top:14px;background:#DDC98E;color:#070707;text-decoration:none;border-radius:99px;padding:13px 28px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem}
+#res .cta:focus-visible,#dq button:focus-visible{outline:2px solid #EEDE80;outline-offset:3px}
+#res .after{font-size:.9rem;line-height:1.6;color:rgba(246,239,224,.8);margin-top:16px}
+#res .after a{color:#DDC98E}
+#res .testbar{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:#EEDE80;text-align:center;margin-bottom:18px}
+#res .again{background:none;border:1px solid rgba(221,201,142,.4);color:#DDC98E;border-radius:99px;padding:10px 22px;font:500 .72rem Poppins;letter-spacing:.2em;text-transform:uppercase;cursor:pointer;margin-top:20px}
+@media (prefers-reduced-motion:reduce){#dq .screen.on{animation:none}#dq .ph{transition:none}}
+@media (min-width:900px){#dq .center{max-width:640px;margin-left:auto;margin-right:auto}}
+@media (max-width:420px){#res .road div{font-size:.62rem}}
+.tease{font-size:1.1rem;line-height:1.6;margin:14px 0 0;color:#fefcfa}.tease.small{font-size:.95rem;opacity:.8;margin-top:6px}
 
-  main{flex:1;display:flex;align-items:center;justify-content:center;padding:44px 20px}
-  .stage{position:relative;width:100%;max-width:600px;background:var(--teal);border-radius:18px;padding:46px 44px 40px;overflow:hidden;box-shadow:0 1px 0 rgba(168,133,56,.28) inset,0 30px 80px -40px rgba(0,0,0,.6)}
-  .glow{position:absolute;left:50%;bottom:-60px;transform:translateX(-50%);width:480px;height:300px;background:radial-gradient(closest-side,rgba(168,133,56,.20),rgba(168,133,56,0));pointer-events:none}
-  .card-bg{display:none;width:100%;height:clamp(180px,38vw,240px);border-radius:12px;background-size:cover;background-position:center;margin:0 0 26px;box-shadow:0 12px 30px -18px rgba(13,53,53,.45)}
-  .card-bg.on{display:block}
-  .inner{position:relative}
-
-  .eyebrow{font-family:var(--body);font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold-pale);font-weight:400}
-  h1{font-family:var(--display);font-weight:500;color:var(--cream);line-height:1.1;letter-spacing:-.01em}
-  .divider{width:40px;height:1px;background:rgba(221,201,142,.5);margin:20px auto}
-
-  #intro{text-align:center}
-  #intro h1{font-size:2.2rem;margin:14px 0 0}
-  #intro h1 .it{font-style:italic;font-weight:400;color:var(--gold-pale)}
-  #intro .sub{color:rgba(254,252,250,.82);font-weight:300;font-size:1.04rem;line-height:1.72;margin:20px auto 0;max-width:44ch}
-  #intro .meta{display:flex;gap:20px;justify-content:center;flex-wrap:wrap;margin:26px auto 0;color:rgba(221,201,142,.9);font-size:.82rem;font-weight:300}
-  #intro .meta b{color:var(--gold-pale);font-weight:500}
-  #intro .note{color:rgba(221,201,142,.85);font-style:italic;font-size:.85rem;margin-top:22px;font-weight:300}
-
-  .btn{display:inline-block;text-decoration:none;cursor:pointer;border:none;font-family:var(--display);font-weight:500;font-size:.98rem;letter-spacing:.01em;padding:14px 32px;border-radius:10px;background:var(--gold-pale);color:var(--teal);transition:transform .2s,background .2s}
-  .btn:hover{background:#e7d6a3;transform:translateY(-1px)}
-  .btn.block{width:100%;padding:15px 0;text-align:center}
-  /* 6 Dec 2026: the book is the first door after the quiz; Confessions stays as the quiet second */
-  .bookcard{display:flex;gap:26px;align-items:center;max-width:640px;margin:34px auto 0;padding:24px;border:1px solid rgba(221,201,142,.38);border-radius:16px;background:rgba(254,252,250,.04);text-align:left}
-  .bookcard img{width:130px;height:auto;border-radius:4px;box-shadow:0 18px 40px rgba(0,0,0,.45);flex:none}
-  .bookcopy .rlabel{display:block;text-align:left}
-  .bookcopy h3{font-family:var(--display);font-weight:600;font-size:1.55rem;line-height:1.15;margin:6px 0 10px;color:var(--cream,#fefcfa)}
-  .bookcopy p{margin:0 0 18px;line-height:1.55;font-size:1rem}
-  @media (max-width:560px){.bookcard{flex-direction:column;text-align:center;padding:22px 18px}.bookcard img{width:120px}.bookcopy .rlabel{text-align:center}}
-
-  .btn[disabled]{opacity:.4;pointer-events:none}
-  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(221,201,142,.45)}70%{box-shadow:0 0 0 16px rgba(221,201,142,0)}100%{box-shadow:0 0 0 0 rgba(221,201,142,0)}}
-  .btn.pulse{animation:pulse 2.4s infinite}
-
-  #audience{text-align:center;display:none}
-  #audience h1{font-size:1.7rem;margin-top:12px}
-  #audience .aud-opts{display:flex;flex-direction:column;gap:11px;margin-top:26px}
-  .aud{font-family:var(--display);font-weight:500;text-align:center;width:100%;background:rgba(254,252,250,.04);border:1px solid rgba(221,201,142,.3);border-radius:12px;padding:18px;font-size:1.05rem;color:var(--cream);cursor:pointer;box-shadow:0 1px 2px rgba(0,0,0,.2);transition:border-color .18s ease,background .18s ease,transform .16s cubic-bezier(.23,1,.32,1),box-shadow .18s ease}
-  @media (hover:hover) and (pointer:fine){.aud:hover{border-color:var(--gold-pale);background:rgba(221,201,142,.09);transform:translateY(-2px);box-shadow:0 10px 24px -10px rgba(0,0,0,.4)}}
-  .aud:active{transform:scale(.97);transition-duration:.1s}
-  .aud span{display:block;font-family:var(--body);font-weight:300;font-size:.82rem;color:rgba(254,252,250,.6);margin-top:3px}
-
-  .qrings{display:none}
-  .qrings .ring{width:32px;height:32px;font-size:.82rem;opacity:.35;transition:opacity .3s,transform .3s,background .3s,color .3s}
-  .qrings .ring.active{opacity:1;transform:scale(1.14)}
-  .proghead{display:flex;align-items:center;justify-content:center;gap:10px;margin-bottom:12px}
-  .proghead .l{width:24px;height:1px;background:rgba(221,201,142,.4)}
-  .phase{display:none;text-align:center;font-family:var(--display);font-size:1.05rem;letter-spacing:-.01em;color:var(--gold-pale);margin-bottom:4px;font-weight:700}
-  .phaseSub{display:block;text-align:center;font-size:.86rem;font-style:italic;font-weight:700;color:rgba(254,252,250,.62);margin-bottom:18px;max-width:38ch;margin-left:auto;margin-right:auto;line-height:1.4}
-  .track{height:2px;background:rgba(254,252,250,.1);border-radius:2px;overflow:hidden}
-  .track .bar{height:100%;width:0;background:var(--gold);transition:width .35s}
-
-  .qtext{font-family:var(--display);color:var(--cream);font-size:1.34rem;font-weight:500;line-height:1.34;text-align:center;margin:22px 0 24px}
-  .opts{display:flex;flex-direction:column;gap:9px}
-  .opt{font-family:var(--body);text-align:left;width:100%;background:rgba(254,252,250,.035);border:1px solid rgba(221,201,142,.26);border-radius:11px;padding:15px 18px;font-size:.96rem;color:rgba(254,252,250,.84);line-height:1.5;cursor:pointer;box-shadow:0 1px 2px rgba(0,0,0,.18);transition:border-color .18s ease,background .18s ease,color .18s ease,transform .16s cubic-bezier(.23,1,.32,1),box-shadow .18s ease;font-weight:300}
-  @media (hover:hover) and (pointer:fine){.opt:hover{border-color:rgba(221,201,142,.6);background:rgba(221,201,142,.07);transform:translateY(-2px);box-shadow:0 10px 24px -10px rgba(0,0,0,.4)}}
-  .opt:active{transform:scale(.97);transition-duration:.1s}
-  .opt.sel{border-color:var(--gold-pale);border-width:1.5px;background:rgba(221,201,142,.14);color:var(--cream);box-shadow:0 10px 28px -12px rgba(221,201,142,.4)}
-  .qback{display:block;margin:18px auto 0;background:none;border:none;color:rgba(221,201,142,.7);font-size:.78rem;cursor:pointer;font-family:var(--body);font-weight:300;text-decoration:underline;text-underline-offset:3px}
-  .qback[hidden]{display:none}
-
-  #reveal{display:none;text-align:center}
-  #reveal .kicker{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold-pale)}
-  #reveal h1{font-size:2rem;margin:12px 0 0;line-height:1.14}
-  #reveal .sub{font-family:var(--display);font-style:italic;font-weight:300;color:rgba(221,201,142,.92);font-size:1.04rem;line-height:1.5;margin:14px auto 0;max-width:40ch}
-  #reveal .tease{color:rgba(254,252,250,.82);font-weight:300;font-size:.98rem;line-height:1.7;margin:0 auto;max-width:44ch}
-  .capture{max-width:400px;margin:24px auto 0}
-  .capture label{display:block;font-family:var(--display);font-weight:400;font-size:1.05rem;color:var(--cream);margin-bottom:6px}
-  .capture .sublabel{font-size:.84rem;color:rgba(254,252,250,.6);font-weight:300;margin-bottom:14px;line-height:1.5}
-  .capture input[type=email]{width:100%;background:rgba(254,252,250,.06);border:1px solid rgba(221,201,142,.35);border-radius:10px;padding:14px 16px;color:var(--cream);font-family:var(--body);font-size:.96rem;margin-bottom:10px}
-  .capture input[type=email]::placeholder{color:rgba(254,252,250,.4)}
-  .capture input[type=email]:focus{outline:none;border-color:var(--gold-pale)}
-  .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
-  .consent{font-size:.92rem;color:#fff;font-weight:300;margin-top:12px;line-height:1.55}
-  .msg{font-size:.85rem;margin-top:12px;min-height:1.2em}
-  .msg.err{color:#e6b8b8}
-
-  /* RESULT */
-  #resultPage{display:none;width:100%}
-  .rband{width:100%;padding:64px 24px;position:relative;overflow:hidden}
-  .rin{max-width:680px;margin:0 auto;opacity:0;transform:translateY(22px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
-  .rin.in{opacity:1;transform:none}
-  .rband.green{background:var(--teal)}
-  .rband.dark{background:var(--teal-deep)}
-  .rband.ochre{background:var(--gold)}
-  .reyebrow{font-family:var(--body);font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold-pale);font-weight:600;display:inline-flex;align-items:center;gap:10px;margin-bottom:16px}
-  .reyebrow:before{content:"";width:26px;height:1px;background:var(--gold-pale)}
-  .reyebrow.dark{color:var(--teal-deep)}
-  .reyebrow.dark:before{background:var(--teal-deep)}
-  .bandhead{font-family:var(--display);font-weight:600;color:var(--cream);font-size:clamp(1.6rem,5vw,2.3rem);line-height:1.1;letter-spacing:-.01em;margin-bottom:16px}
-  .bandtext{font-size:1.05rem;color:rgba(254,252,250,.86);font-weight:300;line-height:1.78;max-width:60ch}
-  .bandtext.dark{color:rgba(6,26,26,.86)}
-
-  .rband.hero{padding:66px 24px 60px;text-align:center;background:linear-gradient(180deg,rgba(6,26,26,.30) 0%,rgba(6,26,26,.38) 40%,rgba(6,26,26,.68) 100%),url('https://feelfullyyou.com/touch-cloth.jpg') center 30%/cover no-repeat;background-color:var(--teal-deep)}
-  .rband.hero.introhero{background:linear-gradient(180deg,rgba(6,26,26,.32) 0%,rgba(6,26,26,.40) 45%,rgba(6,26,26,.76) 100%),url('touch-reset-quiz-bw.jpg') center 20%/cover no-repeat;background-color:var(--teal-deep)}
-  @media(min-width:900px){.rband.hero.introhero{min-height:760px}}
-  .rband.hero .rin{opacity:1;transform:none}
-  /* eyebrow + row labels here are plain white on purpose, not gold, this band
-     sits on a real photo, not a flat colour, and gold-on-photo reads as
-     illegible or "too much yellow" depending on the photo underneath it.
-     Keep gold reserved for the one accent word + the CTA button only. */
-  .hero-eyebrow{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:#fff;font-weight:500}
-  .emblem{width:88px;height:88px;margin:20px auto 4px;border-radius:50%;border:1px solid rgba(221,201,142,.55);display:flex;align-items:center;justify-content:center;background:rgba(6,26,26,.35);box-shadow:0 0 40px -8px rgba(168,133,56,.55)}
-  .emblem svg{width:42px;height:42px;stroke:var(--gold-pale);fill:none;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
-  .idline{font-family:var(--display);font-weight:600;color:#fff;font-size:clamp(2.1rem,7vw,3.2rem);line-height:1.06;letter-spacing:-.02em;margin:14px auto 0}
-  .idline .g{color:var(--gold-pale)}
-  .idline b{font-weight:700}
-  .idsub b{font-weight:700}
-  .idsub{color:rgba(254,252,250,.82);font-weight:300;font-size:1rem;margin:14px auto 0;max-width:40ch;line-height:1.6}
-
-  .stack{max-width:440px;margin:26px auto 0;text-align:left;background:rgba(6,26,26,.42);border:1px solid rgba(221,201,142,.34);border-radius:14px;overflow:hidden}
-  .srow{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:15px 22px}
-  .srow+.srow{border-top:1px solid rgba(221,201,142,.16)}
-  .slabel{font-family:var(--body);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(254,252,250,.85);font-weight:700}
-  .termname{color:var(--gold-pale);font-weight:700}
-  .rband.ochre .termname,.bandtext.dark .termname{color:var(--gold-deep)}
-  .sval{font-family:var(--display);font-weight:600;color:#fff;font-size:1.18rem;text-align:right}
-  .idaffirm{color:rgba(254,252,250,.78);font-weight:300;font-size:1rem;line-height:1.7;margin:22px auto 0;max-width:44ch}
-  .inbox{display:inline-flex;gap:10px;align-items:flex-start;text-align:left;background:rgba(221,201,142,.12);border:1px solid rgba(221,201,142,.34);border-radius:12px;padding:13px 16px;margin:22px auto 0;font-size:.84rem;color:var(--gold-pale);font-weight:300;line-height:1.55;max-width:46ch}
-  .scrollcue{margin-top:26px;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-pale);font-weight:700}
-
-  .tstack{margin-top:26px;display:flex;flex-direction:column;gap:16px;text-align:left}
-  .trow{background:rgba(254,252,250,.13);border:1px solid rgba(221,201,142,.32);border-left:3px solid var(--gold-pale);border-radius:14px;padding:18px 20px}
-  .trow .thead{display:flex;align-items:center;gap:10px;margin-bottom:8px}
-  .trow .tname{font-family:var(--display);font-weight:600;color:#fff;font-size:1.08rem;margin-bottom:2px}
-  .trow .tlabel{font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-pale);font-weight:700}
-  .trow p{font-size:.95rem;line-height:1.62;color:rgba(254,252,250,.88);font-weight:300;margin:0}
-
-  .chip-h{font-family:var(--display);font-weight:600;color:var(--gold-pale);font-size:1.05rem;margin:24px 0 14px}
-  .chips{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-  .chip{background:rgba(254,252,250,.05);border:1px solid rgba(221,201,142,.3);border-radius:12px;padding:15px 16px 15px 40px;position:relative;font-size:.97rem;color:var(--cream);font-weight:300;line-height:1.42}
-  .chip:before{content:"";position:absolute;left:16px;top:20px;width:10px;height:10px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px rgba(168,133,56,.18)}
-  .chips.shut .chip{border-color:rgba(221,201,142,.2);color:rgba(254,252,250,.78)}
-  .chips.shut .chip:before{background:transparent;border:1.5px solid var(--gold-soft);box-shadow:none;width:9px;height:9px;top:20px}
-  .aside{font-size:.96rem;color:rgba(254,252,250,.72);font-weight:300;line-height:1.7;margin-top:20px;border-left:2px solid rgba(221,201,142,.4);padding-left:16px}
-
-  .bigbadge{display:inline-block;font-family:var(--display);font-weight:700;font-size:clamp(1.8rem,6vw,2.8rem);color:var(--teal-deep);letter-spacing:-.01em;margin-bottom:12px}
-  .edgecard{background:rgba(6,26,26,.14);border:1px solid rgba(6,26,26,.28);border-radius:12px;padding:20px 22px;margin-top:20px}
-  .edgecard .el{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--teal-deep);font-weight:700;margin-bottom:8px;opacity:.8}
-  .edgecard p{color:var(--teal-deep);font-weight:400;font-size:1.02rem;line-height:1.65}
-
-  .movecard{background:var(--teal-deep);border:1px solid rgba(221,201,142,.4);border-left:4px solid var(--gold);border-radius:12px;padding:30px}
-  .moveline{font-family:var(--display);font-weight:400;color:var(--cream);font-size:1.22rem;line-height:1.5}
-  .basecard{background:rgba(254,252,250,.04);border:1px solid rgba(221,201,142,.26);border-radius:12px;padding:20px 22px;margin-top:16px}
-  .basecard .bt{font-family:var(--display);font-weight:600;color:var(--gold-pale);font-size:.95rem;margin-bottom:6px}
-  .basecard p{font-size:.97rem;color:rgba(254,252,250,.84);font-weight:300;line-height:1.7}
-  .basecard strong{color:var(--cream);font-weight:600}
-
-  .pitch{background:linear-gradient(180deg,rgba(168,133,56,.14),rgba(6,26,26,0)),var(--teal);border:1px solid rgba(221,201,142,.4);border-top:3px solid var(--gold);border-radius:14px;padding:38px 32px;text-align:center}
-  .pitch .pl{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-pale);font-weight:600;margin-bottom:10px}
-  .pitch h2{font-family:var(--display);font-weight:600;color:var(--cream);font-size:clamp(1.7rem,5vw,2.2rem);line-height:1.12;margin-bottom:12px}
-  .pitch .blurb{color:rgba(254,252,250,.84);font-weight:300;font-size:1rem;line-height:1.7;max-width:42ch;margin:0 auto 20px}
-  .pitch .foryou{text-align:left;max-width:40ch;margin:0 auto 24px}
-  .pitch .foryou .fyh{font-size:.8rem;letter-spacing:.02em;color:var(--gold-pale);font-weight:500;margin-bottom:8px}
-  .pitch .foryou li{list-style:none;position:relative;padding:8px 0 8px 24px;font-size:.96rem;color:rgba(254,252,250,.84);font-weight:300;line-height:1.45}
-  .pitch .foryou li:before{content:"";position:absolute;left:0;top:16px;width:12px;height:2px;background:var(--gold)}
-  .pitch .btn{font-size:1.05rem;padding:16px 40px}
-
-  #success{text-align:center;margin-top:30px}
-  #success .big{font-family:var(--display);color:var(--cream);font-size:1.3rem;font-weight:500;margin-bottom:8px}
-  #success p{color:rgba(254,252,250,.78);font-weight:300;font-size:.95rem;line-height:1.65;max-width:42ch;margin:0 auto}
-  .again{margin-top:22px;text-align:center}
-  .again button{background:transparent;border:none;color:rgba(221,201,142,.7);font-size:.8rem;cursor:pointer;text-decoration:underline;text-underline-offset:3px;font-weight:300;font-family:var(--body)}
-
-  footer{background:var(--gold);color:#fff;padding:20px 28px;font-size:13px}
-  footer .fwrap{max-width:1140px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
-  footer .fbrand{font-family:var(--display);font-weight:600;font-size:.95rem;color:#fff}
-  footer a{color:#fff}
-
-  @media(max-width:600px){
-    .stage{padding:36px 22px 30px}
-    #intro h1{font-size:1.8rem}
-    .qtext{font-size:1.2rem}
-    #reveal h1{font-size:1.7rem}
-    .rband{padding:52px 20px}
-    .chips{grid-template-columns:1fr}
-    .movecard{padding:24px 22px}
-    .sval{font-size:1.05rem}
-  }
-  @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto}.btn.pulse{animation:none}.rin{opacity:1;transform:none}}
-.mirl{list-style:none;margin:22px auto 0;padding:0;max-width:340px;text-align:left}.mirl li{display:flex;justify-content:space-between;gap:12px;padding:9px 2px;border-bottom:1px solid rgba(221,201,142,.2);font-size:.98rem}.mirl li b{font-weight:500;color:rgba(254,252,250,.6)}.mirl li b.hot{color:#EEDE80}
-.trq-line{margin:6px 0 12px;font-family:Poppins,sans-serif;font-size:1.25rem;line-height:1.3}
-.trq-line em{font-style:italic;color:#A88538}
-#sIntro .trq-line{font-size:1.15rem}
-</style>
-<style>
-  /* ===== DARK THEME, same look as the cards app ("Dyad mode + dark look") =====
-     Replaces the old light/cream override block. Tokens: #070707 bg with a deep teal
-     glow at the top, cream text, bright yellow #DDC98E accent, lemon #EEDE80 only for
-     focus rings, dark gold #A88538 only as a deep tone. Poppins 300 headings, Inter body. */
-  :root{
-    --bg:#070707;--ink:#fefcfa;--muted:rgba(254,252,250,.62);--line:rgba(221,201,142,.2);
-    --gold:#DDC98E;--gold-pale:#DDC98E;--lemon:#EEDE80;--deep:#A88538;--teal:#0D3535;
-    --ease:cubic-bezier(.2,.8,.2,1);
-  }
-  html{background:#070707}
-  body{background-color:#070707;background-image:radial-gradient(120% 70% at 50% -10%,#0D3535 0%,rgba(13,53,53,.35) 45%,#070707 75%);background-attachment:fixed;background-repeat:no-repeat;color:var(--ink)}
-  ::selection{background:var(--gold);color:#070707}
-  a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--lemon);outline-offset:3px}
-
-  .topbar{background:transparent;border-bottom:1px solid var(--line)}
-  .topbar .brand{font-weight:400;letter-spacing:.06em;display:inline-flex;align-items:center;min-height:44px;padding:0 12px}
-  .topbar .brand b{color:var(--gold);font-weight:500}
-
-  /* buttons: solid yellow pill, near-black text */
-  .btn,.rband.green .btn,.rband.dark .btn{background:var(--gold);color:#070707;border-radius:999px;font-family:var(--display);font-weight:400;font-size:1rem;letter-spacing:.02em;min-height:52px;padding:14px 38px;display:inline-flex;align-items:center;justify-content:center;transition:transform .2s var(--ease),background .2s}
-  .btn:hover,.rband.green .btn:hover,.rband.dark .btn:hover{background:#e9d9a8;transform:translateY(-2px)}
-  .btn.block{display:flex;width:100%;padding:14px 0}
-  .btn.pulse,.rband.green .btn.pulse,.rband.dark .btn.pulse{animation:pulse 2.6s infinite}
-
-  /* intro: photo kept, now fading into the dark page */
-  .rband.hero.introhero{background:linear-gradient(180deg,rgba(7,7,7,.38) 0%,rgba(7,7,7,.42) 45%,rgba(7,7,7,.94) 100%),url('touch-reset-quiz-bw.jpg') center 20%/cover no-repeat;background-color:#070707}
-  .rband.hero{background:linear-gradient(180deg,rgba(7,7,7,.45) 0%,rgba(7,7,7,.55) 45%,rgba(7,7,7,.94) 100%),url('https://feelfullyyou.com/touch-cloth.jpg') center 30%/cover no-repeat;background-color:#070707}
-  .hero-eyebrow{color:var(--gold);font-weight:400;letter-spacing:.32em}
-  #intro{flex:1 0 auto;padding-top:clamp(56px,13vh,130px)}
-  .idline{font-weight:300;letter-spacing:-.015em;text-wrap:balance}
-  .idline b{font-weight:400}
-  .idline .g{color:var(--gold)}
-  .idsub{color:rgba(254,252,250,.84);font-weight:300}
-  .idsub b{font-weight:500;color:var(--ink)}
-
-  /* quiz panel */
-  main{padding:44px 20px}
-  .stage{overflow:hidden;overflow:clip;background:rgba(254,252,250,.025);border:1px solid var(--line);border-radius:20px;box-shadow:0 30px 60px -30px rgba(0,0,0,.9),0 0 70px -30px rgba(221,201,142,.18)}
-  .glow{background:radial-gradient(closest-side,rgba(221,201,142,.09),rgba(221,201,142,0))}
-  .card-bg{position:relative;height:clamp(170px,36vw,230px);border-radius:14px;border:1px solid var(--line);box-shadow:0 18px 40px -22px rgba(0,0,0,.9)}
-  .card-bg::after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(180deg,rgba(7,7,7,0) 45%,rgba(7,7,7,.55) 100%);pointer-events:none}
-  .eyebrow{color:var(--muted);font-size:12px;letter-spacing:.2em}
-  .proghead .l{background:var(--line)}
-  .phaseSub{font-family:var(--display);font-style:italic;font-weight:300;font-size:.92rem;color:var(--gold);line-height:1.45;margin-bottom:16px}
-  .track{background:rgba(254,252,250,.09);height:2px}
-  .track .bar{background:var(--gold)}
-  .qtext{font-family:var(--display);font-weight:300;font-size:1.42rem;line-height:1.38;color:var(--ink);margin:26px 0 24px}
-  .opts{gap:10px}
-  .opt{display:block;min-height:52px;background:rgba(254,252,250,.03);border:1px solid var(--line);border-left:1px solid var(--line);border-radius:14px;padding:14px 18px;color:rgba(254,252,250,.88);font-weight:300;font-size:.97rem;line-height:1.5;box-shadow:none}
-  @media (hover:hover) and (pointer:fine){.opt:hover{border-color:rgba(221,201,142,.55);background:rgba(221,201,142,.07);transform:translateY(-2px);box-shadow:0 14px 28px -16px rgba(0,0,0,.9)}}
-  .opt.sel{border-color:var(--gold);border-width:1px;background:rgba(221,201,142,.1);color:var(--ink);box-shadow:0 0 0 1px rgba(221,201,142,.35),0 0 28px -6px rgba(221,201,142,.45)}
-  .qback{min-height:44px;min-width:44px;padding:12px 18px;margin:10px auto 0;color:var(--muted);font-size:.84rem}
-  .qback:hover{color:var(--gold)}
-
-  /* gentle fade-up between questions, like turning a card */
-  @keyframes qin{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
-  .qanim{animation:qin .55s var(--ease) backwards}
-  .opts .opt{animation:qin .5s var(--ease) backwards}
-  .opts .opt:nth-child(2){animation-delay:.04s}.opts .opt:nth-child(3){animation-delay:.08s}
-  .opts .opt:nth-child(4){animation-delay:.12s}.opts .opt:nth-child(5){animation-delay:.16s}.opts .opt:nth-child(6){animation-delay:.2s}
-
-  /* email step */
-  .capture input[type=email]{background:rgba(7,7,7,.55);border:1px solid rgba(221,201,142,.4);border-radius:14px;min-height:52px;padding:14px 18px;color:var(--ink);font-size:16px;margin-bottom:12px}
-  .capture input[type=email]::placeholder{color:rgba(254,252,250,.42)}
-  .capture input[type=email]:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 1px rgba(221,201,142,.35),0 0 28px -6px rgba(221,201,142,.4)}
-  .consent{color:var(--muted);font-size:.86rem;text-align:center}
-  .msg.err{color:#e9b9b9;text-align:center}
-
-  /* results */
-  .rband{padding:76px 24px;border-top:1px solid var(--line)}
-  .rband.hero{border-top:0}
-  .rband.green{background:linear-gradient(180deg,rgba(13,53,53,.6) 0%,rgba(13,53,53,.28) 100%)}
-  .rband.dark{background:transparent}
-  .rlabel{display:block;text-align:center;font-family:var(--body);font-size:.78rem;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);font-weight:400;margin:0 0 18px}
-  .bandhead{font-weight:300;font-size:clamp(1.9rem,6.4vw,2.8rem);line-height:1.14;letter-spacing:-.012em;color:var(--ink);text-align:center;margin:0 auto 22px;max-width:20ch}
-  .rband.dark .bandhead{color:var(--gold)}
-  #resultPage{flex:1 0 auto}
-  .rdesc,.bandtext{text-wrap:pretty}
-  .rdesc{text-align:center;max-width:44ch;margin:0 auto;font-size:1.08rem;line-height:1.75;font-weight:300;color:rgba(254,252,250,.9)}
-  .rclose{text-align:center;max-width:36ch;margin:34px auto 0;padding-top:28px;border-top:1px solid var(--line);font-family:var(--display);font-style:italic;font-weight:300;font-size:1.18rem;line-height:1.55;color:var(--gold)}
-  .rband.green .bandtext{color:rgba(254,252,250,.86);text-align:center}
-  .rband.green .bandhead{color:var(--ink)}
-  #ctaBtnWrap{border-top:1px solid var(--line)!important}
-  .again button{min-height:44px;padding:10px 18px;color:var(--muted);font-size:.84rem}
-  .again button:hover{color:var(--gold)}
-
-  footer{background:transparent;border-top:1px solid var(--line);color:var(--muted)}
-  footer .fbrand{color:var(--ink);font-weight:400}
-  footer a{color:var(--muted);display:inline-flex;align-items:center;min-height:44px;padding:0 4px}
-  footer div[style]{color:var(--muted)!important}
-  footer a[style]{color:var(--muted)!important}
-
-  @media(max-width:600px){
-    main{padding:20px 14px 32px}
-    .stage{padding:28px 18px 24px;border-radius:18px}
-    .qtext{font-size:1.28rem}
-    .rband{padding:60px 20px}
-    .rdesc{font-size:1.04rem}
-  }
-  @media(prefers-reduced-motion:reduce){
-    *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
-    .rin{opacity:1;transform:none}
-  }
+#res.thanksmode{background:#070707 url('/touch-reset-quiz-bw.jpg') center/cover no-repeat;position:relative}
+#res.thanksmode:before{content:"";position:fixed;inset:0;background:linear-gradient(180deg,rgba(7,7,7,.55),rgba(7,7,7,.88));pointer-events:none}
+#res.thanksmode .wrap{position:relative}
+#res .thanks{min-height:78vh;display:flex;flex-direction:column;justify-content:center;text-align:center;align-items:center}
+#res .thanks h1{font-size:clamp(2rem,8vw,3.2rem);max-width:16ch}
+#res .thanks .tease{max-width:34ch;font-size:1.1rem;line-height:1.6;color:rgba(254,252,250,.9);margin:6px 0 0}
+#res .sent{margin-top:28px;border:1px solid rgba(221,201,142,.35);border-radius:999px;padding:14px 22px;font-size:.95rem;line-height:1.5;color:#F6EFE0;background:rgba(7,7,7,.4)}
+#res .sent b{color:#EEDE80;font-weight:500}
+#res .sent .dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#EEDE80;margin-right:10px;vertical-align:middle;animation:pulse 1.8s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){#res .sent .dot{animation:none}}
+#res .thanks .bookend{margin-top:34px}
 </style>
 <!-- Meta Pixel Code (loads only after cookie consent, see /cookie-consent.js) -->
 <script>
@@ -348,119 +148,10 @@ try{if(localStorage.getItem('ffy-consent')==='yes')ffyLoadPixel();}catch(e){}
 </script>
 <script src="/cookie-consent.js" defer></script>
 <!-- End Meta Pixel Code -->
-
-<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,200;0,300;0,400;1,200;1,300&display=swap" rel="stylesheet">
-<style>
-/* ===== Dark dial quiz, 27 Oct 2026 (preview, waiting her yes) ===== */
-#intro,#funnel{display:none!important}
-#dq{position:fixed;inset:0;z-index:50;background:#070707;color:#F6EFE0;font-family:Poppins,system-ui,sans-serif;overflow:hidden;-webkit-user-select:none;user-select:none}
-#dq.gone{display:none}
-#dq .ph{position:absolute;inset:-4%;background-position:center;background-size:cover;background-repeat:no-repeat;opacity:0;
-  filter:brightness(var(--b,.4)) contrast(1.08) grayscale(var(--gr,.85)) sepia(var(--sep,0));transform:scale(var(--z,1.04));
-  transition:opacity 1s ease,filter .25s ease,transform 1.2s cubic-bezier(.2,.8,.2,1)}
-#dq .ph.on{opacity:1}
-#dq .veil{position:absolute;inset:0;pointer-events:none;background:radial-gradient(120% 70% at 50% 108%,rgba(7,7,7,.96) 30%,rgba(7,7,7,0) 70%),linear-gradient(180deg,rgba(7,7,7,.8) 0%,rgba(7,7,7,0) 28%)}
-#dq .veil.deep{background:rgba(7,7,7,.62)}
-#dq .glow{position:absolute;left:50%;bottom:-30vh;width:120vw;height:70vh;transform:translateX(-50%);border-radius:50%;pointer-events:none;background:radial-gradient(closest-side,rgba(194,154,78,var(--g,0)),rgba(194,154,78,0))}
-#dq .top{position:absolute;top:0;left:0;right:0;padding:calc(22px + env(safe-area-inset-top)) 22px 0;display:flex;justify-content:space-between;align-items:center;z-index:3}
-#dq .brand{font-weight:300;letter-spacing:.32em;font-size:.66rem;text-transform:uppercase;color:#DDC98E}
-#dq .step{font-weight:200;letter-spacing:.2em;font-size:.7rem;color:rgba(246,239,224,.6)}
-#dq .bars{position:absolute;top:calc(56px + env(safe-area-inset-top));left:22px;right:22px;display:flex;gap:5px;z-index:3}
-#dq .bars i{flex:1;height:1px;background:rgba(221,201,142,.22);transition:background .4s}
-#dq .bars i.on{background:#DDC98E}
-#dq .snd{position:absolute;right:22px;top:calc(72px + env(safe-area-inset-top));z-index:3;background:none;border:0;color:rgba(246,239,224,.45);font:200 .6rem Poppins;letter-spacing:.24em;text-transform:uppercase;cursor:pointer;padding:6px 0}
-#dq .screen{position:absolute;inset:0;z-index:2;display:none}
-#dq .screen.on{display:block;animation:dqin .8s cubic-bezier(.2,.8,.2,1) both}
-@keyframes dqin{from{opacity:0}to{opacity:1}}
-#dq .k{font-weight:200;letter-spacing:.34em;font-size:.62rem;text-transform:uppercase;color:#DDC98E;opacity:.85}
-#dq h1,#dq h2{font-weight:200;letter-spacing:-.01em;margin:0}
-#dq h1{font-size:clamp(2rem,8.5vw,3.1rem);line-height:1.12;margin-top:14px}
-#dq h1 em,#dq h2 em{font-style:italic;color:#DDC98E;font-weight:200}
-#dq .prompt{position:absolute;left:0;right:0;top:40%;text-align:center;padding:0 28px}
-#dq .dial{position:absolute;left:0;right:0;bottom:calc(22px + env(safe-area-inset-bottom));display:flex;flex-direction:column;align-items:center;touch-action:none;cursor:grab}
-#dq .dial svg{width:min(88vw,380px);height:auto;overflow:visible}
-#dq .word{margin-top:-58px;font-weight:200;font-size:1.65rem;font-style:italic;min-height:2.4rem;transition:color .2s,transform .2s}
-#dq .word.hot{color:#EEDE80;transform:scale(1.06)}
-#dq .hint{margin-top:10px;font-weight:200;letter-spacing:.24em;font-size:.6rem;text-transform:uppercase;color:rgba(246,239,224,.45);transition:opacity .4s}
-#dq .btn-g{background:none;border:1px solid #DDC98E;color:#DDC98E;border-radius:99px;padding:12px 32px;font:300 .72rem Poppins,sans-serif;letter-spacing:.3em;text-transform:uppercase;cursor:pointer;transition:opacity .5s,background .25s,color .25s}
-#dq .btn-g:hover,#dq .btn-g.fill{background:#DDC98E;color:#070707}
-#dq .next{margin-top:16px;opacity:0;pointer-events:none}
-#dq .next.show{opacity:1;pointer-events:auto}
-#dq .center{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);text-align:center;padding:0 28px}
-/* tap screens: never let a long question ride up under the progress bar (29 Oct) */
-#dq #sTap .center{top:calc(96px + env(safe-area-inset-top));bottom:calc(16px + env(safe-area-inset-bottom));transform:none;display:flex;flex-direction:column;overflow-y:auto;scrollbar-width:none}
-#dq #sTap .center::-webkit-scrollbar{display:none}
-#dq #sTap .center>:first-child{margin-top:auto}
-#dq #sTap .center>:last-child{margin-bottom:auto}
-#dq .center p.sub{font-weight:200;font-size:.95rem;color:rgba(246,239,224,.72);margin:16px auto 0;max-width:30ch;line-height:1.6}
-#dq .taps{display:flex;flex-direction:column;gap:10px;max-width:360px;margin:28px auto 0}
-#dq .tap{background:rgba(7,7,7,.35);border:1px solid rgba(221,201,142,.4);color:#F6EFE0;border-radius:99px;padding:13px 20px;font:300 .95rem Poppins,sans-serif;cursor:pointer;transition:background .25s,color .25s,transform .2s,opacity .3s;backdrop-filter:blur(4px)}
-#dq .tap:hover{border-color:#EEDE80}
-#dq .tap.pick{background:#DDC98E;color:#070707;transform:scale(1.03)}
-#dq .taps.done .tap:not(.pick){opacity:.25}
-#dq .vp{display:inline-flex;flex-direction:column;align-items:center;gap:8px;margin-top:22px}
-#dq .vp-play{display:inline-flex;align-items:center;gap:10px;background:rgba(246,239,224,.06);border:1px solid rgba(221,201,142,.45);color:#F6EFE0;border-radius:999px;padding:7px 16px 7px 7px;font:300 .86rem Poppins,sans-serif;cursor:pointer}
-#dq .vp-play img,.vp3 .vp-play img{width:34px;height:34px;border-radius:50%;object-fit:cover}
-#dq .vp-play .ico{display:inline-flex;width:26px;height:26px;border-radius:50%;background:#DDC98E;color:#070707;align-items:center;justify-content:center;font-size:.62rem}
-#dq .vp-play .dur{opacity:.55;font-size:.76rem}
-#dq .vp-speed{display:flex;gap:6px}
-#dq .vp-speed button{background:none;border:1px solid rgba(221,201,142,.3);color:rgba(246,239,224,.6);border-radius:999px;padding:2px 9px;font:300 .68rem Poppins;cursor:pointer}
-#dq .vp-speed button.on{background:#DDC98E;color:#070707;border-color:#DDC98E}
-.vp3{text-align:center}
-.vp3 .vp{display:inline-flex;flex-direction:column;align-items:center;gap:8px;margin:20px auto 0}
-.vp3 .vp-play{display:inline-flex;align-items:center;gap:10px;background:rgba(246,239,224,.06);border:1px solid rgba(221,201,142,.45);color:#F6EFE0;border-radius:999px;padding:7px 16px 7px 7px;font:300 .86rem Poppins,sans-serif;cursor:pointer}
-.vp3 .vp-play .ico{display:inline-flex;width:26px;height:26px;border-radius:50%;background:#DDC98E;color:#070707;align-items:center;justify-content:center;font-size:.62rem}
-.vp3 .vp-play .dur{opacity:.55;font-size:.76rem}
-.vp3 .vp-speed{display:flex;gap:6px}
-.vp3 .vp-speed button{background:none;border:1px solid rgba(221,201,142,.3);color:rgba(246,239,224,.6);border-radius:999px;padding:2px 9px;font:300 .68rem Poppins;cursor:pointer}
-.vp3 .vp-speed button.on{background:#DDC98E;color:#070707;border-color:#DDC98E}
-</style>
-<style>
-/* ===== v4 readability + phone frame, 29 Oct 2026 (Juliette: "really dark, very difficult to see") ===== */
-#dq .ph{filter:brightness(calc(var(--b,.4) + .32)) contrast(1.04) grayscale(var(--gr,.85)) sepia(var(--sep,0))}
-#dq .veil{background:radial-gradient(120% 60% at 50% 110%,rgba(7,7,7,.82) 25%,rgba(7,7,7,0) 68%),linear-gradient(180deg,rgba(7,7,7,.55) 0%,rgba(7,7,7,0) 24%)}
-#dq .veil.deep{background:rgba(7,7,7,.42)}
-#dq h1,#dq h2,#dq h1 em,#dq h2 em{font-weight:500;text-shadow:0 2px 18px rgba(7,7,7,.55)}
-#dq .k{font-weight:500;font-size:.72rem;opacity:1}
-#dq .brand{font-weight:500}
-#dq .step{font-weight:400;color:rgba(246,239,224,.9)}
-#dq .center p.sub{font-weight:400;font-size:1.02rem;color:rgba(246,239,224,.95);text-shadow:0 1px 12px rgba(7,7,7,.6)}
-#dq .word{font-weight:500}
-#dq .hint{font-weight:400;color:rgba(246,239,224,.85);font-size:.66rem}
-#dq .snd{font-weight:400;color:rgba(246,239,224,.85)}
-#dq .btn-g{font-weight:600;font-size:.8rem}
-#dq .tap{font-weight:400;background:rgba(7,7,7,.55)}
-#dq .vp-play,.vp3 .vp-play{font-weight:400;background:rgba(7,7,7,.5)}
-#dq .vp-play .dur,.vp3 .vp-play .dur{opacity:.85}
-#dq .vp-speed button,.vp3 .vp-speed button{color:rgba(246,239,224,.85);font-weight:400}
-.rdesc,.bandtext,.idsub{font-weight:400!important}
-.bandhead{font-weight:500!important}
-.dq-side{display:none}
-/* 29 Oct: phone frame on laptop removed (Juliette: "I dont like the touch reset quiz on laptop- it also shows up on a phone"). Full screen on every device. */
-@media (min-width:900px){
-  #dq h1{font-size:2.8rem}
-  #dq .center{max-width:620px;margin-left:auto;margin-right:auto}
-}
-</style>
-<style>
-/* 30 Oct: quiz cover = the home pop-up card (Juliette) */
-#sIntro .popcard{max-width:440px;margin:0 auto;background:#fefcfa;border-radius:22px;overflow:hidden;box-shadow:0 30px 80px -20px rgba(0,0,0,.7)}
-#sIntro .popph{height:250px;background:url('/touch-reset-quiz-bw.jpg') 50% 24%/cover no-repeat;position:relative}
-#sIntro .popph:after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:28px;background:linear-gradient(rgba(254,252,250,0),#fefcfa)}
-#sIntro .popin{padding:14px 24px 26px;position:relative}
-#sIntro .k{color:#7a6236!important;font-weight:600!important;letter-spacing:.3em}
-#sIntro h1{color:#0D3535!important;font-weight:600!important;text-shadow:none!important;font-size:2rem;line-height:1.08;margin:8px 0 10px}
-#sIntro h1 em{color:#A88538!important;font-weight:600!important;text-shadow:none!important}
-#sIntro p.sub{color:#1c1714!important;text-shadow:none!important;font-size:.98rem;margin:0 0 14px}
-#sIntro .vp-play{background:#f4f1ec!important;border-color:rgba(168,133,56,.5)!important;color:#0D3535!important}
-#sIntro .vp-speed button{color:#5b4a2e!important;border-color:rgba(168,133,56,.4)!important}
-#sIntro .vp-speed button.on{background:#0D3535!important;color:#fefcfa!important;border-color:#0D3535!important}
-#sIntro .btn-g.fill{background:#0D3535!important;color:#fefcfa!important;border-color:#0D3535!important;letter-spacing:.24em;padding:14px 34px}
-@media (max-width:520px){#sIntro .popph{height:240px}#sIntro h1{font-size:1.75rem}}
-</style>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SY8NKELMNZ"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-SY8NKELMNZ');</script>
 </head>
 <body>
-
 
 <div id="dq">
   <div class="ph" id="phA"></div><div class="ph" id="phB"></div>
@@ -477,17 +168,18 @@ try{if(localStorage.getItem('ffy-consent')==='yes')ffyLoadPixel();}catch(e){}
         <div class="popin">
           <div class="k">Free · two minutes</div>
           <h1>The Touch<br>Reset Quiz</h1>
-          <p class="trq-line"><em>Where did the touch go?</em></p>
-          <p class="sub">Sixteen quick taps. Your body answers.</p>
-          <div id="dqV1"></div>
-          <div style="margin-top:20px"><button class="btn-g fill" id="dqBegin" type="button">Begin</button></div>
+          <p class="trq">Where did the touch go?</p>
+          <p class="gq">Are you being touched, or are you feeling it?</p>
+          <p class="sub">Eleven quick taps. Answer with your body, not your head.</p>
+          <div style="margin-top:18px"><button class="btn-g fill" id="dqBegin" type="button">Begin</button></div>
+          
         </div>
       </div>
     </div>
   </section>
 
   <section class="screen" id="sDial">
-    <div class="prompt"><div class="k">How does this land</div><h1 id="dqLine"></h1></div>
+    <div class="prompt"><div class="k">Did it land?</div><h1 id="dqLine"></h1></div>
     <div class="dial" id="dqDial">
       <svg viewBox="0 0 300 165" aria-hidden="true">
         <defs><linearGradient id="dqgl" x1="0" x2="1"><stop offset="0" stop-color="#5d4a33"/><stop offset=".55" stop-color="#C29A4E"/><stop offset="1" stop-color="#EEDE80"/></linearGradient></defs>
@@ -503,553 +195,263 @@ try{if(localStorage.getItem('ffy-consent')==='yes')ffyLoadPixel();}catch(e){}
     </div>
   </section>
 
-  <section class="screen" id="sHalf">
-    <div class="center">
-      <div class="k">Halfway</div>
-      <h1>Halfway.<br><em>Keep going.</em></h1>
-      <div style="margin-top:26px"><button class="btn-g" id="dqOn" type="button">Keep going</button></div>
-    </div>
-  </section>
-
-  <section class="screen" id="sMirror">
-    <div class="center">
-      <div class="k" id="dqMirK"></div>
-      <h1 id="dqMirH"></h1>
-      <p class="sub" id="dqMirS"></p>
-      <ul class="mirl" id="dqMirL"></ul>
-      <div style="margin-top:28px"><button class="btn-g" id="dqMirGo" type="button">Keep going</button></div>
-    </div>
-  </section>
   <section class="screen" id="sTap">
-    <div class="center"><div class="k" id="dqTapK"></div><h2 id="dqTapQ" style="font-size:clamp(1.6rem,6.6vw,2.4rem);line-height:1.2;margin-top:12px"></h2><div class="taps" id="dqTaps"></div></div>
+    <div class="center"><div class="k" id="dqTapK">Did it land?</div><h2 id="dqTapQ" style="font-size:clamp(1.45rem,6vw,2.2rem);line-height:1.25;margin-top:12px"></h2><div class="taps" id="dqTaps"></div></div>
+  </section>
+
+  <section class="screen" id="sGate">
+    <div class="center">
+      <div class="k">Your reading is ready</div>
+      <h2 style="font-size:clamp(1.6rem,6.6vw,2.4rem);line-height:1.2;margin-top:12px">Where shall I send it?</h2>
+      <input class="mail" id="dqName" type="text" placeholder="Your first name" autocomplete="given-name" aria-label="Your first name">
+      <input type="text" id="dqHp" name="hp_field" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+      <input class="mail" id="dqMail" type="email" placeholder="Your email" autocomplete="email" aria-label="Your email" style="margin-top:10px">
+      <p id="dqErr" style="margin:10px 0 0;font-size:.9rem;color:#ddc98e" hidden>Add your first name and email, and I'll send your reading straight to you.</p>
+      <div style="margin-top:18px"><button class="btn-g fill" id="dqShow" type="button">Send my reading</button></div>
+      
+    </div>
   </section>
 </div>
-<div class="topbar"><a class="brand" href="/">Feel Fully <b>You</b></a></div>
 
-<section id="intro" class="rband hero introhero">
-  <div class="rin">
-    <div class="hero-eyebrow">Free &middot; 5 minutes</div>
-    <h1 class="idline">The <b>Touch</b> Reset <span class="g"><b>Quiz</b></span></h1>
-    <p class="trq-line"><em>Where did the touch go?</em></p>
-    <p class="idsub">Being touched &ne; feeling it.<br>Five minutes. Answer for how it is right now, rather than how you want <b>Touch</b> to be.</p>
-    <div style="margin-top:30px"><button class="btn pulse" id="begin">Begin</button></div>
-  </div>
-</section>
-
-<main id="funnel" style="display:none">
-  <div class="stage">
-    <div class="glow"></div>
-    <div class="card-bg" id="cardBg"></div>
-    <div class="inner">
-
-      <section id="quiz" style="display:none">
-        <div class="qrings" id="qrings">
-          <div class="ring" data-p="0">1</div><div class="ring" data-p="1">2</div><div class="ring" data-p="2">3</div>
-        </div>
-        <span class="phase" id="phase"></span>
-        <span class="phaseSub" id="phaseSub"></span>
-        <div class="proghead"><span class="l"></span><span class="eyebrow" id="prog">01 / 13</span><span class="l"></span></div>
-        <div class="track"><div class="bar" id="bar"></div></div>
-        <h2 class="qtext" id="question"></h2>
-        <div class="opts" id="opts"></div>
-        <button class="qback" id="back" hidden>go back</button>
-      </section>
-
-      <section id="reveal" style="display:none"></section>
-
-    </div>
-  </div>
-</main>
-
-<div class="dq-side" aria-hidden="true">
-  <div class="k">Free · two minutes</div>
-  <h2>The Touch Reset Quiz</h2>
-  <p class="trq-line"><em>Where did the touch go?</em></p>
-  <p>Sixteen quick taps. Your body answers.</p>
-  <p>Two minutes. Best with your sound on.</p>
-</div>
-<div id="resultPage">
-
-  <section class="rband hero">
-    <div class="rin">
-      <div class="hero-eyebrow">Your results</div>
-      <h1 class="idline" id="idLine">That's everything I <span class="g">need.</span></h1>
-      <p class="idsub" id="idSub">Two things came back. Where the touch actually went, and how you're wired for it.<br>Where shall I send them?</p>
-      <div id="dqV3" class="vp3"></div>
-      <form class="capture" id="capForm" autocomplete="on" style="max-width:420px;margin:26px auto 0;text-align:left">
-        <input type="email" id="email" name="email" placeholder="you@email.com" required>
-        <input type="text" class="hp" name="hp_field" tabindex="-1" autocomplete="off" aria-hidden="true">
-        <button type="submit" class="btn block pulse" id="sendBtn">Reveal my results</button>
-        <p class="consent">Your reading, kept in your inbox. Unsubscribe any time.</p>
-        <div class="msg" id="msg"></div>
-      </form>
-    </div>
-  </section>
-
-  <div id="unlockedContent" style="display:none">
-
-  <section class="rband green" id="stageBand">
-    <div class="rin">
-      <span class="rlabel">Where your touch went</span>
-      <h2 class="bandhead" id="stageHead"></h2>
-      <p class="rdesc" id="stageDesc"></p>
-    </div>
-  </section>
-
-  <section class="rband dark" id="pleasureBand">
-    <div class="rin">
-      <span class="rlabel">How you're wired for it</span>
-      <h2 class="bandhead" id="pleasureName"></h2>
-      <p class="rdesc" id="pleasureDesc"></p>
-      <p class="rclose" id="pleasureClose">You may not know your partner's yet. Couples can spend years offering each other the wrong touch, in good faith.</p>
-    </div>
-  </section>
-
-  <section class="rband green">
-    <div class="rin">
-      <h2 class="bandhead" id="ctaHead" style="text-align:center">Your full reading is in your inbox.</h2>
-      <p class="bandtext" style="max-width:42ch;margin:18px auto 0;text-align:center">What it means for you, and a two minute touch from me to start with. Open it now.</p>
-      <div class="bookcard">
-        <img src="/media/where-did-the-touch-go-cover.jpg" alt="Where Did the Touch Go? by Juliette Karaman" width="130" loading="lazy">
-        <div class="bookcopy">
-          <span class="rlabel">After the quiz</span>
-          <h3>Where Did the Touch Go?</h3>
-          <p>Your pattern in full, and the way back. Fourteen chapters, five audio Touches in my voice, and your first 31 days. Your chapter opens first.</p>
-          <a class="btn" id="bookBtn" href="/where-did-the-touch-go?utm_source=quiz&amp;utm_medium=result" onclick="try{gtag('event','quiz_book_click')}catch(e){}">Get the book &middot; &pound;17</a>
-        </div>
-      </div>
-      <div id="ctaBtnWrap" style="text-align:center;display:none;margin-top:32px;padding-top:28px;border-top:1px solid rgba(221,201,142,.28)">
-        <p class="bandtext" id="ctaBody" style="max-width:42ch;margin:0 auto 20px;text-align:center"></p>
-        <a class="btn" id="ctaBtn" href="/scrumptious-confessions-start">Build my first week</a>
-      </div>
-      <div class="again" style="margin-top:22px;text-align:center"><button id="restart">start again</button></div>
-    </div>
-  </section>
-
-  </div><!-- /unlockedContent -->
-
-</div>
-
-<footer>
-  <div class="fwrap">
-    <div class="fbrand">Feel Fully You</div>
-    <div style="font-size:12px;color:rgba(255,255,255,.85);display:flex;gap:16px;align-items:center">
-      <a href="mailto:support@feelfullyyou.com" style="text-decoration:underline;text-underline-offset:3px">support@feelfullyyou.com</a>
-      <a href="https://feelfullyyou.com/terms" style="color:rgba(255,255,255,.75);text-decoration:none" target="_blank" rel="noopener">Terms</a>
-    </div>
-  </div>
-</footer>
-
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-SY8NKELMNZ"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-SY8NKELMNZ');</script>
+<div id="res" aria-live="polite"><div class="wrap" id="resIn"></div></div>
 
 <script>
 (function(){
-  "use strict";
+  // ===== audience wording =====
+  var AUD='woman',SELF='woman',PARTNER='he';
+  // which version of the screens: his side only when a man with a female partner; her side (with he or she) for anyone else with a man or woman partner; neutral "your partner / they" otherwise
+  function setAud(){AUD=(SELF==='man'&&PARTNER==='she')?'man':((SELF!=='man'&&(PARTNER==='he'||PARTNER==='she'))?'woman':'neither');}
+  function toShe(t){return String(t).replace(/\bHe\b/g,'She').replace(/\bhe\b/g,'she').replace(/\bHim\b/g,'Her').replace(/\bhim\b/g,'her').replace(/\bHis\b/g,'Her').replace(/\bhis\b/g,'her').replace(/\bhimself\b/g,'herself');}
+  function toSingle(t){return String(t).replace(/Your partner/g,'Someone you’re close to').replace(/your partner/g,'someone you’re close to');}
+  function W(her,his,partner){if(AUD==='man')return his;if(AUD==='woman')return PARTNER==='she'?toShe(her):her;return PARTNER==='single'?toSingle(partner):partner;}
 
-  // 3-pattern system, locked 5 Sept 2026: Explorer retired (kept sliding into
-  // Wanderer's territory, see reference_touch_pattern_differentiation_libido_fairy_comparison.md).
-  // These map to the REAL live Kit tags/sequences, replacing a stale map that
-  // still pointed at the old retired Flame/Armour/Signal/Current names, which
-  // meant every Operator/Explorer/Wanderer result went completely untagged and
-  // unsequenced. Fixed same session this was caught.
-  var PATTERN_TAG={Holder:20988556,Operator:23079697,Wanderer:23079700};
-  var STATE_TAG={'Braced':24122590,'The Fade':24122591,'Reaching':24122592,'Melted':24122593};
-  var READY_TAG={'ready-good':24122594,'ready-wrongkind':24122595,'ready-stuck':24122596,
-                 'ready-sad':24122597,'ready-yes':24122598,'ready-now':24122599};
-  /* 28 Nov 2026: the quiz only TAGS. The Kit automations "Free gift welcome: Quiz <result>" start the result welcome, one welcome at a time. Do not add sequenceIds back here. */
-  var WELCOME_TAG={'Braced':26553561,'The Fade':26553562,'Reaching':26553563,'Melted':26553564};
-  var PATTERN_SEQ={Holder:2821038,Operator:2882951,Wanderer:2882953};
-  var PLEASURE_TAG={Sensual:20944034,Sexual:20944035,Energetic:20944036,Kinky:20944037,Shapeshifter:20944038};
-  var ORI_TAG={Leads:20994542,Receives:20994543,Switches:20994544};
-  var ID_TAG={woman:21000823,man:21000824,nb:21000825,pref:21000826};
-  var STAGE_TAG={quiet:21270730,brace:21270733,gone:21270734,fade:22521332,reach:22906972,more:23135504};
-  // Desire Style, added 22 Sept 2026: responsive vs spontaneous desire (Basson 2000,
-  // Nagoski's Come As You Are). Third scored, fully revealed layer, same treatment as
-  // Pattern and Pleasure Language, not internal-only like Stage.
-  var DESIRE_TAG={Responsive:23818344,Spontaneous:23818347};
-  var AUD={
-    woman:{tag:20994349,line:"Work with Juliette",door:"Work With Me",href:"/work-with-me",cta:"Show me how to work with Juliette",
-      blurb:"One to one with me, for women coming home to their own body, their own sensation, and their own yes.",
-      foryou:["Touch has gone quiet, careful, or routine","You feel less than you used to, and you want it back","You are ready to stop performing fine and actually land"],
-      free:{title:"One Touch",blurb:"Seven days, your own hands, to feel your pattern instead of just knowing it. £97, and it's exactly where I'd have you begin.",href:"/one-touch",cta:"Start One Touch"}},
-    man:{tag:20994350,line:"Work with Juliette",door:"Work With Me",href:"/work-with-me",cta:"Show me how to work with Juliette",
-      blurb:"One to one with me, for men learning to feel what they have been bracing against, and close the distance before it becomes permanent.",
-      foryou:["She gets quieter and you don't know why","You have read the books and done the listening","You want your body to catch up to the effort"],
-      free:{title:"The Unspoken Distance",blurb:"For men who love women they can no longer reach. What is happening in her body, and how to reach her again. £97.",href:"/the-unspoken-distance",cta:"See The Unspoken Distance"}},
-    couple:{tag:20994351,line:"Work with Juliette",door:"Work With Me",href:"/work-with-me",cta:"Show me how to work with Juliette",
-      blurb:"My deep container for two people who love each other and lost the language to reach each other.",
-      foryou:["You are polite, you co-parent, you share a bed","The reaching between you has stopped landing","You want the spark back, and the safety underneath it"],
-      free:{title:"One Touch",blurb:"Seven days, your own hands, before you bring anyone else in. £97.",href:"/one-touch",cta:"Start One Touch"}},
-    self:{tag:21000827,line:"Work with Juliette",door:"Work With Me",href:"/work-with-me",cta:"Show me how to work with Juliette",
-      blurb:"One to one with me, for changing the pattern you have already named. Wherever touch went quiet, this is the way back.",
-      foryou:["Touch has gone quiet, careful, or routine","You've done the courses and the therapy and it still hasn't landed","You want the work that reaches the body, not just the mind"],
-      free:{title:"One Touch",blurb:"Seven days, your own hands, to feel your pattern instead of just knowing it. £97.",href:"/one-touch",cta:"Start One Touch"}}
-  };
+  // ===== the 11 screens =====
+  // t:'dial' gives a 0..1 value; t:'tap' gives a state (B F R M) or null. key = where it is stored.
+  function SCREENS(){return [
+    {t:'tap',key:'s1',img:'/touch-embrace-bw.jpg',
+      q:W('You’re at the kettle making tea. He comes up behind you, grabs you and spins you round.',
+          'You come up behind her at the kettle, grab her and spin her round. Your body…',
+          'You’re at the kettle making tea. Your partner comes up behind you, grabs you and spins you round.'),
+      a:AUD==='man'?[
+        ['is already braced for her to pull away.','B'],
+        ['goes through the motions. It’s just what we do.','F'],
+        ['We don’t really do that any more.','F'],
+        ['wants her to spin back to me, and she rarely does.','R'],
+        ['lights up. This is one of my favourite things about us.','M']]:[
+        ['I laugh. This is one of my favourite things about us.','M'],
+        [W('I laugh, and then I want him to slow down and actually hold me.','','I laugh, and then I want them to slow down and actually hold me.'),'R'],
+        ['I tense. I wasn’t ready for that.','B'],
+        ['I’d go along with it, waiting to see where it’s heading.','B'],
+        ['We don’t really do that any more.','F']]},
+    {t:'dial',key:'d2',short:W('His hand on your cheek','Her hand on your chest','A hand on your cheek'),img:'/touch-heart-hands-bw.jpg',
+      q:W('He catches your eye across the room, walks over slowly, and rests his hand on your cheek.',
+          'She catches your eye across the room, walks over slowly, and rests her hand on your chest.',
+          'Your partner catches your eye across the room, walks over slowly, and rests a hand on your cheek.')},
+    {t:'dial',key:'d3',short:'“Can I hold you for a minute?”',img:'/touch-hand-heart.jpg',
+      q:W('He asks, “Can I hold you for a minute?” You say yes. He holds you, and doesn’t move.',
+          'She asks, “Can I hold you for a minute?” You say yes. She holds you, and doesn’t move.',
+          'Your partner asks, “Can I hold you for a minute?” You say yes. They hold you, and don’t move.')},
+    {t:'dial',key:'d4',short:'The brush in the hallway',img:'/touch-hand-back.jpg',
+      q:W('He passes you in the hallway, and his hand brushes the small of your back without stopping.',
+          'She passes you in the hallway, and her hand brushes your back without stopping.',
+          'Your partner passes you in the hallway, and their hand brushes the small of your back without stopping.')},
+    {t:'tap',key:'s5',img:'/touch-neck-demo.jpg',
+      q:W('You’re answering an email on your phone. He kisses the back of your neck.',
+          'You’re answering an email on your phone. She kisses the back of your neck.',
+          'You’re answering an email on your phone. Your partner kisses the back of your neck.'),
+      a:[
+        ['Everything stops. I feel it right down my spine.','M'],
+        [W('I tilt my head and give him more of it.','I turn round and kiss her back.','I tilt my head and give them more of it.'),'M'],
+        [W('I turn round and kiss him back.','I wonder straight away if it means more, and I don’t ask.','I turn round and kiss them back.'),W('M','R','M')],
+        ['I notice it and carry on with what I’m doing.','F'],
+        ['It’s nice. Not much actually happens in my body.','F'],
+        ['I flinch. I wasn’t expecting it.','B']]},
+    {t:'dial',key:'d6',short:W('His hand on your hip in bed','Reaching for her in bed','A hand on your hip in bed'),img:'/touch-grey-cloth.jpg',
+      q:W('Lights off, in bed. He slides his hand onto your hip and pulls you towards him.',
+          'Lights off, in bed. You reach for her hip and pull her towards you.',
+          'Lights off, in bed. Your partner slides a hand onto your hip and pulls you towards them.')},
+    {t:'tap',key:'s7',img:'/touch-bw.jpg',
+      q:'You were touched yesterday. <em>Did you feel it?</em>',
+      a:[
+        ['None that I can remember.','B'],
+        ['More than I wanted. I was relieved when it stopped.','B'],
+        ['The functional kind. A peck, a hand on a shoulder, passing something over.','F'],
+        ['Hands on me for a while, and my mind was somewhere else.','F'],
+        ['Sex, and hardly any touch outside it.','R'],
+        ['A long hug, or my hand held, and I actually felt it.','M'],
+        ['Plenty, and it was good. I’d happily have more.','M']]},
+    {t:'tap',key:'s8',img:'/touch-grey-chest.jpg',
+      q:W('Picture tonight. Which text would you most love from him?','Picture tonight. Which text would you most love from her?','Picture tonight. Which text would you most love from your partner?'),
+      a:[
+        [W('“I’ve run you a bath. Take your time. Nothing else needed tonight.”','“Dinner’s sorted. Put your feet up. Nothing else needed tonight.”','“I’ve run you a bath. Take your time. Nothing else needed tonight.”'),'B'],
+        [W('“Come here when you’re home. I just want to hold you.”','“Come here when you’re home. I want to hold you.”','“Come here when you’re home. I just want to hold you.”'),'F'],
+        ['“Tell me one thing you’d love tonight. I’m listening.”','R'],
+        ['“I can’t stop thinking about you. Get home.”','M']]},
+    {t:'tap',key:'s9',img:'/touch-grey-cloth-2.jpg',
+      q:W('It’s eleven at night, and he asks what you like. You…','It’s eleven at night, and she asks what you like. You…','It’s eleven at night, and your partner asks what you like. You…'),
+      a:[
+        ['change the subject. I’d rather not go there.','B'],
+        [W('can’t remember the last time he asked.','can’t remember the last time she asked.','can’t remember the last time they asked.'),'F'],
+        [W('laugh it off. “Surprise me.” “Whatever you’re doing is good.”','turn it round. “Whatever you like.”','laugh it off. “Surprise me.” “Whatever you’re doing is good.”'),'R'],
+        ['go completely blank.','R'],
+        [W('tell him, and it turns into a good conversation.','tell her, and it turns into a good conversation.','tell them, and it turns into a good conversation.'),'M']]},
+    {t:'tap',key:'s10',img:'/touch-neck-back.jpg',
+      q:'The one you’d only type into Google <em>at 1am:</em>',
+      a:SELF==='man'?[
+        [{she:'“Why does she pull away when I hug her?”',he:'“Why does he pull away when I hug him?”',they:'“Why do they pull away when I hug them?”',single:'“Why do they pull away when I hug them?”'}[PARTNER],'B'],
+        ['“Why don’t I feel much any more when we’re close?”','F'],
+        [{she:'“How do I even know if my wife likes this?”',he:'“How do I even know if he likes this?”',they:'“How do I even know if they like this?”',single:'“How do I even know if they like what I do?”'}[PARTNER],'R'],
+        ['“Is it normal to want more when it’s already good?”','M']]:[
+        [W('“Why do I pull away when he hugs me?”','','“Why do I pull away when they hug me?”'),'B'],
+        ['“What is wrong with me? Why don’t I want it any more?”','F'],
+        ['“Why can’t I just say what I want?”','R'],
+        ['“Is it normal to want more when it’s already good?”','M']]},
+    {t:'tap',key:'s11',img:'/touch-cloth.jpg',k:'Last one',
+      q:W('A year from now, nothing has changed. Touch between you is exactly as it is tonight. <em>Your body…</em>','A year from now, nothing has changed. Touch between you is exactly as it is tonight. <em>Your body…</em>','A year from now, nothing has changed. Touch between you is exactly as it is tonight. <em>Your body…</em>'),
+      a:[['is fine with that.','fine'],['sinks a little.','sinks'],['goes heavy, and carries on anyway.','sad'],['says no. Not another year of this.','now'],['wants more. What we have is good, and I know it can go further.','more']]}
+  ];}
 
-  var PLEASURE={
-    Sensual:{name:"The Sensual",short:"Sensual",
-      res:"You absorb touch. The flicker of candlelight, the smell of their skin, the texture of sheets against your thighs. Your body responds to beauty, to detail, to the slow unfolding of sensation. You want to be melted into, slowly.",
-      tease:"You don't just feel touch, you absorb it: the light, the scent, the slow unfolding of it all.",
-      desc:"You don't just feel touch. You absorb it. The flicker of candlelight, the smell of their skin, the texture of sheets against your thighs. Your body responds to beauty, to detail, to the slow unfolding of sensation. You don't just want connection. You want to be melted into, slowly.",
-      open:"You don't just feel touch. You absorb it.",
-      mid:"The flicker of candlelight, the smell of their skin, the texture of sheets against your thighs. Your body responds to beauty, to detail, to the slow unfolding of sensation.",
-      close:"You don't just want connection. You want to be melted into, slowly.",
-      turnons:["A slow build, no rushing to the finish","Candlelight, scent, music, texture","Full-body touch, not a straight line","Being savoured, like you're being tasted","Anticipation stretched until you can barely stand it"],
-      shadow:"You can need the conditions just right, the light, the mood, the time, before you'll let go. When it's rushed or plain, you quietly close, and desire ends up waiting for a stage that rarely gets set."},
-    Sexual:{name:"The Sexual",short:"Sexual",
-      res:"Direct. Honest. No fluff, no performance. You don't need a long warm-up, you want to feel it now. Raw, real, unfiltered. You crave physical connection that does not apologise for its intensity, and you own what you want, out loud. You just want it met.",
-      tease:"Direct, honest, no fluff. You don't need a long warm-up, you want it met.",
-      desc:"Direct. Honest. No fluff, no performance. You don't need a long warm-up, you want to feel it now. Raw, real, unfiltered. You crave physical connection that does not apologise for its intensity, and you own what you want, out loud. You just want it met.",
-      open:"Direct. Honest. No fluff, no performance.",
-      mid:"You don't need a long warm-up, you want to feel it now. Raw, real, unfiltered. You crave physical connection that does not apologise for its intensity, and you own what you want, out loud.",
-      close:"You just want it met.",
-      turnons:["Directness, no games","Skin on skin, now","Being wanted openly, and told so","Heat over elaborate staging","A partner who acts the moment they feel it"],
-      shadow:"Your directness can get read as too much, and if a partner needs slow warmth first, you can take it as rejection, pull back, and stop reaching altogether."},
-    Energetic:{name:"The Energetic",short:"Energetic",
-      res:"You feel everything, even in stillness. Your arousal lives in the invisible: the pause, the pulse, the moment before contact. You don't need touch to feel lit up. You need space, presence, attunement. Anticipation is where it starts for you.",
-      tease:"You feel everything, even in stillness, the charge lives in the pause before contact.",
-      desc:"You feel everything, even in stillness. Your arousal lives in the invisible: the pause, the pulse, the moment before contact. You don't need touch to feel lit up. You need space, presence, attunement. You are the blueprint of anticipation.",
-      open:"You feel everything, even in stillness.",
-      mid:"Your arousal lives in the invisible: the pause, the pulse, the moment before contact. You don't need touch to feel lit up. You need space, presence, attunement.",
-      close:"You are the blueprint of anticipation.",
-      turnons:["The charge before a single touch","Eye contact that says everything","Teasing, space, the delicious almost","Being felt from across a room","A partner who slows right down and tunes in"],
-      shadow:"You feel every off-note too. The smallest misattunement makes you brace and disappear up into your head, right at the moment you most want to be reached."},
-    Kinky:{name:"The Kinky",short:"Kinky",
-      res:"What turns you on is the dynamic underneath the act: power, trust, tension, a little taboo. It's about permission. You come alive in the unknown, in the pause before the command. This wiring is devotional.",
-      tease:"It was never about the act. It's about the dynamic underneath it: power, trust, permission.",
-      desc:"This isn't about performance, it's about permission. What turns you on is not only the act, it is the dynamic underneath: power, trust, tension, a little taboo. You come alive in the unknown, in the pause before the command. This wiring isn't dangerous, it's devotional.",
-      open:"This isn't about performance, it's about permission.",
-      mid:"What turns you on is not only the act, it is the dynamic underneath: power, trust, tension, a little taboo. You come alive in the unknown, in the pause before the command.",
-      close:"This wiring isn't dangerous, it's devotional.",
-      turnons:["Power play, given or taken","Trust deep enough to hand over control","A little taboo, a little edge","Being told what to do, or telling them","Ritual, restraint, the charge of the unknown"],
-      shadow:"You can hide this whole part of yourself for fear of being judged, and settle for a version you never wanted, quietly starving for a charge you never let yourself ask for."},
-    Shapeshifter:{name:"The Shapeshifter",short:"Shapeshifter",
-      res:"You are fluent in many languages of turn-on. You are layered, holding many at once. You want it all, and you can hold it: the tease, the tenderness, the rawness, the sacred, the unexpected. You don't want to choose. You want to be met in your full spectrum.",
-      tease:"You're fluent in many languages of turn-on, and you refuse to choose just one.",
-      desc:"You are fluent in many languages of turn-on. You are layered, holding many at once. You want it all, and you can hold it: the tease, the tenderness, the rawness, the sacred, the unexpected. You don't want to choose. You want to be met in your full spectrum.",
-      open:"You are fluent in many languages of turn-on.",
-      mid:"You are layered, holding many at once. You want it all, and you can hold it: the tease, the tenderness, the rawness, the sacred, the unexpected.",
-      close:"You don't want to choose. You want to be met in your full spectrum.",
-      turnons:["Variety, surprise, range","Tenderness one night, edge the next","A partner who can meet every side of you","Never being boxed into one mode","The unexpected shift, mid-moment"],
-      shadow:"You thrive on variety, so a partner with only one way in can leave you starving, and because you can meet anyone's flavour, you can lose track of what you actually want, and end up unmet in the shuffle."}
-  };
-
-  var PATTERN={
-    Holder:{name:"The Holder",short:"Holder",
-      resultLine:"You naturally pay attention to everyone else.",
-      desc:"You're loving, attentive and dependable. You notice what people need and you're often the one keeping things running smoothly. That can follow you into intimacy, where you may notice your partner's experience before you've checked in with your own.",
-      origin:"You learned early that being needed was safer than being wanted, so you got fluent in everyone else and never learned to read yourself.",
-      strength:"You love deeply and notice the people you're with.",
-      growthEdge:"Staying with what you want while you're with someone else.",
-      more:"Receiving deeply, without immediately turning your attention back to them.",
-      question:"What do I want when I stop tracking everyone else?"},
-    Operator:{name:"The Operator",short:"Operator",
-      resultLine:"You're capable. You know how to make things happen.",
-      desc:"You solve things, make decisions and keep moving. When life needs handling, you handle it. That capability can follow you into intimacy, where it's sometimes easier to do something than slow down enough to feel what's actually happening.",
-      origin:"Somewhere along the way, doing became the only feeling you trusted. If you could handle it, you were safe. If you could fix it, you never had to feel it.",
-      strength:"You're highly capable, and things get done because of you.",
-      growthEdge:"Staying with what you feel instead of moving on to the next thing.",
-      more:"Feeling deeply, without needing to manage what happens next.",
-      question:"What can I feel when I don't have to do anything with it?"},
-    Wanderer:{name:"The Wanderer",short:"Wanderer",
-      resultLine:"You want depth and real connection.",
-      desc:"Surface-level intimacy isn't really what you're after. You want to feel something. But sometimes when touch, emotion, vulnerability or sensation intensifies, your attention wanders. Your body can still be there while you've gone somewhere else.",
-      origin:"At some point feeling everything stopped being safe, so your body found its own workaround: show up, and leave anyway.",
-      strength:"You want real depth, and you keep reaching for it.",
-      growthEdge:"Staying with what you want to experience, especially as it intensifies.",
-      more:"Staying, all the way through, instead of leaving right when it gets good.",
-      question:"Can I feel this and still be here?"}
-  };
-
-  var DESIRE={
-    Responsive:{name:"Responsive"},
-    Spontaneous:{name:"Spontaneous"}
-  };
-
-  var STAGE={
-    quiet:{name:"The Quiet",kicker:"Where you are right now",
-      head:"Your touch went quiet.",
-      res:"Touch is still happening between you. Nothing dramatic went wrong. Something about it went flat, like you're moving past each other instead of toward each other. Often it's a mismatch: you're reaching in a language the other person can't quite receive, and neither of you knew the languages existed.",
-      desc:"Touch is still happening between you. Nothing dramatic has gone wrong, but something about it has gone flat, like you're moving past each other rather than toward each other. Usually this is a mismatch: you're reaching in a language the other person can't quite receive, and neither of you knew the languages existed.",
-      part:"Your wiring above is Part 1 of The Touch Reset: meet what's running you. For The Quiet, that's often enough on its own. Read it together, and let it do the work.",
-      pitchLine:"Whenever you're ready to go deeper"},
-    brace:{name:"The Brace",kicker:"Where you are right now",
-      head:"Your body braces.",
-      res:"The half-second before contact, your jaw sets and your back tightens. You already know how this goes before it's started. Your body has learned to anticipate. From the outside you can look present while you're somewhere else entirely on the inside.",
-      desc:"The half-second before contact, your jaw sets, your back tightens, you already know how this goes before it's even started. Your body has learned to anticipate. This is the stage where you can look present from the outside and be somewhere else entirely on the inside.",
-      part:"Knowing your wiring (Part 1) isn't enough here on its own. Structured communication comes next, Part 2: a container where you can say what's true without either of you having to fix it. Touch dates and rituals follow once that's in place.",
-      pitchLine:"Start here: structured communication first"},
-    gone:{name:"The Gone",kicker:"Where you are right now",
-      head:"The touch has gone.",
-      res:"No single decision was made. Somewhere along the way your body made a quiet agreement, and nobody interrupted it in time. The distance has started to feel like the relationship itself, and there's grief underneath it, even if neither of you says the word.",
-      desc:"No single decision was made. Somewhere along the way your body made a quiet agreement, and nobody interrupted it in time. The distance has started to feel like the relationship itself, and there's grief underneath it, even if neither of you says the word.",
-      part:"This calls for all four parts of The Touch Reset, in order, with support: your wiring, structured communication, structured touch dates, and daily rituals. It's recoverable. It's just not a one-part fix.",
-      pitchLine:"This is where all four parts meet, with support"},
-    fade:{name:"The Fade",kicker:"Where you are right now",
-      head:"The wanting faded.",
-      res:"Nothing broke, and nothing braces. Touch is still on offer. Your body just doesn't reach for it anymore. The wanting went quiet before the touch did, so even when it's right there, there's no pull toward it, just a flat, polite yes. This gets mistaken for not caring. Your body stopped expecting anything from touch a long time ago.",
-      desc:"Nothing broke and nothing braces. Touch is still on offer, your body just doesn't reach for it anymore. The wanting went quiet before the touch did, so even when it's right there, there's no pull toward it, just a flat, polite yes. This gets mistaken for not caring. It's actually a body that stopped expecting anything from touch a long time ago.",
-      part:"Your wiring above matters most here. This isn't a communication pattern to talk through, it's a wanting that needs to be rebuilt in the body, in doses small enough that desire has room to show up again.",
-      pitchLine:"Start small: let wanting have room again"},
-    reach:{name:"The Reach",kicker:"Where you are right now",
-      head:"You're the one who reaches.",
-      res:"You're the one who initiates almost every time, and you're tired of it. You clearly want your partner. Wanting alone, every single time, has started to feel like a job. The touch is there if you ask for it. The reaching isn't mutual, and some part of you has started keeping score.",
-      desc:"You're the one who initiates almost every time, and you're tired of it. You clearly want your partner. It's the wanting alone, every single time, that has started to feel less like desire and more like a job. The touch is there if you ask for it. The reaching isn't mutual, and some part of you has started keeping score.",
-      part:"What's above tells you what you're wired for. It won't close the gap by itself. Structured communication, Part 2, is where you actually say the thing, I don't want to be the only one who starts this, without it turning into a fight. That's what changes who reaches first.",
-      pitchLine:"Start here: you don't have to be the only one reaching"},
-    more:{name:"The More",kicker:"Where you are right now",
-      head:"It's good. You want more.",
-      res:"You already have touch, intimacy and connection that works, at least some of the time. What you're noticing is a ceiling: a sense that depth, sensation, pleasure and aliveness could go further than they do now.",
-      desc:"You're not reaching for this because something went quiet. You already have touch, intimacy and connection that works, at least some of the time. What you're noticing is closer to a ceiling than a gap: a sense that depth, sensation, pleasure and aliveness could go further than they currently do.",
-      part:"Your wiring above still matters here. Knowing your Pattern and Pleasure Language is how you find the specific more you're actually reaching for, instead of guessing at it generically. The four parts of The Touch Reset still apply, they just point toward expansion here, not repair.",
-      pitchLine:"Start here: point what already works toward more"}
-  };
-  var STAGE_CAUTION="The tool has to match the stage. A Stage 1 fix, a date night, a holiday, one good conversation, applied to a Stage 2 or 3 situation is usually what makes couples give up on each other.";
-  var STATE={
-  'Braced':{beats:["Almost nothing is getting through.",
-                   "Not the touch, not the wanting.",
-                   "Your body took up a position a long time ago and never put it down."],
-            close:"Positions don't respond to being told to relax."},
-  'The Fade':{beats:["It starts. Your body picks it up.",
-                     "Then somewhere in the middle you're gone.",
-                     "You come back at the end and realise you missed most of it."],
-              close:"You already want it. Staying is the part nobody built."},
-  'Reaching':{beats:["You know when something isn't quite right.",
-                     "You know it while it's happening.",
-                     "Then you work out how to say it without it landing as criticism.",
-                     "By the time you've worked that out, the moment has gone."],
-              close:"You're the one closing the gap. Every time."},
-  'Melted':{beats:["A look across the kitchen.",
-                   "Your own hand on your own arm.",
-                   "Most of what passes other people by reaches you."],
-            close:"Nothing here to repair. The question at your end is range."}};
-  // The quiz scores 4 STATES (Braced / The Fade / Reaching / Melted), not the 6 STAGES in the
-  // approved copy. Each state is shown with the stage whose copy describes it. 'quiet' and
-  // 'gone' have no scored state yet, so they are never shown until scoring emits them.
-  var STATE_STAGE={'Braced':'brace','The Fade':'fade','Reaching':'reach','Melted':'more'};
-  var STATE_TAGLINE={'Braced':"almost nothing is arriving","The Fade":"it arrives and then you go","Reaching":"you feel it and you cannot ask for it","Melted":"all of it reaches you"};
-  var READY_CALL={'ready-yes':1,'ready-now':1};
-  var WANT={'want-feel':"to feel it when you are touched",'want-stay':"to stay with it instead of going somewhere else",
-            'want-ask':"to know what you want, and be able to say it",'want-more':"to be touched more often than you are",
-            'want-good':"more of what you already have"};
-  var STAGE_TAGLINE={quiet:"Nothing dramatic. Just quiet.",brace:"My body knows before my mind does.",gone:"This is just how things are now.",fade:"It's still there. It just isn't lit up right now.",reach:"You're the one who keeps closing the gap.",more:"Good already. I want more of it."};
-  var ALL=[
-["Think about yesterday. What touch actually happened?",[
- ["None that I can remember.",{f:0,s:0,a:0}],
- ["The functional kind. A peck, a hand on a shoulder, passing something over.",{f:1,s:1,a:0}],
- ["Hands on me for a while, and my mind was somewhere else for most of it.",{f:2,s:0,a:1,pat:"W"}],
- ["Hands on me for a while, and I can still feel where.",{f:4,s:4,a:2}],
- ["More than I wanted. I was relieved when it stopped.",{f:0,s:0,a:0}]],"touch-cloth.jpg"],
-
-["Someone finds the exact knot in your shoulder during a massage. What sound do you actually make?",[
- ["\"Harder.\" I ask for more before they've even let go.",{pl:"Kinky",f:3,a:3}],
- ["A long, quiet exhale, then a slow moan. I could stay right there for an hour.",{pl:"Sensual",f:4,s:4}],
- ["Depends entirely on the knot. Every one gets something different out of me.",{pl:"Shapeshifter",f:3,s:2}],
- ["A groan, and I'm already thinking about where this could go.",{pl:"Sexual",f:3,s:1}],
- ["Nothing. I go still and quiet, or ask them to go lighter.",{pl:"Energetic",f:1,s:1,a:2}]],"touch-bw.jpg"],
-
-["The hairdresser tips your head back into the sink and starts washing.",[
- ["I melt. This might be my favourite five minutes of the month.",{pl:"Sensual",f:4,s:4}],
- ["I'm hyper-aware of the moment before they touch me. I can feel the hesitation in their fingers.",{pl:"Energetic",f:4,s:3}],
- ["My head's fully in their hands and I have no control over it. I wish they'd pull a bit.",{pl:"Kinky",f:3,s:3}],
- ["My mind has gone somewhere else entirely, and it isn't the shampoo.",{pl:"Sexual",f:2,s:0,pat:"W"}],
- ["Good, and I want variety. Change the pressure, the temperature, the scent.",{pl:"Shapeshifter",f:3,s:2}]],"touch-scarf-silk-2.jpg"],
-
-["A dance partner puts a firm hand on your lower back to lead you. Your body:",[
- ["Follows differently depending on the song, honestly.",{pl:"Shapeshifter",f:3,s:2}],
- ["Loves being told where to go without a word said.",{pl:"Kinky",f:4,s:3}],
- ["Melts into it. I let them carry the whole thing.",{pl:"Sensual",f:4,s:4}],
- ["Reads the pressure of their hand like it's a whole sentence.",{pl:"Energetic",f:4,s:3}],
- ["Wants to know exactly where this is going, right now.",{pl:"Sexual",f:3,s:1}]],"touch-sequin-arm.jpg"],
-
-["You open your partner's closet, half hoping to find:",[
- ["Flogger, ropes, blindfold.",{pl:"Kinky"}],
- ["Singing bowls, essential oils, space.",{pl:"Energetic"}],
- ["Chocolate, candle, feathers, massage oil, soft blanket.",{pl:"Sensual"}],
- ["Lingerie, a toy to be used together.",{pl:"Sexual"}],
- ["All of the above.",{pl:"Shapeshifter"}]],"touch-lace-closet-bw.jpg"],
-
-["A friend hugs you goodbye and holds on a beat longer than you expected.",[
- ["I sink into it.",{s:4,f:3}],
- ["I pat their back.",{s:1,f:1,pat:"O"}],
- ["I go stiff. I don't know what to do with a long hug.",{s:0,f:0}],
- ["I hold on tighter than I meant to.",{s:3,f:3}],
- ["I'm already thinking about the drive home.",{s:0,f:1,pat:"W"}]],"touch-reset-quiz-bw.jpg"],
-
-["Your partner comes up behind you in the kitchen, grabs you and spins you round.",[
- ["I laugh. This is one of my favourite things about us.",{f:4,s:3}],
- ["I laugh, and then I want them to slow down and actually hold me.",{f:3,s:2,a:1}],
- ["I tense. I wasn't ready for that.",{f:0,s:0}],
- ["We don't really do that any more.",{f:0,s:0}],
- ["I'd go along with it, waiting to see where it's heading.",{f:1,s:1,pat:"H"}]],"touch-grey-cloth-2.jpg"],
-
-["Your partner kisses the back of your neck while you're doing something else. What happens?",[
- ["Everything stops. I feel it right down my spine.",{f:4,s:3}],
- ["I tilt my head and give them more of it.",{f:4,s:4,a:3}],
- ["I notice it and carry on with what I'm doing.",{f:1,s:0,pat:"W"}],
- ["I flinch. I wasn't expecting it.",{f:0,s:0}],
- ["It's nice. Not much actually happens in my body.",{f:1,s:1}],
- ["I turn round and kiss them back.",{f:3,s:2,pat:"O"}]],"touch-neck-back.jpg"],
-
-["Run one finger slowly up and down the inside of your wrist. What happens?",[
- ["A yes, and I don't want to take my finger away.",{f:4,s:4}],
- ["A yes. It goes further up my arm than I expected.",{f:4,s:3}],
- ["Nothing much. Just a finger on skin.",{f:1,s:1}],
- ["A no. I stop straight away. I don't much like touching myself.",{f:0,s:0}],
- ["I can't tell. I don't know what I'm meant to be feeling.",{f:1,s:1}],
- ["I read it and carried on.",{f:0,s:0}]],"touchfingers.JPG"],
-
-["You've had a hard day and you're on your own.",[
- ["I put my own hand on my chest, or my belly, and stay there a minute.",{f:3,s:3}],
- ["I pour a drink.",{f:0,s:0}],
- ["I get on with the next thing.",{f:0,s:0,pat:"O"}],
- ["I call someone.",{f:1,s:1,pat:"H"}],
- ["I go quiet and wait for it to pass.",{f:0,s:1,pat:"W"}]],"touch-grey-chest.jpg"],
-
-["Your partner asks you straight out: how do you want me to touch you?",[
- ["I tell them, in detail.",{a:4}],
- ["I show them rather than say it.",{a:3,pat:"O"}],
- ["I say \"whatever you like\".",{a:0,pat:"H"}],
- ["I go blank. I don't know what I'd ask for.",{a:0}],
- ["I say something safe, rather than the thing I actually want.",{a:1,pat:"H"}],
- ["I feel put on the spot and change the subject.",{a:0}]],"dyad-hands.jpg"],
-
-["What would you most want?",[
- ["To feel it when I'm touched. Really feel it.",{tag:"want-feel"}],
- ["To stay with it, instead of my mind going somewhere else.",{tag:"want-stay"}],
- ["To know what I want, and be able to say it.",{tag:"want-ask"}],
- ["To be touched more often than I am.",{tag:"want-more"}],
- ["It's already good. I want more of the same.",{tag:"want-good"}]],"touch-grey-cloth.jpg"],
-
-["Picture the touch in your life exactly as it is now, twelve months from today. What happens in you?",[
- ["Fine, honestly. It's good, and I'd take more of the same.",{tag:"ready-good"}],
- ["I'd survive it. It's just never quite what I want, and I couldn't tell you what I'd ask for instead.",{tag:"ready-wrongkind"}],
- ["Something sinks. Then I think, how would I even bring this up?",{tag:"ready-stuck"}],
- ["It makes me sad, and then I carry on, because what else is there.",{tag:"ready-sad"}],
- ["No. I'd rather have the awkward conversation than another year of this.",{tag:"ready-yes"}],
- ["I can't do another year. I want to start now.",{tag:"ready-now"}]],"touch-pulling-feet.jpg"]
-];
-  var TOTAL=ALL.length; // 13
-  function phaseFor(idx){ if(idx===0)return"First, yesterday"; if(idx<5)return"Part one \u00b7 how you're wired"; if(idx<11)return"Part two \u00b7 what happens when you're touched"; return"Last two questions"; }
-  function phaseExplain(idx){
-    if(idx===0)return"No thinking. Just what actually happened.";
-    if(idx<5)return"What your body already says yes to.";
-    if(idx<11)return"Only what actually happens in your body.";
-    return"Where you want it, and what it costs to stay here.";
+  // ===== scoring (pure, testable) =====
+  // input: {aud, dials:{d2:{v,peak,wait},...}, taps:{s1:'B',...}}
+  var ORDER=['B','F','R','M'];
+  var NAME={B:'The Brace',F:'The Fade',R:'The Reach',M:'The Melt'};
+  function word(v){return Math.min(5,Math.floor(v*6));}
+  function score(inp){
+    var p={B:0,F:0,R:0,M:0};
+    ['d2','d3','d4','d6'].forEach(function(k){var d=inp.dials[k];if(!d||d.v==null)return;var w=word(d.v);
+      if(w===0)p.B++;else if(w===1)p.F++;else if(w>=4)p.M++;
+      if(d.peak!=null&&d.peak>=.5&&d.peak-d.v>=.2)p.F++;
+      if(d.wait!=null&&d.wait>4500)p.R++;});
+    ['s1','s5','s7','s8','s9'].forEach(function(k){var s=inp.taps[k];if(s&&p[s]!=null)p[s]++;});
+    var t10=inp.taps.s10;if(t10&&p[t10]!=null)p[t10]+=2;
+    var best=ORDER[0];ORDER.forEach(function(s){if(p[s]>p[best])best=s;}); // strict >, so a tie keeps the earlier
+    return {state:best,points:p};
   }
-  var i=0,answers=new Array(TOTAL).fill(null),locked=false,audience='self',context='self',identity='';
-  var $=function(id){return document.getElementById(id);};
-  var funnel=$('funnel'),intro=$('intro'),quiz=$('quiz'),reveal=$('reveal'),resultPage=$('resultPage');
-  function pad(n){return n<10?'0'+n:''+n;}
-  var cardBg=$('cardBg');
-  function setCardBg(file){
-    if(!cardBg)return;
-    if(!file){cardBg.classList.remove('on');cardBg.style.backgroundImage='';return;}
-    cardBg.style.backgroundImage='url(\''+file+'\')';
-    cardBg.classList.add('on');
+  // the extra reading from the meter (no points)
+  function insight(inp){
+    var V=function(k){var d=inp.dials[k];return d&&d.v!=null?d.v:null;};
+    var TV={B:0,F:.2,R:.5,M:1};
+    var dv=['d2','d3','d4','d6'].map(V).filter(function(x){return x!=null;});
+    var surprise=[];if(inp.taps.s1&&TV[inp.taps.s1]!=null)surprise.push(TV[inp.taps.s1]);if(inp.taps.s5&&TV[inp.taps.s5]!=null)surprise.push(TV[inp.taps.s5]);
+    var seen=[V('d2'),V('d3')].filter(function(x){return x!=null;});
+    var avg=function(a){return a.length?a.reduce(function(s,x){return s+x;},0)/a.length:null;};
+    if(dv.length&&dv.every(function(x){return word(x)<=1;}))return W('You’re being touched. Almost none of it is arriving.','You’re being touched. Almost none of it is arriving.','You’re being touched. Almost none of it is arriving.');
+    if(dv.length&&dv.every(function(x){return word(x)>=4;})&&surprise.every(function(x){return x>=1;}))return 'All of it is reaching you.';
+    var sa=avg(surprise),se=avg(seen);
+    if(sa!=null&&se!=null&&se-sa>=.35)return 'When touch surprises you, your body braces. When you see it coming, or you’re asked, you can feel it. It’s not touch you can’t feel. It’s touch that surprises you.';
+    if(V('d3')!=null&&V('d6')!=null&&word(V('d3'))>=4&&word(V('d6'))<=1)return 'You can feel touch that asks for nothing. Touch that might lead somewhere, you leave.';
+    return '';
   }
 
-
-  // ===== Dark quiz v3, 27 Oct 2026: six touches + her own questions (shortened) + mirror =====
-  var DQ_RESULT=null;
-  function T(n,o){try{if(typeof gtag==='function')gtag('event',n,o||{});}catch(e){}}
-  // felt reaction: six touches on the dial
-  var PICS=[
-    {img:'/touch-lace-closet-bw.jpg',line:'Black lace,<br><em>against your skin.</em>',pl:'Sexual'},
-    {img:'/touch-scarf-silk-2.jpg',line:'Silk,<br><em>sliding slowly across you.</em>',pl:'Sensual'},
-    {img:'/touch-singing-bowl.jpg',line:'A singing bowl,<br><em>humming over you.</em>',pl:'Energetic'},
-    {img:'/touch-rope-feet.jpg',line:'Rope,<br><em>wound slowly round your ankles.</em>',pl:'Kinky'},
-    {img:'/touch-alex-behind.jpg',pos:'48% center',line:'A kiss on your neck,<br><em>from behind.</em>',pl:'Sexual'},
-    {img:'/touch-hand-heart.jpg',line:'A hand, resting<br><em>on your heart.</em>',pl:'Energetic'}
-  ];
-  // how she's wired: Juliette's own questions, shortened. These ask what she WANTS,
-  // so a woman who is shut down right now still shows her wiring.
-  var WIRE=[
-    {k:'Quick, don’t think',q:'Someone finds the knot<br><em>in your shoulder. You…</em>',img:'/touch-grey-chest.jpg',key:'w1',a:[
-      ['melt with a long, slow moan. Take your time.','Sensual'],
-      ['groan, and want their hands lower. Now.','Sexual'],
-      ['feel it through your whole body before they even press','Energetic'],
-      ['want them to press harder, and tell you to stay still','Kinky'],
-      ['want all of it. Soft, then deep, then something new.','Shapeshifter']]},
-    {k:'Quick, don’t think',q:'The hairdresser tips your head<br><em>back into the sink.</em>',img:'/touch-neck-back.jpg',key:'w2',a:[
-      ['I melt into the warm water, the scent, their fingers','Sensual'],
-      ['my mind goes straight to bed','Sexual'],
-      ['I feel the charge before their hands even land','Energetic'],
-      ['I want them to take a fistful and pull, a little','Kinky'],
-      ['I want it different every time. Gentle, firm, surprise me.','Shapeshifter']]},
-    {k:'Quick, don’t think',q:'You’re dancing. A firm hand on your lower back<br><em>leads you. Your body…</em>',img:'/touch-hand-back.jpg',key:'w3',a:[
-      ['loves handing over control','Kinky'],
-      ['melts, and savours every slow step','Sensual'],
-      ['feels the charge between you before you even move','Energetic'],
-      ['wants to skip the dance and go home','Sexual'],
-      ['wants to lead one song and follow the next','Shapeshifter']]},
-    {k:'Be honest',q:'Your partner’s closet.<br><em>You’re half hoping to find…</em>',img:'/touch-lace-closet-bw.jpg',key:'w4',a:[
-      ['rope, a blindfold, something to obey','Kinky'],
-      ['candles, oils, feathers, silk','Sensual'],
-      ['lingerie, and a toy for two','Sexual'],
-      ['singing bowls, and space','Energetic'],
-      ['all of it. A different thing every night.','Shapeshifter']]}
-  ];
-  // 29 Oct: her own "where did the touch go" scenes (cut in the October
-  // shortening) replace the abstract pattern tap. Answers word for word from her
-  // ALL bank; the value is her pattern tag (H Holder, O Operator, W Wanderer, - none).
-  var SCENES=[
-    {k:'Be honest',q:'Think about yesterday.<br><em>What touch actually happened?</em>',img:'/touch-heart-hands-bw.jpg',key:'s1',a:[
-      ['None that I can remember.','-'],
-      ['The functional kind. A peck, a hand on a shoulder, passing something over.','-'],
-      ['Hands on me for a while, and my mind was somewhere else for most of it.','W'],
-      ['Hands on me for a while, and I can still feel where.','-'],
-      ['More than I wanted. I was relieved when it stopped.','-']]},
-    {k:'Picture it',q:'Your partner comes up behind you in the kitchen,<br><em>grabs you and spins you round.</em>',img:'/touch-embrace-bw.jpg',key:'s2',a:[
-      ["I laugh. This is one of my favourite things about us.",'-'],
-      ['I laugh, and then I want them to slow down and actually hold me.','-'],
-      ["I tense. I wasn't ready for that.",'-'],
-      ["We don't really do that any more.",'-'],
-      ["I'd go along with it, waiting to see where it's heading.",'H']]},
-    {k:'Picture it',q:'Your partner kisses the back of your neck<br><em>while you’re doing something else.</em>',img:'/touch-neck-demo.jpg',key:'s3',a:[
-      ['Everything stops. I feel it right down my spine.','-'],
-      ['I tilt my head and give them more of it.','-'],
-      ["I notice it and carry on with what I'm doing.",'W'],
-      ["I flinch. I wasn't expecting it.",'-'],
-      ["It's nice. Not much actually happens in my body.",'-'],
-      ['I turn round and kiss them back.','O']]}
-  ];
-  var TAPS={
-    pattern:{k:'Three quick ones',q:'When touch isn’t quite right,<br><em>you…</em>',img:'/touch-bw.jpg',key:'pattern',a:[
-      ['hold it all together','Holder'],['fix it and move on','Operator'],['drift somewhere else','Wanderer']]},
-    gap:{k:'Two more',q:'What do you<br><em>most want?</em>',img:'/touch-grey-cloth.jpg',key:'gap',a:[
-      ['to really feel it','want-feel'],['to stay with it','want-stay'],['to know what I want, and say it','want-ask'],['more of it','want-more'],['more of the good','want-good']]},
-    ask:{k:'Nearly there',q:'They ask how you want<br><em>to be touched. You…</em>',img:'/touch-grey-cloth-2.jpg',key:'ask',a:[
-      ['tell them, in detail','ask-tell'],['show them','ask-show'],['say something safe','ask-safe'],['go blank','ask-blank']]},
-    ready:{k:'Last one',q:'Your touch, exactly like this,<br><em>a year from now.</em>',img:'/touch-cloth.jpg',key:'ready',a:[
-      ['fine, the same again','ready-good'],['never quite right','ready-wrongkind'],['something sinks','ready-stuck'],['sad, then I carry on','ready-sad'],['I’d rather have the awkward conversation','ready-yes'],['I want to start now','ready-now']]}
-  };
-  // the running order
-  // the mirror sits at the halfway point, straight after the six touches (29 Oct, her yes); it replaces the old Halfway screen
-  var STEPS=[{t:'pic',i:0},{t:'pic',i:1},{t:'pic',i:2},{t:'tap',d:WIRE[0]},{t:'tap',d:WIRE[1]},
-             {t:'pic',i:3},{t:'pic',i:4},{t:'pic',i:5},
-             {t:'mirror'},
-             {t:'tap',d:WIRE[2]},{t:'tap',d:WIRE[3]},
-             {t:'tap',d:SCENES[0]},{t:'tap',d:SCENES[1]},{t:'tap',d:SCENES[2]},{t:'tap',d:TAPS.gap},{t:'tap',d:TAPS.ask},
-             {t:'tap',d:TAPS.ready}];
-  var COUNTED=STEPS.filter(function(x){return x.t==='pic'||x.t==='tap';}).length;
+  // ===== result copy =====
+  var HEAD={
+    B:{her:'You’re being touched. Your body is bracing against it.',his:'You’re touching her. Your body is braced for the no.'},
+    F:{her:'You’re being touched. You’re not feeling it.',his:'You’re being touched. You’re not feeling it.'},
+    R:{her:'You’re feeling it. You can’t ask for it.',his:'You’re feeling it. You can’t ask for it.'},
+    M:{her:'You’re feeling it, and you want more.',his:'You’re feeling it, and you want more.'}};
+  // her readings: lines word for word from the book, Ch 2 to 5
+  var BOOK={
+    B:{ch:2,src:'From Chapter 2, The Brace',lines:['This is The Brace.','The half second before contact, your jaw sets and your back tightens. You already know how this goes before it has started. Your body has learned to anticipate.','Whatever this is, it is not a verdict on whether you love {him}.']},
+    F:{ch:3,src:'From Chapter 3, The Fade',lines:['Registered. Filed. No charge.','This is The Fade.','Nothing has gone wrong, and nothing braces. Touch is still on offer. Your body just does not reach for it any more.','People read this as not caring. What it usually is, is a body that stopped expecting anything from Touch a long time ago.']},
+    R:{ch:4,src:'From Chapter 4, The Reach',lines:['Your body knows what it wants. It has been waiting to be asked.','This is The Reach.','You know when something is not quite right. You know it while it is happening. Then you work out how to say it without it landing as criticism.','By the time you have worked that out, the moment has gone.']},
+    M:{ch:5,src:'From Chapter 5, The Melt',lines:['This is The Melt.','You already have Touch, intimacy and connection that works, at least some of the time.','What you notice is a ceiling. A sense that depth, sensation, pleasure and aliveness could go further than they do now.','Nothing here needs repair. The question at your end is range.']}};
+  // his readings: from HIS-SIDE.md, then the Ch 11 line
+  var HIS={
+    B:{ch:'11',lines:['You reach for her already expecting her to pull away. So your body protects you before she’s even turned round.']},
+    F:{ch:'3, then Chapter 11',lines:['You’re there. Your body goes through it. Somewhere in the middle, you’re gone, and you come back at the end.']},
+    R:{ch:'4, then Chapter 11',lines:['You’re the one who starts it, nearly every time, and you’re tired. You still don’t know if she likes it, and you’ve never asked.']},
+    M:{ch:'5, then Chapter 11',lines:['It’s good. You can feel there’s more depth in it than you’ve reached yet.']}};
+  var CH11='Your presence is either regulating her or activating her. There is no neutral.';
+  var INVITE={
+    now:'You said it: not another year of this. Start tonight, with your chapter.',
+    sinks:'If a year of this makes something sink, start here. One chapter, tonight.',
+    sad:'If a year of this feels heavy, start here. One chapter, tonight.',
+    fine:'When you’re ready, your chapter is waiting.',
+    more:'You already have something good. Your chapter shows you how far it can go.'};
+  var ROAD=[['T','Tune in','What is my body already doing?'],['O','Own it','Is this my truth, or my pattern?'],['U','Uncover','What actually feels good to me?'],['C','Call it in','Can I say what I want?'],['H','Have it','Can I let it in?']];
   var WORDS=['ick','nothing','nice','mmm','goosebumps','toes curl'];
-  var vals=[],peaks=[],waits=[],picks={},si=-1,pi=0,done=0,shownAt=0,v=-1,dragging=false,touched=false,lastW=-1,buzzed=false;
-  var SOUND=true, AC=null, osc=null, gn=null;
+  function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+  function strip(s){return String(s).replace(/<[^>]+>/g,'');}
+
+  function renderResult(inp,answers){
+    var r=score(inp),s=r.state,man=AUD==='man';
+    var h=[];
+    h.push('<div class="k">Your reading</div>');
+    h.push('<h1>'+esc(man?HEAD[s].his:HEAD[s].her)+'</h1>');
+    h.push('<p class="state">'+NAME[s]+'</p>');
+    // PAGE = name + hook only. Everything below goes in email 1 (shown here only as a test preview)
+    var TEASE={B:'Your full reading shows exactly when your body braces, and the touch it can still feel.',
+      F:'Your full reading shows where you go when touch arrives, and what brings you back.',
+      R:'Your full reading shows what your body already knows, and why it waits to be asked.',
+      M:'Your full reading shows where your ceiling is, and what is on the other side of it.'};
+    var nm=(document.getElementById('dqName')||{}).value||'';nm=nm.trim();
+    var page=['<div class="thanks">',
+      '<div class="k">Your reading</div>',
+      '<h1>'+esc(man?HEAD[s].his:HEAD[s].her)+'</h1>',
+      '<p class="state">'+NAME[s]+'</p>',
+      '<p class="tease">'+TEASE[s]+'</p>',
+      '<div class="sent"><span class="dot"></span>'+(nm?esc(nm)+', it':'It')+'’s on its way to your inbox.<br>Look for <b>Your reading: '+NAME[s]+'</b></div>',
+      '<p class="bookend">Being touched isn’t the same as feeling touch.</p>',
+      '</div>'];
+    h=['<div class="k" style="margin-top:8px">Email 1 · Your reading: '+NAME[s]+' (test preview)</div>'];
+    // her own answers, handed back
+    var back=[];
+    if(answers.s1){var a1=answers.s1;if(man&&/^[a-z]/.test(a1))a1='Your body '+a1;
+      back.push('<p>'+(man?'At the kettle, when you spun her round: ':'At the kettle: ')+'<q>'+esc(a1)+'</q></p>');}
+    if(answers.s7)back.push('<p>Yesterday: <q>'+esc(answers.s7)+'</q></p>');
+    if(answers.s10)back.push('<p>The question you’d only type at 1am: <q>'+esc(answers.s10.replace(/^“|”$/g,''))+'</q></p>');
+    h.push('<div class="card back">'+back.join('')+'</div>');
+    var ins=insight(inp);
+    if(ins)h.push('<div class="card"><p class="insight">'+esc(ins)+'</p></div>');
+    // the book
+    var pron=AUD==='woman'?(PARTNER==='she'?'her':'him'):'them';
+    if(man){
+      h.push('<div class="card book">'+HIS[s].lines.map(function(l){return '<p>'+esc(l)+'</p>';}).join('')+
+        '<div class="src" style="margin-top:14px">From Chapter 11, For Him</div><p>'+esc(CH11)+'</p>'+
+        '<p class="start">Start with Chapter '+HIS[s].ch+'.</p></div>');
+    } else {
+      var B=BOOK[s];
+      h.push('<div class="card book"><div class="src">'+B.src+'</div>'+B.lines.map(function(l){return '<p>'+esc(l.replace('{him}',pron))+'</p>';}).join('')+
+        '<p class="start">Start with Chapter '+B.ch+'.</p></div>');
+    }
+    h.push('<p class="bookend">Being touched isn’t the same as feeling touch.</p>');
+    // the meter
+    var rows=[];
+    SC.forEach(function(S){
+      if(S.t==='dial'){var d=inp.dials[S.key];if(d&&d.v!=null){var w=word(d.v);rows.push('<li><span>'+esc(S.short)+'</span><b'+(w>=4?' class="hot"':'')+'>'+WORDS[w]+'</b></li>');}}
+    });
+    h.push('<div class="card"><div class="k">Your meter</div><ul class="mirl">'+rows.join('')+'</ul></div>');
+    // the road
+    h.push('<div class="card"><div class="k">You are here: T · Tune in</div><div class="road">'+ROAD.map(function(x,i){return '<div'+(i===0?' class="here"':'')+'><b>'+x[0]+'</b>'+x[1]+'</div>';}).join('')+
+      '</div><p class="roadq">'+ROAD.map(function(x){return '<b>'+x[0]+'</b> '+esc(x[2]);}).join(' · ')+'</p></div>');
+    // one next step: the book (Confessions is sold inside the book, not here)
+    var ready=inp.taps.s11||'fine';
+    h.push('<div class="card"><div class="k">Your next step</div>'+
+      '<p style="margin:10px 0 0;line-height:1.6">'+esc(INVITE[ready]||INVITE.fine)+'</p>'+
+      '<p style="margin:8px 0 0;line-height:1.6"><b>Where Did the Touch Go?</b> The book, £17. Your chapter opens first.</p>'+
+      '<a class="cta" href="https://feelfullyyou.com/where-did-the-touch-go">Get the book</a></div>');
+    g('res').classList.add('thanksmode');g('resIn').innerHTML=page.join('');
+    return r;
+  }
+
+  // expose for testing
+  window.TRQ={score:score,insight:insight,setAud:function(self,partner){SELF=self;PARTNER=partner||(self==='man'?'she':'he');setAud();SC=SCREENS();},render:function(inp,ans){g('dq').classList.add('gone');g('res').style.display='block';return renderResult(inp,ans||{});},screens:function(){return SCREENS();}};
+
+  // ===== UI (dial, sound, photos: reused from the live quiz) =====
   var g=function(id){return document.getElementById(id);};
+  var SC=SCREENS(),COUNTED=11,si=-1,done=0,cur=null,v=-1,dragging=false,touched=false,lastW=-1,buzzed=false,shownAt=0;
+  var DATA={dials:{},taps:{}},ANS={};
+  var SOUND=true,AC=null,osc=null,gn=null;
   (function(){var h='';for(var k=0;k<COUNTED;k++)h+='<i></i>';g('dqBars').innerHTML=h;})();
   function progress(n){var bs=g('dqBars').children;for(var k=0;k<bs.length;k++)bs[k].classList.toggle('on',k<n);g('dqStep').textContent=n?(n+' / '+COUNTED):'';}
   (function(){var h='';for(var k=0;k<=20;k++){var a=Math.PI*(1-k/20),r1=k%4===0?118:123;
     h+='<line x1="'+(150+r1*Math.cos(a))+'" y1="'+(150-r1*Math.sin(a))+'" x2="'+(150+130*Math.cos(a))+'" y2="'+(150-130*Math.sin(a))+'" stroke="rgba(221,201,142,'+(k%4===0?.55:.25)+')" stroke-width="1"/>';}g('dqTicks').innerHTML=h;})();
   var front='phA';
-  function photo(src,deep,pos){var back=front==='phA'?'phB':'phA',b=g(back),f=g(front);
-    b.style.backgroundImage="url('"+src+"')";b.style.backgroundPosition=pos||'center';['--b','--gr','--sep','--z'].forEach(function(k){b.style.removeProperty(k);});
+  function photo(src,deep){var back=front==='phA'?'phB':'phA',b=g(back),f=g(front);
+    b.style.backgroundImage="url('"+src+"')";['--b','--gr','--sep','--z'].forEach(function(k){b.style.removeProperty(k);});
     b.classList.add('on');f.classList.remove('on');front=back;g('dqVeil').classList.toggle('deep',!!deep);}
-  function cur(){return g(front);}
-  PICS.concat(WIRE).forEach(function(p){var im=new Image();im.src=p.img;});
-  function show(id){['sIntro','sDial','sHalf','sTap','sMirror'].forEach(function(s){g(s).classList.toggle('on',s===id);});}
-  // sound
+  function curPh(){return g(front);}
+  function show(id){['sIntro','sDial','sTap','sGate'].forEach(function(s){g(s).classList.toggle('on',s===id);});}
   function ac(){try{if(!AC)AC=new (window.AudioContext||window.webkitAudioContext)();if(AC.state==='suspended')AC.resume();}catch(e){}return AC;}
   function hum(on){var a=ac();if(!a||!SOUND)return;
     if(on&&!osc){osc=a.createOscillator();gn=a.createGain();var f=a.createBiquadFilter();f.type='lowpass';f.frequency.value=900;
@@ -1057,20 +459,15 @@ try{if(localStorage.getItem('ffy-consent')==='yes')ffyLoadPixel();}catch(e){}
     if(!on&&osc){var o=osc,G=gn;G.gain.exponentialRampToValueAtTime(.0001,a.currentTime+.4);setTimeout(function(){try{o.stop();}catch(e){}},450);osc=null;gn=null;}}
   function bell(fs,vol){var a=ac();if(!a||!SOUND)return;var t=a.currentTime;fs.forEach(function(f,k){var o=a.createOscillator(),G=a.createGain();o.type='sine';o.frequency.value=f;
     G.gain.setValueAtTime(.0001,t+k*.08);G.gain.exponentialRampToValueAtTime(vol||.09,t+k*.08+.02);G.gain.exponentialRampToValueAtTime(.0001,t+k*.08+1.2);o.connect(G);G.connect(a.destination);o.start(t+k*.08);o.stop(t+k*.08+1.3);});}
-  function breath(){return; /* swoosh removed 29 Oct, her call */ var a=ac();if(!a||!SOUND)return;var t=a.currentTime,len=.6,buf=a.createBuffer(1,Math.floor(a.sampleRate*len),a.sampleRate),d=buf.getChannelData(0);
-    for(var n=0;n<d.length;n++)d[n]=Math.random()*2-1;var src=a.createBufferSource();src.buffer=buf;var f=a.createBiquadFilter();f.type='bandpass';f.Q.value=.8;
-    f.frequency.setValueAtTime(500,t);f.frequency.exponentialRampToValueAtTime(1400,t+len);var G=a.createGain();G.gain.setValueAtTime(.0001,t);G.gain.exponentialRampToValueAtTime(.12,t+.2);G.gain.exponentialRampToValueAtTime(.0001,t+len);
-    src.connect(f);f.connect(G);G.connect(a.destination);src.start(t);src.stop(t+len);}
   g('dqSnd').onclick=function(){SOUND=!SOUND;this.textContent=SOUND?'Sound on':'Sound off';if(!SOUND)hum(false);};
-  // dial
-  function setV(x){v=Math.max(0,Math.min(1,x));if(peaks[pi]==null||v>peaks[pi])peaks[pi]=v;
+  function setV(x){v=Math.max(0,Math.min(1,x));var d=DATA.dials[cur.key];if(d.peak==null||v>d.peak)d.peak=v;
     g('dqNeedle').setAttribute('transform','rotate('+(-90+v*180)+' 150 150)');
     g('dqArc').setAttribute('stroke-dasharray',(v*100)+' 100');
-    var w=Math.min(WORDS.length-1,Math.floor(v*WORDS.length));
+    var w=word(v);
     if(w!==lastW){g('dqWord').textContent=WORDS[w];lastW=w;g('dqWord').classList.toggle('hot',w>=4);
       if(w===5&&!buzzed){buzzed=true;if(navigator.vibrate)try{navigator.vibrate([18,40,18]);}catch(e){}bell([659,988,1319]);}
       if(w<5)buzzed=false;}
-    var p=cur();p.style.setProperty('--b',(.3+v*.42).toFixed(3));p.style.setProperty('--gr',(.85-v*.6).toFixed(3));
+    var p=curPh();p.style.setProperty('--b',(.3+v*.42).toFixed(3));p.style.setProperty('--gr',(.85-v*.6).toFixed(3));
     p.style.setProperty('--sep',(v*.45).toFixed(3));p.style.setProperty('--z',(1.04+v*.06).toFixed(3));
     g('dqGlow').style.setProperty('--g',(v*.55).toFixed(3));
     if(osc)osc.frequency.setTargetAtTime(110+v*220,AC.currentTime,.05);}
@@ -1080,285 +477,60 @@ try{if(localStorage.getItem('ffy-consent')==='yes')ffyLoadPixel();}catch(e){}
   function fromEvent(e){var r=g('dqDial').querySelector('svg').getBoundingClientRect();var cx=r.left+r.width/2,cy=r.top+r.height*150/165;
     var a=Math.atan2(cy-e.clientY,e.clientX-cx);if(a<0)a=e.clientX<cx?Math.PI:0;return 1-a/Math.PI;}
   var dial=g('dqDial');
-  dial.addEventListener('pointerdown',function(e){if(e.target.id==='dqNext')return;if(!touched)waits[pi]=Date.now()-shownAt;dragging=true;touched=true;dial.setPointerCapture(e.pointerId);ac();hum(true);setV(fromEvent(e));g('dqHint').style.opacity=0;});
+  dial.addEventListener('pointerdown',function(e){if(e.target.id==='dqNext')return;var d=DATA.dials[cur.key];if(!touched)d.wait=Date.now()-shownAt;dragging=true;touched=true;try{dial.setPointerCapture(e.pointerId);}catch(x){}ac();hum(true);setV(fromEvent(e));g('dqHint').style.opacity=0;});
   dial.addEventListener('pointermove',function(e){if(dragging)setV(fromEvent(e));});
   function up(){if(!dragging)return;dragging=false;hum(false);if(touched)g('dqNext').classList.add('show');}
   dial.addEventListener('pointerup',up);dial.addEventListener('pointercancel',up);
-  // flow
-  function next(){si++;var S=STEPS[si];if(!S){finish();return;}
-    if(S.t==='pic'){pi=S.i;resetDial();shownAt=Date.now();peaks[pi]=null;var P=PICS[pi];photo(P.img,false,P.pos);g('dqLine').innerHTML=P.line;done++;progress(done);show('sDial');}
-    else if(S.t==='tap'){done++;progress(done);showTap(S.d);}
-    else if(S.t==='half'){photo('/touch-grey-chest.jpg',true);show('sHalf');bell([523,659,784],.07);T('quiz_halfway',{quiz:'touch_reset'});}
-    else if(S.t==='mirror'){showMirror();}}
-  g('dqNext').onclick=function(){vals[pi]=v;T('quiz_picture',{quiz:'touch_reset',picture:PICS[pi].img.replace(/^\/|\.jpg$/g,''),feeling:WORDS[Math.min(5,Math.floor(v*6))],value:Math.round(v*100)});breath();next();};
-  g('dqOn').onclick=function(){stopVoice();next();};
-  g('dqMirGo').onclick=function(){breath();next();};
-  function showTap(TT){photo(TT.img,true);g('dqTapK').textContent=TT.k;g('dqTapQ').innerHTML=TT.q;
+  g('dqNext').onclick=function(){DATA.dials[cur.key].v=v;next();};
+
+  function showTap(TT,isDoor){photo(TT.img,true);g('dqTapK').textContent=isDoor?'Before we start':(TT.k||'Did it land?');g('dqTapQ').innerHTML=TT.q;
     var box=g('dqTaps');box.className='taps';box.innerHTML='';
-    TT.a.forEach(function(x){var b=document.createElement('button');b.type='button';b.className='tap';b.textContent=x[0];
-      b.onclick=function(){if(box.classList.contains('done'))return;ac();box.classList.add('done');b.classList.add('pick');picks[TT.key]=x[1];
-        T('quiz_tap',{quiz:'touch_reset',question:TT.key,answer:x[1]});bell([587,880],.08);setTimeout(function(){breath();next();},700);};box.appendChild(b);});
+    TT.a.forEach(function(x){var b=document.createElement('button');b.type='button';b.className='tap';b.textContent=strip(x[0]);
+      b.onclick=function(){if(box.classList.contains('done'))return;ac();box.classList.add('done');b.classList.add('pick');
+        if(isDoor){if(TT.who==='self')SELF=x[1];else PARTNER=x[1];setAud();SC=SCREENS();}else{DATA.taps[TT.key]=x[1];ANS[TT.key]=strip(x[0]);}
+        bell([587,880],.08);setTimeout(next,600);};box.appendChild(b);});
     show('sTap');}
-  // the mirror: her own answers, shown back to her, so she feels the gap
-  var NUM=['None','One','Two','Three','Four','Five','Six'];
-  function showMirror(){
-    // 30 Oct, Juliette: "really give the proper reading: 6 touches, 2 made your toes curl...
-    // reflect back what they reached, not generic crap". Her own dial words, counted, then each touch.
-    var SHORT=['Black lace','Silk','A singing bowl','Rope round your ankles','A kiss on your neck','A hand on your heart'];
-    var ONE=['was an ick','did nothing','was just nice','was "mmm"','gave you goosebumps','made your toes curl'];
-    var MANY=['were an ick','did nothing','were just nice','were "mmm"','gave you goosebumps','made your toes curl'];
-    var n=0,low=0,high=0,curl=0,cnt=[0,0,0,0,0,0],rows=[];
-    PICS.forEach(function(P,k){var x=vals[k];if(x==null||x<0)return;n++;if(x<2/6)low++;if(x>=4/6)high++;if(x>=5/6)curl++;
-      var w=Math.min(5,Math.floor(x*6));cnt[w]++;rows.push({k:k,x:x,w:w});});
-    var parts=[];for(var w=5;w>=0;w--){if(cnt[w])parts.push(NUM[cnt[w]]+' '+(cnt[w]===1?ONE[w]:MANY[w])+'.');}
-    rows.sort(function(a,b){return b.x-a.x;});
-    var h=NUM[n]+' touches.<br><em>'+parts.slice(0,2).join(' ')+'</em>';
-    var list=rows.map(function(r){return '<li><span>'+SHORT[r.k]+'</span><b'+(r.w>=4?' class="hot"':'')+'>'+WORDS[r.w]+'</b></li>';}).join('');
-    var s2=parts.length>2?parts.slice(2).join(' '):'';
-    g('dqMirK').textContent='What your body just told you';g('dqMirH').innerHTML=h;g('dqMirS').textContent=s2;g('dqMirL').innerHTML=list;
-    photo('/touch-reset-quiz-bw.jpg',true);show('sMirror');bell([392,494],.06);T('quiz_mirror',{quiz:'touch_reset',low:low,high:high,curl:curl});}
-  g('dqBegin').onclick=function(){ac();stopVoice();bell([440,660],.06);next();T('quiz_start',{quiz:'touch_reset',version:'v3'});};
-  // scoring: same result shape the emails and Kit tags already use
-  function dqScore(){
-    var n=0,sum=0;PICS.forEach(function(P,k){var x=vals[k];if(x==null||x<0)return;n++;sum+=x;});
-    var avg=n?sum/n:0;
-    // WIRING from her answers about desire (works even when she is shut down right now)
-    var pl={Sensual:0,Sexual:0,Energetic:0,Kinky:0,Shapeshifter:0};
-    WIRE.forEach(function(W){var a=picks[W.key];if(a)pl[a]++;});
-    // the dial only breaks ties: half a point to the language of her warmest touch
-    var best=-1,bk=null;PICS.forEach(function(P,k){if(vals[k]!=null&&vals[k]>best){best=vals[k];bk=P.pl;}});
-    var pleasure;
-    if(pl.Shapeshifter>=2)pleasure='Shapeshifter';
-    else{var tie={};['Sensual','Sexual','Kinky','Energetic'].forEach(function(k){tie[k]=pl[k]+(k===bk?.5:0);});
-      pleasure=Object.keys(tie).sort(function(x,y){return tie[y]-tie[x];})[0];
-      if(Object.keys(tie).every(function(k){return pl[k]<=1;})&&pl.Shapeshifter===1)pleasure='Shapeshifter';}
-    // WHERE THE TOUCH WENT from how she reacted on the dial
-    var gap=picks.gap||null, ask=picks.ask||null;
-    // pattern from her scene answers: most-tagged wins, ties go Wanderer > Operator > Holder; none tagged = Holder (the old default)
-    var pc={H:0,O:0,W:0};['s1','s2','s3'].forEach(function(k){var x=picks[k];if(x&&pc[x]!=null)pc[x]++;});
-    var pat=pc.W&&pc.W>=pc.O&&pc.W>=pc.H?'Wanderer':(pc.O&&pc.O>=pc.H?'Operator':'Holder');
-    var ick=0,nothing=0,pulledBack=0,hesitated=0;
-    PICS.forEach(function(P,k){var x=vals[k];if(x==null||x<0)return;
-      if(x<1/6)ick++;else if(x<2/6)nothing++;
-      if(peaks[k]!=null&&peaks[k]-x>=.2&&peaks[k]>=.5)pulledBack++;
-      if(waits[k]!=null&&waits[k]>4500)hesitated++;});
-    var cantAsk=(ask==='ask-safe'||ask==='ask-blank'), state;
-    // pulling away (ick) is Braced; going numb (nothing) is The Fade, even when both score low
-    if(ick>=2||(avg<.3&&ick>=nothing)||(gap==='want-feel'&&avg<.5&&ick>=1))state='Braced';
-    else if(nothing>=2||pulledBack>=2||gap==='want-stay'||(pat==='Wanderer'&&avg<.6))state='The Fade';
-    else if(cantAsk||gap==='want-ask'||hesitated>=2||avg<.5)state='Reaching';
-    else if(avg>=.6)state='Melted';
-    else state='Reaching';
-    var A={'ask-tell':100,'ask-show':75,'ask-safe':30,'ask-blank':0}[ask];
-    return {state:state,pleasure:pleasure,pattern:pat,gap:gap,ready:picks.ready||null,F:Math.round(avg*100),S:Math.round(100*(1-pulledBack/6)),A:(A==null?0:A)};
+  var DOORS=[{who:'self',img:'/touch-reset-quiz-bw.jpg',q:'I am…',a:[['a woman','woman'],['a man','man'],['non-binary','nb']]},
+             {who:'partner',img:'/touch-reset-quiz-bw.jpg',q:'My partner is…',a:[['a man','he'],['a woman','she'],['non-binary','they'],['I’m single right now','single']]}];
+  var doorStep=0;
+  function next(){
+    if(doorStep<DOORS.length){showTap(DOORS[doorStep],true);doorStep++;return;}
+    si++;var S=SC[si];if(!S){gate();return;}
+    cur=S;done++;progress(done);
+    if(S.t==='dial'){DATA.dials[S.key]={v:null,peak:null,wait:null};resetDial();shownAt=Date.now();photo(S.img,false);g('dqLine').innerHTML=S.q;show('sDial');}
+    else showTap(S,false);
   }
-  function finish(){DQ_RESULT=dqScore();hum(false);stopVoice();bell([523,659,784,1047],.08);
-    setTimeout(function(){g('dq').classList.add('gone');doReveal();},500);}
-  // voice notes: tap to play, never autoplay
-  var VA=null;
-  function stopVoice(){if(VA)VA.pause();document.querySelectorAll('.vp-play .ico').forEach(function(x){x.textContent='▶';});}
-  function voicePill(host,src,label,dur){if(!host)return;
-    host.innerHTML='<div class="vp"><button type="button" class="vp-play"><img src="/sacred-no-quiz-face.jpg" alt=""><span class="ico">▶</span><span class="lbl">'+label+'</span><span class="dur">'+dur+'</span></button><div class="vp-speed"><button type="button" data-r="1" class="on">1×</button><button type="button" data-r="1.25">1.25×</button><button type="button" data-r="1.5">1.5×</button></div></div>';
-    var play=host.querySelector('.vp-play'),ico=host.querySelector('.ico'),rate=1;
-    play.addEventListener('click',function(){if(VA&&VA._src===src&&!VA.paused){VA.pause();ico.textContent='▶';return;}
-      stopVoice();if(!VA||VA._src!==src){VA=new Audio(src);VA._src=src;VA.onended=function(){ico.textContent='▶';};}
-      VA.playbackRate=rate;VA.play();ico.textContent='❚❚';if(typeof gtag==='function')gtag('event','voice_play',{quiz:'touch_reset',clip:label});});
-    host.querySelectorAll('.vp-speed button').forEach(function(b){b.addEventListener('click',function(){rate=parseFloat(b.getAttribute('data-r'));
-      host.querySelectorAll('.vp-speed button').forEach(function(x){x.classList.toggle('on',x===b);});if(VA&&VA._src===src)VA.playbackRate=rate;});});}
-  voicePill(g('dqV1'),'/audio/touch-reset-quiz-1b.m4a','Hear from me first','0:22');
-  // halfway voice note ('A word from me') removed 29 Oct, her call
-  voicePill(g('dqV3'),'/audio/touch-reset-quiz-3.m4a','Before you go','0:13');
-  photo('/touch-bw.jpg',true);progress(0);
-  $('begin').addEventListener('click',function(){
-    intro.style.display='none';funnel.style.display='flex';quiz.style.display='block';renderQ();
-    if(typeof gtag==='function')gtag('event','quiz_start',{quiz:'touch_reset'});
-  });
-  function replay(){
-    [cardBg,$('phaseSub'),$('question')].forEach(function(el){
-      if(!el)return;el.classList.remove('qanim');void el.offsetWidth;el.classList.add('qanim');
-    });
-  }
-  function renderQ(){
-    locked=false;var q=ALL[i];
-    setCardBg(q[2]);
-    $('phase').textContent=phaseFor(i);
-    $('phaseSub').textContent=phaseExplain(i);
-    var pIdx=i<5?0:(i<11?1:2);
-    Array.prototype.forEach.call(document.querySelectorAll('#qrings .ring'),function(r,ri){r.classList.toggle('active',ri===pIdx);});
-    $('question').innerHTML=q[0];
-    $('prog').textContent=pad(i+1)+' / '+TOTAL;
-    $('bar').style.width=Math.round((i)/TOTAL*100+5)+'%';
-    $('back').hidden=(i===0);
-    var box=$('opts');box.innerHTML='';
-    q[1].forEach(function(opt,idx){
-      var b=document.createElement('button');
-      b.type='button';b.className='opt'+(answers[i]===idx?' sel':'');
-      b.innerHTML=opt[0];
-      b.addEventListener('click',function(){
-        if(locked)return;locked=true;
-        Array.prototype.forEach.call(box.children,function(c){c.classList.remove('sel');});
-        b.classList.add('sel');answers[i]=idx;
-        setTimeout(function(){
-          if(i<TOTAL-1){i++;renderQ();}
-          else{doReveal();}
-        },300);
-      });
-      box.appendChild(b);
-    });
-    replay();
-  }
-  $('back').addEventListener('click',function(){if(i>0){i--;renderQ();}});
-  var result={state:'',pleasure:'',pattern:'',gap:null,ready:null};
-
-  function score(){
-  var f=0,s=0,a=0,fMax=0,sMax=0,aMax=0;
-  var pl={Sensual:0,Sexual:0,Energetic:0,Kinky:0,Shapeshifter:0};
-  var pat={H:0,O:0,W:0}, gap=null, ready=null;
-  for(var i=0;i<ALL.length;i++){
-    var opts=ALL[i][1];
-    // running max for the axes this question can contribute to
-    var mf=0,ms=0,ma=0;
-    for(var k=0;k<opts.length;k++){var m=opts[k][1];
-      if(m.f>mf)mf=m.f; if(m.s>ms)ms=m.s; if(m.a>ma)ma=m.a;}
-    fMax+=mf; sMax+=ms; aMax+=ma;
-    var ai=answers[i]; if(ai==null)continue;
-    var o=opts[ai][1];
-    f+=o.f||0; s+=o.s||0; a+=o.a||0;
-    if(o.pl)pl[o.pl]++;
-    if(o.pat)pat[o.pat]++;
-    if(o.tag&&o.tag.indexOf('want-')===0)gap=o.tag;
-    if(o.tag&&o.tag.indexOf('ready-')===0)ready=o.tag;
-  }
-  var pct=function(v,m){return m?Math.round(v/m*100):0;};
-  var F=pct(f,fMax),S=pct(s,sMax),A=pct(a,aMax);
-
-  // STATE from the SHAPE, never the total. Ordered so it always names the EARLIEST
-  // place a person is stuck, which is spec E4. Feel first, then Stay, then Ask.
-  var state;
-  if(F<40)       state='Braced';    // it is not arriving at all
-  else if(S<40)  state='The Fade';  // it arrives, then they leave
-  else if(A<55)  state='Reaching';  // present, and cannot ask
-  else           state='Melted';
-
-  // Shapeshifter only when they actually chose it twice. The old quiz also fell back to
-  // Shapeshifter whenever no primary led, which with only 4 language questions made it
-  // win 37% of the time. Ties now break on Q2, the most visceral of the four.
-  var prim=[['Sensual',pl.Sensual],['Sexual',pl.Sexual],['Energetic',pl.Energetic],['Kinky',pl.Kinky]]
-            .sort(function(x,y){return y[1]-x[1];});
-  var pleasure;
-  if(pl.Shapeshifter>=2){pleasure='Shapeshifter';}
-  else if(prim[0][1]>prim[1][1]){pleasure=prim[0][0];}
-  else{ var q2=answers[1]; var q2pl=(q2!=null&&ALL[1][1][q2][1].pl)||null;
-        pleasure=(q2pl&&q2pl!=='Shapeshifter')?q2pl:prim[0][0]; }
-  var pm={H:'Holder',O:'Operator',W:'Wanderer'};
-  var pk=Object.keys(pat).sort(function(x,y){return pat[y]-pat[x];})[0];
-  return {state:state,pleasure:pleasure,pattern:pm[pk],gap:gap,ready:ready,F:F,S:S,A:A};
-}
-
-  function doReveal(){
-    result=DQ_RESULT||score();
-    quiz.style.display='none';funnel.style.display='none';
-    resultPage.style.display='block';window.scrollTo(0,0);
-    if(typeof gtag==='function')gtag('event','quiz_complete',{quiz:'touch_reset',state:result.state,pleasure:result.pleasure,pattern:result.pattern,ready:result.ready});
-  }
-
-
-  // After the email step the heading says what came back (Juliette, 24 Oct).
-  function showCameBack(){
-    var il=$('idLine'),is=$('idSub');
-    if(il)il.innerHTML="Here's what <span class=\"g\">came back.</span>";
-    if(is)is.textContent="Where the touch actually went, and how you're wired for it.";
-  }
-  function paintResult(){
-    var set=function(id,txt){var el=$(id);if(el)el.textContent=txt;};
-    var sg=STAGE[STATE_STAGE[result.state]||'reach'], pl=PLEASURE[result.pleasure];
-    // 30 Oct, Juliette: "it's giving everything away again". The page now gives the NAME and one line;
-    // the full reading lives only in her email, so they open it.
-    var tl=STATE_TAGLINE[result.state]||'';set('stageHead',sg.head);set('stageDesc',tl?tl.charAt(0).toUpperCase()+tl.slice(1)+'.':'');
-    if(pl){set('pleasureName',pl.name);set('pleasureDesc',pl.tease||'');}
-    // 30 Oct, Juliette: no Touch Audit straight after a quiz ("too quick... I would never book a call").
-    // Kit data agreed: 0 clicks. The call is offered later, by email, to people who are ready.
-    // 21 Nov 2026, Juliette: the quiz leads to Scrumptious Confessions (book, then quiz, then app).
-    // One button to the first-week flow, carrying what they just told me so it starts where they are.
-    var w=$('ctaBtnWrap'),b=$('ctaBtn'),cb=$('ctaBody');
-    if(w&&b){
-      var who=(identity==='woman'||identity==='man')?identity:'';
-      var em=(($('capForm')||{}).email||{}).value||'';
-      b.textContent='Build my first week';
-      b.href='/scrumptious-confessions-start?state='+encodeURIComponent(result.state||'')+(who?'&who='+who:'')+(em?'&email='+encodeURIComponent(em):'');
-      if(cb)cb.textContent="Want me in your pocket? Scrumptious Confessions opens with 7 days free. I'll build your first week from what you've just told me.";
-      // 21 Nov 2026, Juliette: women also get a quiet second line to The Scrumptious Touch Reset (women only).
-      var str=$('strLine');
-      if(!str){str=document.createElement('p');str.id='strLine';str.style.cssText='margin:18px auto 0;max-width:42ch;text-align:center;font-size:15px';w.insertBefore(str,w.querySelector('.again')||null);}
-      // The quiz no longer asks woman/man (identity stays empty), so the line names its audience itself; hidden only for a man.
-      if(identity!=='man'){str.innerHTML='For women who want to work with me directly: <a href="/scrumptious-touch-reset" style="color:#ddc98e;text-decoration:underline">The Scrumptious Touch Reset</a>, an accelerator.';str.style.display='block';}
-      else str.style.display='none';
-      w.style.display='block';
-    }
-  }
-
-  function revealBands(){
-    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});
-    document.querySelectorAll('#resultPage .rin').forEach(function(el){io.observe(el);});
-  }
-
-  $('capForm').addEventListener('submit',function(e){
-    e.preventDefault();
-    var email=$('email').value.trim();var msg=$('msg');msg.className='msg';
-    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){msg.className='msg err';msg.textContent='Please enter a valid email.';return;}
-    var btn=$('sendBtn');btn.disabled=true;btn.textContent='Revealing…';
-    var audTag=(AUD[audience]||{}).tag;
-    var tags=[STATE_TAG[result.state],WELCOME_TAG[result.state],PLEASURE_TAG[result.pleasure],PATTERN_TAG[result.pattern],audTag,ID_TAG[identity],READY_TAG[result.ready]].filter(function(t){return t;});
-    var stackFields={touch_pleasure:result.pleasure,touch_pattern:result.pattern,touch_state:result.state,touch_want:result.gap||'',touch_ready:result.ready||''};
-    var payload=JSON.stringify({email:email,tagIds:tags,fields:stackFields,hp_field:$('capForm').hp_field.value});
-    function attempt(n){
-      return fetch('/.netlify/functions/subscribe',{method:'POST',headers:{'Content-Type':'application/json'},body:payload})
+  function gate(){hum(false);progress(COUNTED);photo('/touch-reset-quiz-bw.jpg',true);show('sGate');}
+  g('dqShow').onclick=function(){var nm=g('dqName').value.trim(),em=g('dqMail').value.trim();if(!nm||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)){g('dqErr').hidden=false;return;}g('dqErr').hidden=true;bell([523,659,784,1047],.08);g('dq').classList.add('gone');g('res').style.display='block';window.scrollTo(0,0);
+    DATA.aud=AUD;var R=renderResult(DATA,ANS);window.TRQ.last=R;sendToKit(R,nm,em);};
+  var STATE_KEY={B:'Braced',F:'The Fade',R:'Reaching',M:'Melted'};
+  var READ_WORD={B:'Brace',F:'Fade',R:'Reach',M:'Melt'};
+  var STATE_TAG={'Braced':24122590,'The Fade':24122591,'Reaching':24122592,'Melted':24122593};
+  /* the quiz only TAGS: the Kit automations "Free gift welcome: Quiz <result>" start the result sequence. */
+  var WELCOME_TAG={'Braced':26553561,'The Fade':26553562,'Reaching':26553563,'Melted':26553564};
+  var ID_TAG={woman:21000823,man:21000824,nb:21000825};
+  var SURPRISE='When touch surprises you, your body braces.';
+  function sendToKit(R,nm,em){
+    try{
+      var st=STATE_KEY[R.state];
+      var k=ANS.s1||'';if(SELF==='man'&&/^[a-z]/.test(k))k='Your body '+k;
+      var meter=[];SC.forEach(function(S){if(S.t==='dial'){var d=DATA.dials[S.key];if(d&&d.v!=null)meter.push(strip(S.short)+': '+WORDS[word(d.v)]);}});
+      var ins='';try{ins=insight(DATA)||'';}catch(e){}
+      var fields={touch_reading:READ_WORD[R.state],touch_state:st,touch_self:SELF,touch_partner:PARTNER,touch_kettle:k,touch_yesterday:ANS.s7||'',
+        touch_1am:String(ANS.s10||'').replace(/^[\u201C"]+|[\u201D"]+$/g,''),touch_surprise:ins.indexOf(SURPRISE)===0?'yes':'no',touch_meter:meter.join('<br>')};
+      var tags=[STATE_TAG[st],WELCOME_TAG[st],ID_TAG[SELF]].filter(function(t){return t;});
+      var payload=JSON.stringify({email:em,firstName:nm,tagIds:tags,fields:fields,hp_field:(g('dqHp')||{}).value||''});
+      var attempt=function(n){return fetch('/.netlify/functions/subscribe',{method:'POST',headers:{'Content-Type':'application/json'},body:payload})
         .then(function(r){return r.json().catch(function(){return {};});})
         .then(function(d){if(d&&d.ok)return d;throw new Error('fail');})
-        .catch(function(err){if(n>0){return new Promise(function(res){setTimeout(res,1400);}).then(function(){return attempt(n-1);});}throw err;});
-    }
-    attempt(1).then(function(){
-      paintResult();
-      var unlocked=$('unlockedContent');if(unlocked)unlocked.style.display='block';
-      var form=$('capForm');if(form)form.style.display='none';
-      showCameBack();
-      window.scrollTo(0,0);revealBands();
-      if(typeof gtag==='function')gtag('event','quiz_optin',{quiz:'touch_reset',state:result.state,pleasure:result.pleasure,ready:result.ready});
-    }).catch(function(){
-      btn.disabled=false;btn.textContent='Reveal my results';
-      msg.className='msg err';msg.textContent='Something went wrong. Please try again.';
-    });
-  });
-
-  $('restart').addEventListener('click',function(){location.reload();return;
-    i=0;answers=new Array(TOTAL).fill(null);locked=false;
-    resultPage.style.display='none';funnel.style.display='flex';reveal.style.display='none';
-
-    var unlocked=$('unlockedContent');if(unlocked)unlocked.style.display='none';
-    var il=$('idLine'),is=$('idSub');
-    if(il)il.innerHTML="That's everything I <span class=\"g\">need.</span>";
-    if(is)is.innerHTML="Two things came back. Where the touch actually went, and how you're wired for it.<br>Where shall I send them?";
-    $('capForm').style.display='block';$('capForm').reset();$('msg').textContent='';
-    $('sendBtn').disabled=false;$('sendBtn').textContent='Reveal my results';
-    intro.style.display='block';window.scrollTo(0,0);
-  });
-
-  // Quiet preview shortcut, add ?preview=1 to the URL to jump straight to a sample
-  // results screen without retaking the quiz. Not linked anywhere, review use only.
-  if(new URLSearchParams(location.search).get('preview')){
-    audience='self';identity='';context='self';
-    answers=ALL.map(function(q,idx){return idx%q[1].length;}); // bounded per-question, was idx%3 which overflowed 2-option questions
-    intro.style.display='none';quiz.style.display='none';
-    doReveal();
-    // preview mode skips the email gate too, review only, never linked anywhere
-    paintResult();
-    var unlocked=$('unlockedContent');if(unlocked)unlocked.style.display='block';
-    var form=$('capForm');if(form)form.style.display='none';
-    showCameBack();
-    // skip the scroll-triggered fade-in, show everything already settled since
-    // there's no real scrolling to trigger it on a straight jump like this
-    document.querySelectorAll('.reveal, .rin').forEach(function(el){el.classList.add('in');});
+        .catch(function(err){if(n>0){return new Promise(function(res){setTimeout(res,1400);}).then(function(){return attempt(n-1);});}throw err;});};
+      attempt(1).then(function(){T('quiz_optin',{quiz:'touch_reset',state:st,self:SELF});}).catch(function(){T('quiz_optin_fail',{quiz:'touch_reset'});});
+      T('quiz_complete',{quiz:'touch_reset',state:st,self:SELF,partner:PARTNER});
+    }catch(e){}
   }
+  function T(n,o){try{if(typeof gtag==='function')gtag('event',n,o||{});}catch(e){}}
+  g('dqBegin').onclick=function(){ac();bell([440,660],.06);next();T('quiz_start',{quiz:'touch_reset',version:'v4'});};
+  photo('/touch-reset-quiz-bw.jpg',true);
 })();
 </script>
 </body>
