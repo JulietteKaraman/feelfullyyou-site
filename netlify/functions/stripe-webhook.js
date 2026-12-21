@@ -361,6 +361,7 @@ const PAYMENT_LINK_PRODUCTS = {
   // THE STEER £7 (2 Dec 2026, Juliette: "can you do that for me in stripe?"). Own payment link
   // buy.stripe.com/5kQfZg6hZdhmfyd8mV0co2H. The product is the open app page
   // (app.feelfullyyou.com/practice/the-steer), so delivery is the welcome email with the link.
+  // Cross-sell on this link: 31 Touch Points £27, handled below by amount_subtotal.
   // Not yet a cross-sell on the Trace link; if added, match the new totals exactly like 31TP.
   'plink_1UiBX7CCw18geY15GzLdF24O': {
     tagId: 26747733,      // "The Steer buyer"
@@ -1330,6 +1331,23 @@ exports.handler = async function(event) {
     if (traceLink && (traceSubtotal === 1700 + 2700 || traceSubtotal === 1700 + 1200 + 2700)) {
       try {
         console.log(`31 Touch Points cross-sell on The Trace: granting app and tagging ${email}`);
+        await grantPracticeAppEntitlement(email, '31-touch-points', session.id);
+      } catch (err) {
+        console.error('31 Touch Points cross-sell app grant failed:', err);
+      }
+      try {
+        await addToKit(email, firstName, 20794225, 2817543, apiSecret, phone, [2912029]);
+      } catch (err) {
+        console.error('31 Touch Points cross-sell tagging failed:', err);
+      }
+    }
+
+    // 31 Touch Points £27 cross-sell on The Steer link (21 Dec 2026, Juliette). Same reason
+    // and same delivery as on The Trace link. £7 + £27 = 3400 list price means the box was ticked.
+    const steerBump = paymentLink === 'plink_1UiBX7CCw18geY15GzLdF24O' && subtotal === 700 + 2700;
+    if (steerBump) {
+      try {
+        console.log(`31 Touch Points cross-sell on The Steer: granting app and tagging ${email}`);
         await grantPracticeAppEntitlement(email, '31-touch-points', session.id);
       } catch (err) {
         console.error('31 Touch Points cross-sell app grant failed:', err);
