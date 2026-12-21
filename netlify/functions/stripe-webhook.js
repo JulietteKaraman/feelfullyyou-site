@@ -245,6 +245,13 @@ const PAYMENT_LINK_LABELS = {
   'plink_1UhUxfCCw18geY15RuFYtJfq': 'The Scrumptious Touch Reset £1,497 (pay in full)',
   'plink_1UhV3vCCw18geY15ik08XgDG': 'The Scrumptious Touch Reset £555 x 3 (payment plan: CANCEL after the 3rd payment)',
   'plink_1UhVAHCCw18geY15OQlQKDq7': 'The Scrumptious Touch Reset VIP Half Day £1,000',
+  // STR price ladder tiers 2-4 (21 Dec 2026, made by Claude on Juliette's "fix everything")
+  'plink_1UpBQdCCw18geY15sQfCBaf6': 'The Scrumptious Touch Reset £1,997 (places 4-6, pay in full)',
+  'plink_1UpBQeCCw18geY15mqVD5deX': 'The Scrumptious Touch Reset £2,497 (places 7-9, pay in full)',
+  'plink_1UpBQgCCw18geY1524aMycae': 'The Scrumptious Touch Reset £2,997 (places 10-12, pay in full)',
+  'plink_1UpBQhCCw18geY157zQuV9gR': 'The Scrumptious Touch Reset £740 x 3 (places 4-6, payment plan: CANCEL after the 3rd payment)',
+  'plink_1UpBQiCCw18geY15GSLEjKlR': 'The Scrumptious Touch Reset £925 x 3 (places 7-9, payment plan: CANCEL after the 3rd payment)',
+  'plink_1UpBQjCCw18geY156s1r1pC8': 'The Scrumptious Touch Reset £1,111 x 3 (places 10-12, payment plan: CANCEL after the 3rd payment)',
   'plink_1ULQ4yCCw18geY15H3JjWZcy': '31 Touch Points £27 (app)',
   'plink_1Udy8MCCw18geY155vpQ03Qe': 'The Trace £17 (own checkout)',
   'plink_1UiBX7CCw18geY15GzLdF24O': 'The Steer £7 (own checkout)',
@@ -295,6 +302,37 @@ const PAYMENT_LINK_PRODUCTS = {
     tagId: 26631335,
     sequenceId: 2992477,
     label: 'The Scrumptious Touch Reset £555 x 3 (payment plan: CANCEL in Stripe after the 3rd payment, about 2 months from today)'
+  },
+  // STR price ladder tiers 2-4 (21 Dec 2026): same tag and welcome sequence as tier 1.
+  'plink_1UpBQdCCw18geY15sQfCBaf6': {
+    tagId: 26631335,
+    sequenceId: 2992477,
+    label: 'The Scrumptious Touch Reset £1,997 (places 4-6, pay in full)'
+  },
+  'plink_1UpBQeCCw18geY15mqVD5deX': {
+    tagId: 26631335,
+    sequenceId: 2992477,
+    label: 'The Scrumptious Touch Reset £2,497 (places 7-9, pay in full)'
+  },
+  'plink_1UpBQgCCw18geY1524aMycae': {
+    tagId: 26631335,
+    sequenceId: 2992477,
+    label: 'The Scrumptious Touch Reset £2,997 (places 10-12, pay in full)'
+  },
+  'plink_1UpBQhCCw18geY157zQuV9gR': {
+    tagId: 26631335,
+    sequenceId: 2992477,
+    label: 'The Scrumptious Touch Reset £740 x 3 (places 4-6, payment plan: CANCEL after the 3rd payment)'
+  },
+  'plink_1UpBQiCCw18geY15GSLEjKlR': {
+    tagId: 26631335,
+    sequenceId: 2992477,
+    label: 'The Scrumptious Touch Reset £925 x 3 (places 7-9, payment plan: CANCEL after the 3rd payment)'
+  },
+  'plink_1UpBQjCCw18geY156s1r1pC8': {
+    tagId: 26631335,
+    sequenceId: 2992477,
+    label: 'The Scrumptious Touch Reset £1,111 x 3 (places 10-12, payment plan: CANCEL after the 3rd payment)'
   },
   'plink_1UhVAHCCw18geY15OQlQKDq7': {
     tagId: 26631336,

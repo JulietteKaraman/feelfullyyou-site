@@ -403,6 +403,25 @@ footer{padding:36px 20px calc(36px + env(safe-area-inset-bottom,0px));text-align
 .storysec2 .deidre{margin:28px 0;padding:22px 26px;border-left:2px solid var(--copper);background:rgba(221,201,142,.07)}
 .storysec2 .deidre p{margin:0 0 10px}.storysec2 .deidre p:last-child{margin:0}
 .storysec2 .deidre em{font-family:var(--display);font-weight:600;color:var(--gold);font-style:italic}
+
+/* price ladder (draft) */
+.ladder{background:var(--night);text-align:center}
+.ladder h2{font-size:clamp(2.2rem,4.5vw,3.4rem);margin:14px auto 12px;max-width:22ch;text-wrap:balance}
+.ladder .lsub{max-width:56ch;margin:0 auto}
+.ladder .tiers{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px;text-align:left}
+.ladder .tier{border:1px solid var(--line);background:var(--night-2);padding:24px 20px;position:relative;opacity:.72}
+.ladder .tier.now{opacity:1;border:1.5px solid var(--gold)}
+.ladder .tier.claimed{opacity:.5}
+.ladder .tier.claimed::after{content:"CLAIMED";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%) rotate(-12deg);font-family:var(--body);font-weight:700;letter-spacing:.2em;font-size:1.1rem;color:var(--copper);border:2px solid var(--copper);padding:6px 12px}
+.ladder .tag{font-family:var(--body);font-weight:600;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--copper)}
+.ladder .pl{margin:10px 0 4px;font-size:15px}
+.ladder .amt{font-family:var(--display);font-weight:600;font-size:2.2rem;color:var(--gold);margin:0;font-variant-numeric:tabular-nums}
+.ladder .pp{margin:2px 0 0;font-size:15px;opacity:.85}
+.ladder .incl{list-style:none;padding:0;margin:40px auto 0;max-width:560px;text-align:left}
+.ladder .incl li{padding-block:10px;border-top:1px solid var(--line)}
+.ladder .vipnote{max-width:600px;margin:28px auto 0;font-size:16px}
+@media (max-width:860px){.ladder .tiers{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:460px){.ladder .tiers{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -420,7 +439,7 @@ footer{padding:36px 20px calc(36px + env(safe-area-inset-bottom,0px));text-align
     <h1>The Scrumptious Touch Reset</h1>
     <p class="hq">"I just don't feel much. Is this it?"</p>
     <p class="sub"><b>Turn yourself on on purpose, and ask for the sex you want, in 12 weeks.</b><br>30 seconds to three minutes a day, for when he touches you and you go stiff, or you don't feel anything at all.</p>
-    <div class="ctas"><a class="btn" href="#join">Join the January waitlist</a></div>
+    <div class="ctas"><a class="btn" href="#price">See the price and join</a></div>
   </div></div>
 </header>
 <!-- AS SEEN IN STRIP -->
@@ -441,7 +460,7 @@ footer{padding:36px 20px calc(36px + env(safe-area-inset-bottom,0px));text-align
     <p class="turn">You lead everything else. This is the one place you get to stop leading, and feel.</p>
   </div></div>
 
-  <div class="midcta"><a class="btn" href="#join">Get my Private Invite</a><span>The price, the dates and how to join.</span></div>
+  <div class="midcta"><a class="btn" href="#price">See the price and join</a><span>The price, the dates and how to join.</span></div>
 </section>
 
 <!-- 2 FROM / TO on the peonies -->
@@ -479,7 +498,7 @@ footer{padding:36px 20px calc(36px + env(safe-area-inset-bottom,0px));text-align
     </div>
   </div>
 
-  <div class="midcta"><a class="btn" href="#join">Get my Private Invite</a><span>The price, the dates and how to join.</span></div>
+  <div class="midcta"><a class="btn" href="#price">See the price and join</a><span>The price, the dates and how to join.</span></div>
 </section>
 
 <!-- 3 THREE WOMEN, staggered, boots overlapping -->
@@ -527,7 +546,7 @@ footer{padding:36px 20px calc(36px + env(safe-area-inset-bottom,0px));text-align
   <div class="wrap">
     <span class="eyebrow">If one of those sentences is yours</span>
     <h2 class="peony-h">None of it is a life sentence.</h2>
-    <div class="ctas" style="margin-top:28px"><a class="btn" href="#join">Join the January waitlist</a></div>
+    <div class="ctas" style="margin-top:28px"><a class="btn" href="#price">See the price and join</a></div>
   </div>
 </section>
 
@@ -548,7 +567,7 @@ footer{padding:36px 20px calc(36px + env(safe-area-inset-bottom,0px));text-align
       <figure class="shot"><p class="ctx">Six months in, she asks for the attention she wants.</p><img src="intensive-testimonial-zeinab.jpg" alt="Message from Zeinab: I now ask for the kind of attention I want without fear that I will be too much." loading="lazy"><figcaption>Zeinab</figcaption></figure>
       <figure class="shot"><p class="ctx">Sexy, sensual and alive, with her partner.</p><img src="media/activation/testimonials/amber.jpg" alt="Message from Amber: I could feel sexy, sensual and alive. Thank you for giving me these new experiences with my partner." loading="lazy"><figcaption>Amber · with her partner</figcaption></figure>
       <figure class="shot"><p class="ctx">For the first time, sex feels part of who she is.</p><img src="media/activation/testimonials/miki.jpg" alt="Message from Miki about sexuality and connection" loading="lazy"><figcaption>Miki · Coach, Canada</figcaption></figure>
-      <figure class="shot"><p class="ctx">Finally safe to land in her body.</p><img src="media/activation/testimonials/justine.jpg" alt="Message from Justine: it was finally safe to deeply land in my body, and I've been able to open in ways I've never had access to before" loading="lazy"><figcaption>Justine</figcaption></figure>
+      <figure class="shot"><p class="ctx">Safe to land in her body, at last.</p><img src="media/activation/testimonials/justine.jpg" alt="Message from Justine: it was finally safe to deeply land in my body, and I've been able to open in ways I've never had access to before" loading="lazy"><figcaption>Justine</figcaption></figure>
     </div>
     <div class="possible" id="stories">
       <span class="eyebrow">What becomes possible</span>
@@ -561,7 +580,7 @@ footer{padding:36px 20px calc(36px + env(safe-area-inset-bottom,0px));text-align
   </div>
 </section>
 
-<div class="ctaband onphoto" style="--scrim:linear-gradient(90deg,rgba(13,12,11,.55),rgba(13,12,11,.18) 55%,rgba(13,12,11,0));--scrim-m:linear-gradient(180deg,rgba(13,12,11,.15),rgba(13,12,11,.55));min-height:min(60vh,560px)"><img class="bg" src="vip-site-16.jpg" alt="Orange and gold tassels falling over a bare shoulder" style="object-position:center 45%"><div class="wrap"><p>Ready to feel turned on again?</p><div class="ctas"><a class="btn" href="#join">Join the January waitlist</a></div></div></div>
+<div class="ctaband onphoto" style="--scrim:linear-gradient(90deg,rgba(13,12,11,.55),rgba(13,12,11,.18) 55%,rgba(13,12,11,0));--scrim-m:linear-gradient(180deg,rgba(13,12,11,.15),rgba(13,12,11,.55));min-height:min(60vh,560px)"><img class="bg" src="vip-site-16.jpg" alt="Orange and gold tassels falling over a bare shoulder" style="object-position:center 45%"><div class="wrap"><p>Ready to feel turned on again?</p><div class="ctas"><a class="btn" href="#price">See the price and join</a></div></div></div>
 
 <!-- 13 PROMISE: card over the birch photo -->
 
@@ -604,7 +623,7 @@ footer{padding:36px 20px calc(36px + env(safe-area-inset-bottom,0px));text-align
     <figure class="story-photo alexph"><img src="media/activation/alex-juliette-field.jpg" alt="Juliette in a pink dress holding hands with Alex in a field" loading="lazy"></figure>
   </div>
 
-  <div class="midcta"><a class="btn" href="#join">Get my Private Invite</a><span>The price, the dates and how to join.</span></div>
+  <div class="midcta"><a class="btn" href="#price">See the price and join</a><span>The price, the dates and how to join.</span></div>
 </section>
 
 <!-- 6 PLEASURE: bath, card overlapping -->
@@ -624,7 +643,7 @@ footer{padding:36px 20px calc(36px + env(safe-area-inset-bottom,0px));text-align
     </div>
   </div>
 
-  <div class="midcta"><a class="btn" href="#join">Get my Private Invite</a><span>The price, the dates and how to join.</span></div>
+  <div class="midcta"><a class="btn" href="#price">See the price and join</a><span>The price, the dates and how to join.</span></div>
 </section>
 
 <!-- 9 NUMBERS -->
@@ -632,7 +651,7 @@ footer{padding:36px 20px calc(36px + env(safe-area-inset-bottom,0px));text-align
   <div class="wrap row">
     <div><b>8</b><span>modules</span></div>
     <div><b>12</b><span>weeks</span></div>
-    <div><b>4</b><span>parts</span></div>
+    <div><b>5</b><span>steps</span></div>
     <div><b>12</b><span>places</span></div>
   </div>
 </section>
@@ -657,7 +676,7 @@ footer{padding:36px 20px calc(36px + env(safe-area-inset-bottom,0px));text-align
     <div class="side"><img src="media/activation/hands-heart-bw.jpg" alt="Black and white: Juliette's two hands resting on a woman's back, a heart ring on one finger" style="object-position:50% 50%"></div>
   </div>
 
-  <div class="midcta"><a class="btn" href="#join">Get my Private Invite</a><span>The price, the dates and how to join.</span></div>
+  <div class="midcta"><a class="btn" href="#price">See the price and join</a><span>The price, the dates and how to join.</span></div>
 </section>
 
 <!-- 12 STORIES -->
@@ -699,10 +718,10 @@ footer{padding:36px 20px calc(36px + env(safe-area-inset-bottom,0px));text-align
     <details class="item"><summary>When does it start?</summary><div class="ans"><p>The first module goes live on Monday 18 January 2027, and our first call is on Sunday 24 January. Twelve places. A new group starts every month after that.</p></div></details>
     <details class="item"><summary>Is it online or in person?</summary><div class="ans"><p>Online. You join from wherever you are.</p></div></details>
     <details class="item"><summary>What if I miss a week?</summary><div class="ans"><p>Every call is recorded. You keep the modules for 12 months, along with your 12 months of Scrumptious Confessions.</p></div></details>
-    <details class="item"><summary>How much is it?</summary><div class="ans"><p>From just under £1,500. Your Private Invite has the full breakdown, including payment plans and the option to add a Half Day VIP with me.</p><p>Join the waitlist and I'll send you your Private Invite, with everything that's included and how to join.</p></div></details>
+    <details class="item"><summary>How much is it?</summary><div class="ans"><p>£1,497 for the first three places, or 3 monthly payments of £555. The price goes up as places fill, to £2,997 for the last three. <a href="#price">See every price</a>.</p></div></details>
   </div>
 
-  <div class="midcta"><a class="btn" href="#join">Get my Private Invite</a><span>The price, the dates and how to join.</span></div>
+  <div class="midcta"><a class="btn" href="#price">See the price and join</a><span>The price, the dates and how to join.</span></div>
 </section>
 
 <!-- 5 STORIES FROM THE ROOM: collage -->
@@ -720,27 +739,50 @@ footer{padding:36px 20px calc(36px + env(safe-area-inset-bottom,0px));text-align
     </div>
   </div>
 
-  <div class="midcta"><a class="btn" href="#join">Get my Private Invite</a><span>The price, the dates and how to join.</span></div>
+  <div class="midcta"><a class="btn" href="#price">See the price and join</a><span>The price, the dates and how to join.</span></div>
+</section>
+
+<!-- PRICE LADDER (draft 21 Dec 2026). To stamp a tier: add class "claimed" and move "now" to the next tier, then swap the Stripe buttons. -->
+<section class="ladder" id="price">
+  <div class="wrap">
+    <span class="eyebrow">The price</span>
+    <h2>The earlier you join, the less you pay.</h2>
+    <p class="lsub">Twelve places. The price goes up every three places, so the women who say yes first pay the least.</p>
+    <div class="tiers">
+      <div class="tier now"><span class="tag">Open now</span><p class="pl">Places 1 to 3</p><p class="amt">£1,497</p><p class="pp">or 3 × £555</p></div>
+      <div class="tier"><span class="tag">Next</span><p class="pl">Places 4 to 6</p><p class="amt">£1,997</p><p class="pp">or 3 × £740</p></div>
+      <div class="tier"><span class="tag">Then</span><p class="pl">Places 7 to 9</p><p class="amt">£2,497</p><p class="pp">or 3 × £925</p></div>
+      <div class="tier"><span class="tag">Last</span><p class="pl">Places 10 to 12</p><p class="amt">£2,997</p><p class="pp">or 3 × £1,111</p></div>
+    </div>
+    <div class="ctas" style="justify-content:center;margin-top:36px"><a class="btn" href="https://buy.stripe.com/8x25kCbCjgty3Pv5aJ0co2D">Pay £1,497 in full</a><a class="btn ghost" href="https://buy.stripe.com/7sY4gyfSz1yE99PeLj0co2E">Pay in 3 × £555</a></div>
+    <ul class="incl">
+      <li>The 8 modules, yours for 12 months</li>
+      <li>A live call with me every Sunday, for all 12 weeks</li>
+      <li>12 months of Scrumptious Confessions (worth £1,332)</li>
+      <li>The full Communication and Intimacy Cards set (worth £55)</li>
+    </ul>
+    <p class="vipnote"><b>Want a half day with me too?</b> 3 hours together, online first, or in person near Tunbridge Wells on request. The first three women to add it pay £1,000 (normally £1,500). Add it when you pay in full, or straight after joining.</p>
+  </div>
 </section>
 
 <!-- 15 CLOSE: words on the garden photo -->
 <section class="onphoto close" id="join"><span id="waitlist"></span>
   <img class="bg" src="media/activation/garden-mustard.jpg" alt="Juliette in a garden, mustard shawl and green blouse, among heather and daffodils">
   <div class="wrap"><div class="panel">
-    <span class="eyebrow">The January group</span>
+    <span class="eyebrow">Not ready to decide?</span>
     <h2>If one of those sentences was yours, come and join me.</h2>
     <p>The first module goes live on <b>Monday 18 January 2027</b>. I'm keeping this group small on purpose: twelve women, so each of you gets my individual attention.</p>
     <p>You don't need to have all the answers before you come. That's what we're here to explore.</p>
-    <p>Join the waitlist and I'll send you your Private Invite: everything about the group, the price, and how to join.</p>
+    <p>Leave your name and email, and I'll send you your Private Invite: everything about the group in one place, so you can come back to it when you're ready.</p>
     <form id="wl" novalidate>
       <label for="wl-name" style="position:absolute;left:-9999px">First name</label>
       <input id="wl-name" type="text" placeholder="First name" autocomplete="given-name">
       <label for="wl-email" style="position:absolute;left:-9999px">Email</label>
       <input id="wl-email" type="email" placeholder="Email" autocomplete="email">
       <input id="wl-hp" type="text" name="hp_field" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
-      <button class="btn" type="submit">Join the waitlist</button>
+      <button class="btn" type="submit">Send me my Private Invite</button>
     </form>
-        <p class="done-msg" id="wl-done" hidden>You're on the list. I'll send you your Private Invite personally.</p>
+        <p class="done-msg" id="wl-done" hidden>It's on its way. Check your inbox for your Private Invite.</p>
     <p class="note">Questions first? Email me at <a href="mailto:support@feelfullyyou.com" style="color:var(--gold)">support@feelfullyyou.com</a>, or DM me on Instagram, <a href="https://www.instagram.com/juliettekaraman/" style="color:var(--gold)">@juliettekaraman</a>.</p>
     
   </div></div>
@@ -759,9 +801,9 @@ document.getElementById('wl').addEventListener('submit',function(e){
   fetch('/.netlify/functions/subscribe',{method:'POST',headers:{'Content-Type':'application/json'},
     body:JSON.stringify({email:email,firstName:name,hp_field:document.getElementById('wl-hp').value,tagIds:[25243380],sequenceIds:[2952316]})})
   .then(function(r){if(!r.ok)throw new Error(r.status);
-    f.hidden=true;done.textContent="You're on the list. I'll send you your Private Invite personally.";done.hidden=false;
+    f.hidden=true;done.textContent="It's on its way. Check your inbox for your Private Invite.";done.hidden=false;
     if(typeof gtag==='function')gtag('event','generate_lead',{form:'activation-waitlist'});})
-  .catch(function(){btn.disabled=false;btn.textContent='Join the waitlist';done.textContent="That didn't go through. Try again, or email juliette@feelfullyyou.com and I'll add you.";done.hidden=false;});
+  .catch(function(){btn.disabled=false;btn.textContent='Send me my Private Invite';done.textContent="That didn't go through. Try again, or email support@feelfullyyou.com and I'll add you.";done.hidden=false;});
 });
 </script>
 </body>
