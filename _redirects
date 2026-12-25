@@ -77,6 +77,7 @@ https://shop.feelfullyyou.com/*  https://feelfullyyou.com/my-cards/  301!
 /hotflushes                     /my-cards/?unlock=31-days-closer                    302
 /gift/both                      /my-cards/?unlock=couples,friends-family            302
 /gift/everything                /my-cards/?unlock=couples,friends-family,trust-repair,touch-languages,31-days-closer,three-answers  302
+/gift/hotels                    /my-cards/?unlock=taster                            302
 /gift                           /cards                                              302
 
 # Pretty URLs — strip .html extension
