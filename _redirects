@@ -353,3 +353,6 @@ https://shop.feelfullyyou.com/*  https://feelfullyyou.com/my-cards/  301!
 
 # 404 fallback
 /*                              /404.html                       404
+
+/confessions-waitlist /scrumptious-confessions-membership 302
+/confessions-waitlist.html /scrumptious-confessions-membership 302
