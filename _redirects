@@ -352,7 +352,7 @@ https://shop.feelfullyyou.com/*  https://feelfullyyou.com/my-cards/  301!
 /yoni-steaming                  /podcast-yoni-steaming.html             200
 
 # 404 fallback
+/confessions-waitlist       /scrumptious-confessions-membership   302!
+/confessions-waitlist.html  /scrumptious-confessions-membership   302!
 /*                              /404.html                       404
 
-/confessions-waitlist /scrumptious-confessions-membership 302
-/confessions-waitlist.html /scrumptious-confessions-membership 302
