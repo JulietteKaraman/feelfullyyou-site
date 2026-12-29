@@ -4,17 +4,17 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <!-- 20 Nov 2026, Juliette: "Facebook, how do we get their email?" Her Facebook is a personal profile, so ManyChat can't help. This page asks for the email first, then opens the free strawberry Touch Point. Same Kit tag + sequence as the Instagram TOUCH DM flow. -->
-<title>Try one free &middot; 31 Touch Points &middot; Feel Fully You</title>
-<meta name="description" content="Try the first Touch Point free. Three minutes, a strawberry, and Juliette Karaman's voice walking you both through it.">
+<title>Try one Touch Point, free &middot; Feel Fully You</title>
+<meta name="description" content="Try one Touch Point, free. Three minutes, a strawberry, and Juliette Karaman's voice walking you both through it.">
 <link rel="canonical" href="https://feelfullyyou.com/try-one-free">
-<meta property="og:title" content="Try the first Touch Point free">
+<meta property="og:title" content="Try one Touch Point, free">
 <meta property="og:description" content="Three minutes, a strawberry, and my voice walking you both through it.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://feelfullyyou.com/try-one-free">
 <meta property="og:image" content="https://feelfullyyou.com/31-touch-points-og.jpg">
 <meta property="og:site_name" content="Feel Fully You">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Try the first Touch Point free">
+<meta name="twitter:title" content="Try one Touch Point, free">
 <meta name="twitter:description" content="Three minutes, a strawberry, and my voice walking you both through it.">
 <meta name="twitter:image" content="https://feelfullyyou.com/31-touch-points-og.jpg">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -48,6 +48,8 @@
   .feel{font-family:'Poppins',sans-serif;font-weight:600;font-size:18px;line-height:1.4;color:#fefcfa;margin:-8px auto 22px;max-width:30ch}.him{font-size:15px;color:#4a3d2c;margin-top:16px;font-style:italic;text-align:center}.small{font-size:13px;color:#7a6c58;margin-top:12px;text-align:center}
   .msg{margin-top:14px;font-weight:600;color:#a33}
   .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.itvline{font-size:15px;font-weight:600;color:#a88538;margin:6px 0 18px}
+.who{border:0;margin:14px 0 6px;padding:0}.who legend{font-weight:600;margin-bottom:8px}.who label{display:flex;align-items:center;gap:10px;font-weight:400;margin:6px 0;cursor:pointer}.who input{width:auto;margin:0;accent-color:#a88538}
 </style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-SY8NKELMNZ"></script>
 <script>
@@ -56,12 +58,13 @@
 <body>
 <div class="top"><a href="/">Feel Fully <b>You</b></a></div>
 <main class="wrap">
-  <p class="kick">A free touch date for two</p>
-  <h1>Try one Touch Point, <em>free.</em></h1>
-  <p class="feel">He leads. She receives.</p>
+  <p class="kick">A free Touch Point, for the two of you</p>
+  <h1>Feel what three minutes of Touch <em>does between you.</em></h1>
+  <p class="feel">One of you leads. One of you receives. I'll tell you which is which.</p>
   <p class="sub">Three minutes, a strawberry, and my voice walking you both through it.</p>
   <img class="ph" src="media/tp-taste-itv-poster.jpg" alt="A couple trying The Fruit Touch Point, one feeding the other a strawberry">
   <ul class="ticks"><li>Clothes on, no talking, no next move</li><li>Opens straight away on your phone</li><li>Nothing to download</li></ul>
+  <p class="itvline">As seen on ITV: the berry moment with a celebrity couple at my house.</p>
   <div class="card">
   <form id="f" novalidate>
     <label for="n">Your first name</label>
@@ -69,25 +72,31 @@
     <label for="e">Your email</label>
     <input id="e" name="email" type="email" autocomplete="email" required>
     <div class="hp" aria-hidden="true"><input id="hp" tabindex="-1" autocomplete="off"></div>
-    <button id="b" type="submit">Send it to me</button>
+    <fieldset class="who"><legend>Are you doing this as a couple?</legend>
+      <label><input type="radio" name="who" value="couple" checked> Yes, with my partner</label>
+      <label><input type="radio" name="who" value="single"> Just me</label>
+    </fieldset>
+    <button id="b" type="submit">Send me the free Touch Point</button>
   </form>
-  <p class="him">For him: bring it to her. All she has to do is receive.</p>
+  <p class="him">If you'll be the one leading, bring it to her. All she has to do is receive.</p>
   <p class="msg" id="m" hidden></p>
-  <p class="small">It opens straight away, and I'll email it to you too, so it's there when you're both ready.</p>
+  <p class="small">It opens straight away, and I'll email it to you too, so it's there when you're both ready. A few emails from me follow over the next week, and you can unsubscribe in one click.</p>
   </div>
 </main>
 <script>
+/* Kit tags for the couple / single question (set 29 Dec 2026) */
+var COUPLE_TAG=0,SINGLE_TAG=0;
 document.getElementById('f').addEventListener('submit',function(ev){
   ev.preventDefault();
   var name=document.getElementById('n').value.trim(),email=document.getElementById('e').value.trim(),b=document.getElementById('b'),m=document.getElementById('m');
   if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){m.textContent='Pop in a full email address and try again.';m.hidden=false;return;}
   b.disabled=true;b.textContent='Sending...';
   fetch('/.netlify/functions/subscribe',{method:'POST',headers:{'Content-Type':'application/json'},
-    body:JSON.stringify({email:email,firstName:name,hp_field:document.getElementById('hp').value,tagIds:[26235735,26821780]})})
+    body:JSON.stringify({email:email,firstName:name,hp_field:document.getElementById('hp').value,tagIds:(document.querySelector('input[name=who]:checked').value==='single'?[26235735,26821780,SINGLE_TAG]:[26235735,26821780,COUPLE_TAG]).filter(Boolean)})})
   .then(function(r){if(!r.ok)throw new Error(r.status);
     if(typeof gtag==='function')gtag('event','generate_lead',{form:'try-one-free'});
     window.location.href='https://app.feelfullyyou.com/taste/31-touch-points?from=form';})
-  .catch(function(){b.disabled=false;b.textContent='Send it to me';m.textContent="That didn't go through. Try again, or email support@feelfullyyou.com and I'll send it to you.";m.hidden=false;});
+  .catch(function(){b.disabled=false;b.textContent='Send me the free Touch Point';m.textContent="That didn't go through. Try again, or email support@feelfullyyou.com and I'll send it to you.";m.hidden=false;});
 });
 </script>
 </body>
