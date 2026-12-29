@@ -3,19 +3,19 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<!-- 29 Dec 2026: New Year gift. Free until the end of Thu 1 Jan 2027 (UK); from 2 Jan 00:00 UK the script below hides the form and sends people to the £17 page. 18 Dec 2026: free Christmas gift sign-up page. This form only TAGS the person (new tag 27556452). The Kit automation "Free gift welcome: The Trace (Christmas 2026)" starts the welcome sequence once Juliette switches it on. Do not add sequenceIds. NOT deployed until Juliette says yes. -->
+<!-- 29 Dec 2026: New Year gift. Free until midnight at the end of Sat 2 Jan 2027 (UK); from 3 Jan 00:00 UK the script below hides the form and sends people to the £17 page. 18 Dec 2026: free Christmas gift sign-up page. This form only TAGS the person (new tag 27556452). The Kit automation "Free gift welcome: The Trace (Christmas 2026)" starts the welcome sequence once Juliette switches it on. Do not add sequenceIds. NOT deployed until Juliette says yes. -->
 <title>Free: The Trace &middot; Feel Fully You</title>
-<meta name="description" content="Normally £17, free until 1 January. About ten minutes for two, fully clothed. One of you leads, the other receives. Nothing has to happen after.">
+<meta name="description" content="Normally £17, free until 2 January. About ten minutes for two, fully clothed. One of you leads, the other receives. Nothing has to happen after.">
 <link rel="canonical" href="https://feelfullyyou.com/gift-the-trace">
-<meta property="og:title" content="The Trace, free until 1 January">
-<meta property="og:description" content="Normally £17, free until 1 January. About ten minutes for two, fully clothed. One of you leads, the other receives. Nothing has to happen after.">
+<meta property="og:title" content="The Trace, free until 2 January">
+<meta property="og:description" content="Normally £17, free until 2 January. About ten minutes for two, fully clothed. One of you leads, the other receives. Nothing has to happen after.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://feelfullyyou.com/gift-the-trace">
 <meta property="og:image" content="https://feelfullyyou.com/the-trace-og.jpg">
 <meta property="og:site_name" content="Feel Fully You">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="The Trace, free until 1 January">
-<meta name="twitter:description" content="Normally £17, free until 1 January. About ten minutes for two, fully clothed. One of you leads, the other receives. Nothing has to happen after.">
+<meta name="twitter:title" content="The Trace, free until 2 January">
+<meta name="twitter:description" content="Normally £17, free until 2 January. About ten minutes for two, fully clothed. One of you leads, the other receives. Nothing has to happen after.">
 <meta name="twitter:image" content="https://feelfullyyou.com/the-trace-og.jpg">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -66,13 +66,13 @@ window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);
   <div class="pic"><img class="ph" src="media/jaw-trace-still.jpg" alt="A hand tracing along a woman's jaw, her eyes closed"></div>
   <div class="copy">
   <p class="kick">My New Year gift to you</p>
-  <h1>The Trace, <em>free until 1&nbsp;January.</em></h1>
+  <h1>The Trace, <em>free until 2&nbsp;January.</em></h1>
   <p class="was">Normally <s>£17</s>. Yours to keep.</p>
   <p class="feel">One of you leads. The other receives.</p>
   <p class="sub">About ten minutes, fully clothed. I talk you both through every step. Nothing has to happen after.</p>
   <ul class="ticks"><li>For you and your partner</li><li>Opens straight away on your phone</li><li>Nothing to download</li></ul>
   <div class="card">
-  <div class="closed" id="closed" hidden><p class="feel" style="color:var(--ink)">The free gift ended on 1&nbsp;January.</p><p>The Trace is £17, and it opens on your phone the minute you pay.</p><a href="/the-trace">Get The Trace &middot; £17</a></div>
+  <div class="closed" id="closed" hidden><p class="feel" style="color:var(--ink)">The free gift ended on 2&nbsp;January.</p><p>The Trace is £17, and it opens on your phone the minute you pay.</p><a href="/the-trace">Get The Trace &middot; £17</a></div>
   <form id="f" novalidate>
     <label for="n">Your first name</label>
     <input id="n" name="firstName" autocomplete="given-name" required>
@@ -87,8 +87,8 @@ window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);
   </div>
 </main>
 <script>
-/* Free until the end of 1 Jan 2027 UK (GMT in January). From 2 Jan 00:00 UK: hide the form, show the £17 door. Preview with ?closed=1 */
-(function(){var end=Date.UTC(2027,0,2,0,0,0);if(Date.now()>=end||/[?&]closed=1/.test(location.search)){document.getElementById('f').hidden=true;var sm=document.querySelector('.small');if(sm)sm.hidden=true;document.getElementById('closed').hidden=false;var k=document.querySelector('.kick');if(k)k.textContent='The Trace';var h=document.querySelector('h1');if(h)h.innerHTML='The Trace, <em>£17.</em>';var w=document.querySelector('.was');if(w)w.hidden=true;}})();
+/* Free until midnight at the end of 2 Jan 2027 UK (GMT in January). From 3 Jan 00:00 UK: hide the form, show the £17 door. Preview with ?closed=1 */
+(function(){var end=Date.UTC(2027,0,3,0,0,0);if(Date.now()>=end||/[?&]closed=1/.test(location.search)){document.getElementById('f').hidden=true;var sm=document.querySelector('.small');if(sm)sm.hidden=true;document.getElementById('closed').hidden=false;var k=document.querySelector('.kick');if(k)k.textContent='The Trace';var h=document.querySelector('h1');if(h)h.innerHTML='The Trace, <em>£17.</em>';var w=document.querySelector('.was');if(w)w.hidden=true;}})();
 document.getElementById('f').addEventListener('submit',function(ev){
   ev.preventDefault();
   var name=document.getElementById('n').value.trim(),email=document.getElementById('e').value.trim(),b=document.getElementById('b'),m=document.getElementById('m');
