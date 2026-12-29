@@ -74,7 +74,7 @@ section{padding-block:clamp(80px,11vw,140px);position:relative}
 .hero{min-height:100vh;min-height:min(100svh,980px)}
 .hero>img.bg{object-position:72% 30%}
 .hero .copy{max-width:640px;display:flex;flex-direction:column;gap:22px;padding-block:120px 70px}
-.hero h1{font-size:clamp(3rem,7.4vw,6.2rem);line-height:.98}
+.hero h1{font-size:clamp(2.05rem,5.4vw,4.2rem);line-height:1.04}
 .hero .hq{font-family:var(--display);font-style:italic;font-weight:500;font-size:clamp(1.5rem,2.8vw,2.3rem);line-height:1.2;color:var(--gold)}
 .hero .sub{font-size:clamp(1.15rem,1.7vw,1.4rem);color:var(--ink);font-weight:500}
 .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
@@ -354,7 +354,7 @@ footer{padding:36px 20px calc(36px + env(safe-area-inset-bottom,0px));text-align
 .story-alex img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:30% 40%}
 
 /* 30 Nov 2026: hero words on the right, her face clear on the left (desktop) */
-@media (min-width:861px){.hero{--scrim:linear-gradient(270deg,rgba(13,12,11,.92) 0%,rgba(13,12,11,.78) 38%,rgba(13,12,11,.1) 62%,rgba(13,12,11,0) 100%)}.hero .copy{margin-left:auto;max-width:560px}.hero h1{font-size:clamp(3rem,5.6vw,5rem)}.hero>img.bg{object-position:20% 30%}}
+@media (min-width:861px){.hero{--scrim:linear-gradient(270deg,rgba(13,12,11,.92) 0%,rgba(13,12,11,.78) 38%,rgba(13,12,11,.1) 62%,rgba(13,12,11,0) 100%)}.hero .copy{margin-left:auto;max-width:560px}.hero h1{font-size:clamp(2.4rem,3.9vw,3.6rem)}.hero>img.bg{object-position:20% 30%}}
 
 /* 30 Nov 2026: ITV berry story + faint lace behind "Why nothing has worked yet" */
 .itv-story{margin-top:16px;font-size:1.02rem;line-height:1.6;color:var(--text)}
@@ -422,6 +422,26 @@ footer{padding:36px 20px calc(36px + env(safe-area-inset-bottom,0px));text-align
 .ladder .vipnote{max-width:600px;margin:28px auto 0;font-size:16px}
 @media (max-width:860px){.ladder .tiers{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:460px){.ladder .tiers{grid-template-columns:1fr}}
+/* POP helpers (29 Dec 2026): long sections get colour, weight and callouts */
+.hl{color:var(--gold);font-weight:700}
+.light .hl{color:#8a5e10}
+.callout{margin:34px 0 6px;padding:22px 26px;border-left:4px solid var(--copper);background:rgba(208,144,111,.14);font-family:var(--display);font-weight:600;font-size:clamp(1.35rem,2.4vw,1.85rem);line-height:1.3;color:var(--ink)}
+.light .callout{background:#fff;color:#1c1714;border-left-color:#a8562f}
+.mightlist{list-style:none;margin:22px 0;padding:0;display:grid;gap:14px}
+.mightlist li{position:relative;padding-left:30px;font-size:1.15rem}
+.mightlist li::before{content:"";position:absolute;left:0;top:.62em;width:16px;height:2px;background:var(--gold)}
+.mightlist b{color:var(--ink)}
+section.offer{background:var(--night-2);text-align:left;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+section.offer .wrap{max-width:900px}
+section.offer h2{margin:18px 0 30px}
+section.offer p{font-size:1.18rem}
+section.offer .facts{display:flex;flex-wrap:wrap;gap:12px;margin:8px 0 28px}
+section.offer .facts span{border:1.5px solid var(--gold);color:var(--gold);font-weight:600;font-size:15px;letter-spacing:.08em;text-transform:uppercase;padding:10px 16px;border-radius:99px}
+.proof .quotes.two{grid-template-columns:repeat(2,1fr)}
+@media (max-width:860px){.proof .quotes.two{grid-template-columns:1fr}}
+.pcard .qd b{color:#1c1714}
+.faq .ans strong{color:#1c1714}
+.then li b{color:var(--gold)}
 </style>
 </head>
 <body>
@@ -435,11 +455,11 @@ footer{padding:36px 20px calc(36px + env(safe-area-inset-bottom,0px));text-align
 <header class="onphoto hero">
   <img class="bg" src="media/activation/hero-orange-leaves.jpg" alt="Juliette among green leaves in an orange satin shirt, hand on her cheek, looking straight at you">
   <div class="wrap"><div class="copy">
-    <span class="eyebrow">For women in a relationship</span>
-    <h1>The Scrumptious Touch Reset</h1>
+    <span class="eyebrow">For women in a long-term relationship</span>
     <p class="hq">"I just don't feel much. Is this it?"</p>
-    <p class="sub"><b>Turn yourself on on purpose, and ask for the sex you want, in 12 weeks.</b><br>30 seconds to three minutes a day, for when he touches you and you go stiff, or you don't feel anything at all.</p>
-    <div class="ctas"><a class="btn" href="#price">See the price and join</a></div>
+    <h1>Feel your body say yes when your partner reaches for you again.</h1>
+    <p class="sub"><b>For when he touches you and you go stiff, or feel nothing at all.</b><br>Get your turn-on back, and the words to ask for the sex you actually want.</p>
+    <div class="ctas"><a class="btn" href="#price">I want my turn-on back</a></div>
   </div></div>
 </header>
 <!-- AS SEEN IN STRIP -->
@@ -452,15 +472,16 @@ footer{padding:36px 20px calc(36px + env(safe-area-inset-bottom,0px));text-align
   <img class="lace-bg" src="media/activation/lace-bw.jpg" alt="" loading="lazy">
   <div class="wrap"><div class="lacecard">
     <span class="eyebrow">Why nothing has worked yet</span>
-    <h2 style="margin:18px 0 28px">Date nights, lingerie, the weekend away. You've probably tried some of it.</h2>
-    <p>You live a big life. You're very fucking capable.<br>If you're honest, he isn't quite matching you there.<br>So you started running intimacy too.<br>He stopped leading. <strong class="cu">Part of you wishes he still would.</strong></p>
-    <p>For you, it might be your shoulders living up by your ears, and you don't even notice.<br>It might be that work is the one place you feel competent, so you pour more in.<br>It might be that you've become kind, polite flatmates, and nobody brings up the talk.</p>
-    <p>Most people don't believe 30 seconds of Touch can change anything. <strong class="cu" style="font-family:var(--display);font-style:italic;font-weight:700;font-size:1.2em">Done every day, it changes more than one big night every six weeks.</strong></p>
-    <p>The Scrumptious Touch Reset starts with the Touch that comes before sex. <strong style="color:#fff;font-weight:700">30 seconds to three minutes a day.</strong> Your body gets a safe place to turn on, and you get the words to ask for what you want.</p>
-    <p class="turn">You lead everything else. This is the one place you get to stop leading, and feel.</p>
+    <h2 style="margin:18px 0 28px">You've tried the date nights and the lingerie, and your body still won't follow.</h2>
+    <p><b class="hl">You live a big life. You're very fucking capable.</b><br>You run the house, the diary, the work. If you're honest, he isn't quite matching you there.<br>So you started running intimacy too.<br>He stopped leading. <strong class="cu">Part of you wishes he still would.</strong></p>
+    <ul class="mightlist">
+      <li>Your <b>shoulders live up by your ears</b>, and you don't even notice.</li>
+      <li>Work is <b>the one place you feel competent</b>, so you pour more in.</li>
+      <li>You've become <b>kind, polite flatmates</b>, and nobody brings up the talk.</li>
+    </ul>
+    <p class="callout">You love him. Your body just stopped saying yes.</p>
+    <p>Most people don't believe a few minutes of Touch can change anything. <strong class="cu" style="font-family:var(--display);font-style:italic;font-weight:700;font-size:1.2em">Two or three minutes a day matters more than one big night every six weeks.</strong></p>
   </div></div>
-
-  <div class="midcta"><a class="btn" href="#price">See the price and join</a><span>The price, the dates and how to join.</span></div>
 </section>
 
 <!-- 2 FROM / TO on the peonies -->
@@ -468,7 +489,7 @@ footer{padding:36px 20px calc(36px + env(safe-area-inset-bottom,0px));text-align
   <img class="fade-bg" src="media/activation/hand-heart-noface.jpg" alt="" style="object-position:40% 30%">
   <div class="wrap">
     <span class="eyebrow">Where you are, and where you'll be</span>
-    <h2>From "Is this it?" to "This. More like this."</h2>
+    <h2>You go from "Is this it?" to hearing yourself say "This. More like this."</h2>
     <div class="cols">
       <div class="col now">
         <h3>Right now</h3>
@@ -487,18 +508,18 @@ footer{padding:36px 20px calc(36px + env(safe-area-inset-bottom,0px));text-align
       <div class="col then">
         <h3>By the end</h3>
         <ul>
-          <li>You notice the moment you go stiff, and you can come back.</li>
-          <li>You know your yes, your maybe and your no.</li>
-          <li>You know how your desire actually starts.</li>
-          <li>You know what turns you on, and what turns you off.</li>
-          <li>You can turn yourself on, on purpose.</li>
-          <li>You can ask for the Touch, and the sex, you want.</li>
+          <li>His hand lands on the small of your back in the kitchen, and <b>instead of bracing, you lean in.</b></li>
+          <li>You feel the moment you go stiff, and <b>you know how to come back.</b></li>
+          <li>You know your yes, your maybe and your no, and <b>you can say each one out loud.</b></li>
+          <li>You know how your desire actually starts, so <b>you stop waiting for it to arrive on its own.</b></li>
+          <li><b>You can turn yourself on, on purpose.</b></li>
+          <li>You ask for the Touch, and the sex, you want, <b>in one clear sentence.</b></li>
         </ul>
       </div>
     </div>
   </div>
 
-  <div class="midcta"><a class="btn" href="#price">See the price and join</a><span>The price, the dates and how to join.</span></div>
+  <div class="midcta"><a class="btn" href="#offer">Show me how</a></div>
 </section>
 
 <!-- 3 THREE WOMEN, staggered, boots overlapping -->
@@ -506,34 +527,47 @@ footer{padding:36px 20px calc(36px + env(safe-area-inset-bottom,0px));text-align
   <div class="wrap">
     <div class="head">
       <span class="eyebrow">Who it's for</span>
-      <h2 style="margin-top:16px">Three women. One thing in common.</h2>
+      <h2 style="margin-top:16px">Whether you go stiff, feel nothing, or just want more, there's a way back in for you.</h2>
     </div>
     <div class="tiles">
       <div class="tile">
-        <div class="img"><img src="media/activation/sequin-hands.jpg" alt="Hands with a gold bracelet holding a copper sequin scarf"><h3>She goes stiff.</h3></div>
-        <p>He reaches, and something in her closes before she's decided anything at all.</p>
+        <div class="img"><img src="media/activation/sequin-hands.jpg" alt="Hands with a gold bracelet holding a copper sequin scarf"><h3>You go stiff.</h3></div>
+        <p>He reaches, and something in you closes before you've decided anything at all.</p>
       </div>
       <div class="tile">
-        <div class="img"><img src="media/activation/sofa-pensive.jpg" alt="Juliette on a sofa in a floral dress, looking away, thoughtful" style="object-position:62% 40%"><h3>The wanting faded.</h3></div>
-        <p>Nothing's wrong exactly. It just went quiet, and she can't remember when.</p>
+        <div class="img"><img src="media/activation/sofa-pensive.jpg" alt="Juliette on a sofa in a floral dress, looking away, thoughtful" style="object-position:62% 40%"><h3>Your wanting went quiet.</h3></div>
+        <p>Nothing's wrong exactly. It just went quiet, and you can't remember when.</p>
       </div>
       <div class="tile">
-        <div class="img"><img src="media/activation/floral-corset-glass.jpg" alt="A woman in a floral lace corset holding a glass of white wine"><h3>It's good. She wants more.</h3></div>
-        <p>She knows there's another level to her pleasure, and she's ready to find it.</p>
+        <div class="img"><img src="media/activation/floral-corset-glass.jpg" alt="A woman in a floral lace corset holding a glass of white wine"><h3>It's good. You want more.</h3></div>
+        <p>You know there's another level to your pleasure, and you're ready to find it.</p>
       </div>
     </div>
-    <div class="tailrow"><div><p class="tail">Three different lives. One way back in: the Touch before sex.</p>
-    <p class="tail-sub">You don't need the same story as anyone else in the group.<br>You don't even need to know exactly what's wrong.<br>You do need a partner, because once a week you practise together.</p></div>
+    <div class="tailrow"><div><p class="tail">Three different lives. <span class="hl">One way back in: the Touch before sex.</span></p>
+    <p class="tail-sub">You don't need the same story as anyone else in the group.<br>You don't even need to know exactly what's wrong.<br><b>You do need a partner</b>, because once a week you practise together.</p></div>
     <img src="media/activation/gold-boots.jpg" alt="Juliette's gold snakeskin ankle boots against a teal door"></div>
+  </div>
+</section>
+
+<!-- MEET THE OFFER (29 Dec 2026): the mechanics live here, not in the hero -->
+<section class="offer" id="offer">
+  <div class="wrap">
+    <span class="eyebrow">What it is</span>
+    <h2>The Scrumptious Touch Reset teaches your body to feel safe enough to turn on again, and gives you the words to ask for what you want.</h2>
+    <div class="facts"><span>8 modules</span><span>12 weeks</span><span>A live call with me every Sunday</span><span>12 places</span></div>
+    <p>It's my group for women in a long-term relationship.</p>
+    <p>We start with the Touch that comes before sex, <b class="hl">two or three minutes a day</b>, because that's where turn-on starts. Your body gets a safe place to turn on, and you get the words to ask for what you want.</p>
+    <p>Small daily Touch is the doorway. <b class="hl">Through it comes the flirting, the laughing, and the steamier Touch you've been missing.</b></p>
+    <p class="callout">You lead everything else. This is the one place you get to stop leading, and feel.</p>
+    <div class="ctas" style="margin-top:30px"><a class="btn" href="#price">I'm ready to feel it again</a></div>
   </div>
 </section>
 
 <!-- PROOF strip (moved below From/To, coach feedback 1 Dec 2026) -->
 <section class="proof">
   <div class="wrap">
-    <div class="quotes">
+    <div class="quotes two">
       <figure><blockquote>"I was able to find my mojo back. To have fun and feel erotic."</blockquote><figcaption>D.</figcaption></figure>
-      <figure><blockquote>"I am now OK in group situations and don't think others are out to get me."</blockquote><figcaption>Claire B</figcaption></figure>
       <figure><blockquote>"Ok so what the fuck has happened. I got back and we talked and he tenderly and very respectfully made love to me for 2 hours."</blockquote><figcaption>A client, the week after we finished</figcaption></figure>
     </div>
     <div class="itvbox"><div class="itvtxt"><p class="itv-t">As seen on ITV</p><div class="itv-story"><p>A celebrity couple came to my house to be coached.</p><p>She asked him to feed her a berry from his mouth. He didn't want to.<br>So she laughed it off, and asked for a different one.<br>He fed it to her. It didn't land.</p><p>I'd been watching for her pleasure language. Then I fed her one.<br><b class="cu">That landed.</b></p><p>She knew how to ask. She knew how to receive.<br>What was missing was Touch that spoke her language.</p></div></div><div class="vid tall"><video src="media/tp-itv-raspberry.mp4" poster="media/tp-itv-raspberry-still.jpg" controls playsinline preload="metadata"></video></div></div>
@@ -546,7 +580,7 @@ footer{padding:36px 20px calc(36px + env(safe-area-inset-bottom,0px));text-align
   <div class="wrap">
     <span class="eyebrow">If one of those sentences is yours</span>
     <h2 class="peony-h">None of it is a life sentence.</h2>
-    <div class="ctas" style="margin-top:28px"><a class="btn" href="#price">See the price and join</a></div>
+    <p class="big" style="margin-top:18px;color:var(--gold)">Your body can learn to say yes again.</p>
   </div>
 </section>
 
@@ -554,8 +588,8 @@ footer{padding:36px 20px calc(36px + env(safe-area-inset-bottom,0px));text-align
 <section class="stories light">
   <div class="wrap">
     <div class="head">
-      <span class="eyebrow">From women who did the work with me</span>
-      <h2 style="margin-top:16px">In their words.</h2>
+      <span class="eyebrow">From women I've worked with, one to one and in my groups</span>
+      <h2 style="margin-top:16px">Women who went stiff or felt nothing are finding their mojo again, and asking for what they want.</h2>
     </div>
     <div class="lead2">
       <figure class="leadshot"><p class="ctx">She felt safe enough to surrender, and found her mojo again.</p><img src="media/activation/testimonials/d.jpg" alt="Message from D. about feeling safe, finding her mojo back and feeling erotic"><figcaption>D.</figcaption></figure>
@@ -573,14 +607,14 @@ footer{padding:36px 20px calc(36px + env(safe-area-inset-bottom,0px));text-align
       <span class="eyebrow">What becomes possible</span>
       <div class="pgrid">
         <div class="pitem"><h3>My client C. has a high-performing job, led everything, and became (not so silently) resentful of her husband.</h3><p>She wrote him a list of ten things she loves, then let him lead, and forgot about it. Six weeks in, he's leading. She's letting him.</p><div class="pshots"><img class="pshot" src="media/activation/testimonials/client-c-1.jpg" alt="Message from C.: I feel softer and more relaxed, less hardened. I was on high alert and braced and had forgotten" loading="lazy"><img class="pshot" src="media/activation/testimonials/client-c-2.jpg" alt="Message from C.: I've been feeling more connected to him recently, because of me having less walls up" loading="lazy"></div></div>
-        <div class="pitem"><h3>I used to be really angry.</h3><p>Once I learned how to turn myself on, the people closest to me saw the change. Now they hear me say, "Hey, I really fucked up here." My children used to think I was crazy. Now they use the tools.</p></div>
-        <div class="pitem"><h3>"Both our businesses have had higher quarters than ever."</h3><img class="pshot" src="media/activation/testimonials/john-anise.jpg" alt="Message from John and Anise: the 4 days were life-changing, she saved us from the brink of divorce, and both our businesses have had higher quarters than ever" loading="lazy"></div>
+        <div class="pitem"><h3>My client used to be really angry.</h3><p>Once she learned how to turn herself on, the people closest to her saw the change. Now they hear her say, <b class="hl">"Hey, I really fucked up here."</b> Her children used to think she was crazy. <b class="hl">Now they use the tools.</b></p></div>
+        <div class="pitem"><h3>A couple I worked with were on the brink of divorce.</h3><img class="pshot" src="media/activation/testimonials/john-anise.jpg" alt="Message from John and Anise: the 4 days were life-changing, she saved us from the brink of divorce, and both our businesses have had higher quarters than ever" loading="lazy"></div>
       </div>
     </div>
   </div>
 </section>
 
-<div class="ctaband onphoto" style="--scrim:linear-gradient(90deg,rgba(13,12,11,.55),rgba(13,12,11,.18) 55%,rgba(13,12,11,0));--scrim-m:linear-gradient(180deg,rgba(13,12,11,.15),rgba(13,12,11,.55));min-height:min(60vh,560px)"><img class="bg" src="vip-site-16.jpg" alt="Orange and gold tassels falling over a bare shoulder" style="object-position:center 45%"><div class="wrap"><p>Ready to feel turned on again?</p><div class="ctas"><a class="btn" href="#price">See the price and join</a></div></div></div>
+<div class="ctaband onphoto" style="--scrim:linear-gradient(90deg,rgba(13,12,11,.55),rgba(13,12,11,.18) 55%,rgba(13,12,11,0));--scrim-m:linear-gradient(180deg,rgba(13,12,11,.15),rgba(13,12,11,.55));min-height:min(60vh,560px)"><img class="bg" src="vip-site-16.jpg" alt="Orange and gold tassels falling over a bare shoulder" style="object-position:center 45%"><div class="wrap"><p>Ready to feel turned on again?</p><div class="ctas"><a class="btn" href="#price">Yes, I want in</a></div></div></div>
 
 <!-- 13 PROMISE: card over the birch photo -->
 
@@ -594,9 +628,9 @@ footer{padding:36px 20px calc(36px + env(safe-area-inset-bottom,0px));text-align
     <figure class="story-photo"><img src="Juliette_KingsX_theroom.jpg" alt="Juliette in a cream blazer against a brick wall, hands crossed at her neck, smiling" loading="lazy"></figure>
     <div class="story-text">
     <span class="eyebrow">Why I teach this</span>
-    <h2 style="margin:18px 0 28px">I know this woman. I was her.</h2>
+    <h2 style="margin:18px 0 28px">I know what it is to love him and not be able to let him in, because I was her.</h2>
     <p>When my husband reached for me, I turned my back. Or I pretended to be asleep.</p>
-    <p>I loved him. I could feel his love. I just couldn't let it in.</p>
+    <p><b class="hl">I loved him. I could feel his love. I just couldn't let it in.</b></p>
     <p>I didn't know I had armour on. I didn't know my body was holding a date rape I had blocked for twenty-five years.</p>
     <p>It held on until the day I woke up on the half landing of my own house, in a pool of my own blood.<br><strong class="cu">Lying there, I decided: this is not how it ends.</strong></p>
     </div>
@@ -608,22 +642,13 @@ footer{padding:36px 20px calc(36px + env(safe-area-inset-bottom,0px));text-align
     <div class="story-text">
     <p>It took decades. The inner work, the outer work, ALL of the work, before my body felt safe enough to show me what was underneath.</p>
     <p>I got so good at managing everyone's life that I couldn't feel my own body.<br><strong class="cu">You don't need a story like mine for your body to brace. Running everything is enough.</strong></p>
-    <p class="foryou-h">For you, it could look like:</p>
-    <ul class="foryou">
-      <li>You plan the dinners, the holidays, the week, and the sex.</li>
-      <li>He reaches for you, and your mind is on the email you haven't sent.</li>
-      <li>You say yes to keep the peace, then wait for it to be over.</li>
-      <li>You can't remember the last time you asked for anything in bed.</li>
-    </ul>
     <p class="turn">Today I can receive.</p>
-    <p>I can ask Alex to pause for a moment, so neither of us has to hurry.<br>I ask him to tilt his beard a little, so I get that frisson along my neck. In thirty seconds my body is turned on.<br>I don't have to manage him anymore. I trust him, and I trust my body.</p>
+    <p>I can ask Alex to pause for a moment, so neither of us has to hurry.<br>I ask him to tilt his beard a little, so I get that frisson along my neck. <b class="hl">In thirty seconds my body is turned on.</b><br>I don't have to manage him anymore. I trust him, and I trust my body.</p>
     <blockquote class="deidre"><p>Deidre came to me saying, "My hips are stuck. I don't know how to move my hips and how to dance anymore."</p><p>A few weeks later she messaged me: <em>"Oh my, what have you done to my husband?"</em> All her attention had been on him and what he was doing wrong, and none of it on what her own body was telling her. <em>"Now that I have availability to that, it's incredible."</em></p></blockquote>
     <p><strong style="color:#fff;font-weight:700">You can have this too. That's where we break the pattern.</strong></p>
     </div>
     <figure class="story-photo alexph"><img src="media/activation/alex-juliette-field.jpg" alt="Juliette in a pink dress holding hands with Alex in a field" loading="lazy"></figure>
   </div>
-
-  <div class="midcta"><a class="btn" href="#price">See the price and join</a><span>The price, the dates and how to join.</span></div>
 </section>
 
 <!-- 6 PLEASURE: bath, card overlapping -->
@@ -631,19 +656,17 @@ footer{padding:36px 20px calc(36px + env(safe-area-inset-bottom,0px));text-align
   <div class="wrap">
     <div class="head">
       <span class="eyebrow">TOUCH: how it works, module by module</span>
-      <h2 style="margin-top:16px">Five steps. Eight modules. A call with me every week.</h2>
-      <p>Eight modules over twelve weeks, with a live call with me every Sunday.</p>
+      <h2 style="margin-top:16px">Over twelve weeks you go from noticing the brace to letting pleasure in, one step of TOUCH at a time.</h2>
+      <p><b class="hl">Eight modules over twelve weeks, with a live call with me every Sunday.</b></p>
     </div>
     <div class="pgrid">
-      <div class="pcard"><div class="ph"><img src="media/activation/feather-on-black.jpg" alt=""><span class="n">T</span><h3>Tune in</h3></div><div class="body"><p class="q">What is my body already doing?</p><p class="qd">Before you can change a pattern, you need to notice it. The brace, the freeze, the performance, the accommodation, the pulling away, the moment you leave yourself and start managing somebody else. First, we notice.</p><p class="learn">Modules</p><ul class="wk"><li><b>Module 1 · Feel where you are.</b> Catch the moment you go stiff, and come back with Touch Base.<span class="say">"Oh. I'm bracing again."</span></li><li><b>Module 2 · When he reaches.</b> What your body does when he reaches for you, and your first Dyad.<span class="say">"I go stiff the moment he reaches. Now I know why."</span></li></ul></div></div>
-      <div class="pcard"><div class="ph"><img src="media/activation/flower-moody-pink.jpg" alt=""><span class="n">O</span><h3>Own it</h3></div><div class="body"><p class="q">Is this my truth, or my pattern?</p><p class="qd">Once you can see it, we get curious about what&rsquo;s underneath. A genuine boundary? Fear? Shame? An old protective pattern, or a belief about what you&rsquo;re allowed to want? The aim is more choice in the present.</p><p class="learn">Modules</p><ul class="wk"><li><b>Module 3 · Stop.</b> Green, orange, red, and the Full Stop. When you know you can stop, your body stops tensing up for the whole thing.<span class="say">"Stop."</span></li><li><b>Module 4 · Then and now.</b> The shame, the obligation, the yes you gave to keep the peace. Tell an old reaction from what's happening now.<span class="say">"That feels like then. This is now."</span></li></ul></div></div>
-      <div class="pcard"><div class="ph"><img src="media/activation/gold-beads.jpg" alt=""><span class="n">U</span><h3>Uncover</h3></div><div class="body"><p class="q">Your way into pleasure.</p><p class="qd">The different ways in, the different ways you&rsquo;re wired, and the different ways you like to be asked. Your Pleasure Language, Scrumptious Stroking, The Touch Map. What lights you up? What have you been tolerating because you didn&rsquo;t know there were other options?</p><p class="learn">Modules</p><ul class="wk"><li><b>Module 5 · What turns you on.</b> How your desire actually starts, and your Pleasure Language.<span class="say">"Slower. Yes. Like that."</span></li><li><b>Module 6 · Your Touch Map.</b> Your whole body on the stoplight, made by you, on your own first.<span class="say">"Green here. Orange here. Red here."</span></li></ul></div></div>
-      <div class="pcard"><div class="ph"><img src="media/activation/flower-pink-white.jpg" alt=""><span class="n">C</span><h3>Call it in</h3></div><div class="body"><p class="q">Can I say what I want?</p><p class="qd">This is where knowing yourself becomes something you share. Asking for what you want, adjusting touch while it&rsquo;s happening, yes, no, changing your mind, and hearing a no without turning it into rejection.</p><p class="learn">Module</p><ul class="wk"><li><b>Module 7 · Ask.</b> Turn what you've found into one clear sentence, and say it out loud, even if you're the one who leads everything else.<span class="say">"Will you stroke my back for three minutes?"</span></li></ul></div></div>
-      <div class="pcard"><div class="ph"><img src="media/activation/bath-candlelight.jpg" alt=""><span class="n">H</span><h3>Have it</h3></div><div class="body"><p class="q">Can I let it in?</p><p class="qd">Receiving without managing. Giving without performing. Letting pleasure build without rushing towards sex or an outcome. Sex can absolutely change. It just isn&rsquo;t where we start.</p><p class="learn">Modules</p><ul class="wk"><li><b>Module 8 · Receive, and the sex you want.</b> Let it in, keep a Touch Date, and bring all of it into sex.</li><li><b>Final call · Your Scrumptious Statement.</b> Our last call together. You read your own statement out loud.</li></ul></div></div>
+      <div class="pcard"><div class="ph"><img src="media/activation/feather-on-black.jpg" alt=""><span class="n">T</span><h3>Tune in</h3></div><div class="body"><p class="q">What is my body already doing?</p><p class="qd">Before you can change a pattern, you need to notice it. The brace, the freeze, the performance, the accommodation, the pulling away, the moment you leave yourself and start managing somebody else. <b>First, we notice.</b></p><p class="learn">Modules</p><ul class="wk"><li><b>Module 1 · Feel where you are.</b> Catch the moment you go stiff, and come back with Touch Base.<span class="say">"Oh. I'm bracing again."</span></li><li><b>Module 2 · When he reaches.</b> What your body does when he reaches for you, and your first Dyad.<span class="say">"I go stiff the moment he reaches. Now I know why."</span></li></ul></div></div>
+      <div class="pcard"><div class="ph"><img src="media/activation/flower-moody-pink.jpg" alt=""><span class="n">O</span><h3>Own it</h3></div><div class="body"><p class="q">Is this my truth, or my pattern?</p><p class="qd">Once you can see it, we get curious about what&rsquo;s underneath. A genuine boundary? Fear? Shame? An old protective pattern, or a belief about what you&rsquo;re allowed to want? <b>The aim is more choice in the present.</b></p><p class="learn">Modules</p><ul class="wk"><li><b>Module 3 · Stop.</b> Green, orange, red, and the Full Stop. When you know you can stop, your body stops tensing up for the whole thing.<span class="say">"Stop."</span></li><li><b>Module 4 · Then and now.</b> The shame, the obligation, the yes you gave to keep the peace. Tell an old reaction from what's happening now.<span class="say">"That feels like then. This is now."</span></li></ul></div></div>
+      <div class="pcard"><div class="ph"><img src="media/activation/gold-beads.jpg" alt=""><span class="n">U</span><h3>Uncover</h3></div><div class="body"><p class="q">Your way into pleasure.</p><p class="qd">The different ways in, the different ways you&rsquo;re wired, and the different ways you like to be asked. Your Pleasure Language, Scrumptious Stroking, The Touch Map. <b>What lights you up? What have you been tolerating because you didn&rsquo;t know there were other options?</b></p><p class="learn">Modules</p><ul class="wk"><li><b>Module 5 · What turns you on.</b> How your desire actually starts, and your Pleasure Language.<span class="say">"Slower. Yes. Like that."</span></li><li><b>Module 6 · Your Touch Map.</b> Your whole body on the stoplight, made by you, on your own first.<span class="say">"Green here. Orange here. Red here."</span></li></ul></div></div>
+      <div class="pcard"><div class="ph"><img src="media/activation/flower-pink-white.jpg" alt=""><span class="n">C</span><h3>Call it in</h3></div><div class="body"><p class="q">Can I say what I want?</p><p class="qd">This is where knowing yourself becomes something you share. Asking for what you want, adjusting touch while it&rsquo;s happening, yes, no, changing your mind, and <b>hearing a no without turning it into rejection.</b></p><p class="learn">Module</p><ul class="wk"><li><b>Module 7 · Ask.</b> Turn what you've found into one clear sentence, and say it out loud, even if you're the one who leads everything else.<span class="say">"Will you stroke my back for three minutes?"</span></li></ul></div></div>
+      <div class="pcard"><div class="ph"><img src="media/activation/neck-touch.jpg" alt="" style="object-position:60% 55%"><span class="n">H</span><h3>Have it</h3></div><div class="body"><p class="q">Can I let it in?</p><p class="qd">Receiving without managing. Giving without performing. Letting pleasure build without rushing towards sex or an outcome. <b>Sex can absolutely change. It just isn&rsquo;t where we start.</b></p><p class="learn">Modules</p><ul class="wk"><li><b>Module 8 · Let it in.</b> You stop managing the moment and start receiving it. A Touch Date with your partner, then all of it, into the sex you actually want.<span class="say">"This. More like this."</span></li><li><b>Final call · Be witnessed.</b> Our last call together. You show up as the Scrumptious woman you are now, turned on, asking for the Touch you want, and the women who walked it with you see you.<span class="say">"This is me now."</span></li></ul></div></div>
     </div>
   </div>
-
-  <div class="midcta"><a class="btn" href="#price">See the price and join</a><span>The price, the dates and how to join.</span></div>
 </section>
 
 <!-- 9 NUMBERS -->
@@ -661,22 +684,20 @@ footer{padding:36px 20px calc(36px + env(safe-area-inset-bottom,0px));text-align
   <div class="wrap grid">
     <div>
       <span class="eyebrow">What's inside</span>
-      <h2 style="margin-top:16px;max-width:20ch">Made to be lived, not completed.</h2>
+      <h2 style="margin-top:16px;max-width:22ch">Everything you need to keep feeling it, long after the twelve weeks end.</h2>
       <div class="list">
-        <div class="item"><h3>A practice for the two of you, every week</h3><p>Every week starts with you, on your own. Once a week there's a short practice that invites him in, a few minutes, guided by my voice.</p></div>
-        <div class="item"><h3>One live call with me, every week</h3><p>We explore that week's focus, practise together, and work with what's actually coming up for you. Camera on or off.</p></div>
-        <div class="item"><h3>Small daily practices</h3><p>A few minutes at a time, in real life. Never another two-hour lesson to watch.</p></div>
-        <div class="item"><h3>The women's group, between calls</h3><p>Somewhere to bring the reactions, the questions and the "oh, that's what I've been doing" moments as they happen.</p></div>
-        <div class="item"><h3>A year of Scrumptious Confessions <span style="color:var(--copper)">(worth £1,332)</span></h3><p>Twelve months of the membership comes with it, so the work keeps going long after the group ends. 31 Days Closer is inside.</p></div>
-        <div class="item"><h3>The full set of Communication & Intimacy Cards <span style="color:var(--copper)">(worth £55)</span></h3><p>Every deck, online, to open whenever you want a way in to a conversation.</p></div>
-        <div class="item"><h3>Your own Touch Map</h3><p>Made by you, one part of your body at a time. You leave knowing exactly where your yes is.</p></div>
-        <div class="item"><h3>Tools you keep for life</h3><p>Touch Base, Dyads, Touch Dates, self-touch practices, Touch menus and prompts. Yours to use whenever you need them.</p></div>
+        <div class="item"><h3>Your partner gets invited in, without you teaching him</h3><p>Every week starts with you, on your own. Once a week there's a short practice for the two of you, a few minutes, guided by my voice.</p></div>
+        <div class="item"><h3>You get me, live, every Sunday</h3><p>We work with what's actually coming up for you that week, and practise together. Camera on or off.</p></div>
+        <div class="item"><h3>A few minutes a day, in real life</h3><p>Small practices in the kitchen, the shower, in bed. <b class="hl">Never another two-hour lesson to watch.</b></p></div>
+        <div class="item"><h3>Somewhere to bring the "oh, that's what I've been doing" moments</h3><p>The women's group, between calls, for the reactions and the questions as they happen.</p></div>
+        <div class="item"><h3>A year of Scrumptious Confessions <span style="color:var(--copper)">(worth £1,332)</span></h3><p>The work keeps going long after the group ends. 31 Days Closer is inside.</p></div>
+        <div class="item"><h3>The words for the conversations you've been avoiding <span style="color:var(--copper)">(worth £55)</span></h3><p>The full set of Communication & Intimacy Cards, every deck, online, whenever you want a way in.</p></div>
+        <div class="item"><h3>Your own Touch Map</h3><p>Made by you, one part of your body at a time. <b class="hl">You leave knowing exactly where your yes is.</b></p></div>
+        <div class="item"><h3>Tools you keep for life</h3><p>Touch Base, Dyads, Touch Dates, self-touch practices, Touch menus and prompts.</p></div>
       </div>
     </div>
     <div class="side"><img src="media/activation/hands-heart-bw.jpg" alt="Black and white: Juliette's two hands resting on a woman's back, a heart ring on one finger" style="object-position:50% 50%"></div>
   </div>
-
-  <div class="midcta"><a class="btn" href="#price">See the price and join</a><span>The price, the dates and how to join.</span></div>
 </section>
 
 <!-- 12 STORIES -->
@@ -699,17 +720,17 @@ footer{padding:36px 20px calc(36px + env(safe-area-inset-bottom,0px));text-align
 <section class="faq light">
   <div class="wrap">
     <span class="eyebrow">Before you decide</span>
-    <h2 style="margin:16px 0 40px">Questions you might have.</h2>
-    <details class="item"><summary>What if there's nothing left between us?</summary><div class="ans"><p>Underneath that question is a bigger one: "Will I then have to end my relationship?" It's the biggest fear I see, and it's why so many women wait.</p><p>Would you rather know now, or keep pretending for another year?</p><p>What ends, far more often, is the bracing and the pretending.</p><p>I have women who asked about working with me three years ago, didn't, and now come back to me divorced. "Oh my God, I wish I'd worked with you then."</p></div></details>
-    <details class="item"><summary>Is this really the priority right now?</summary><div class="ans"><p>You already know how to invest in what matters: your business, your team, your children. This is the part of your life you've been running on empty.</p><p>The way you receive Touch is the way you receive everything. Help. Praise. Money. When one opens, the others follow.</p><ul><li>Recently, a client was offered a new job after her Half Day VIP with me.</li><li>Another had her house bid accepted three hours after our session.</li></ul>
+    <h2 style="margin:16px 0 40px">If something's still stopping you, it's probably one of these.</h2>
+    <details class="item"><summary>What if there's nothing left between us?</summary><div class="ans"><p>Underneath that question is a bigger one: "Will I then have to end my relationship?" It's the biggest fear I see, and it's why so many women wait.</p><p><strong>Would you rather know now, or keep pretending for another year?</strong></p><p>What ends, far more often, is the bracing and the pretending.</p><p>I have women who asked about working with me three years ago, didn't, and now come back to me divorced. "Oh my God, I wish I'd worked with you then."</p></div></details>
+    <details class="item"><summary>Is this really the priority right now?</summary><div class="ans"><p>You already know how to invest in what matters: your business, your team, your children. This is the part of your life you've been running on empty.</p><p><strong>The way you receive Touch is the way you receive everything.</strong> Help. Praise. Money. When one opens, the others follow.</p><ul><li>Recently, a client was offered a new job after her Half Day VIP with me.</li><li>Another had her house bid accepted three hours after our session.</li></ul>
       <p class="q-quote">"Oh, and did I mention I had a sale shortly after? Let go and receive."<cite>Lisa Cheatham</cite></p>
       <p><strong>The O is directly related to the zeros.</strong></p></div></details>
-    <details class="item"><summary>I've tried everything already. Why would this be different?</summary><div class="ans"><p>I compare it to mango gummies out of a packet versus a fresh, sun-ripened mango. You bite into it, the juice drips down your face, and the pleasure just rises.</p><p>What you've tried so far was the gummies. This is the mango.</p></div></details>
-    <details class="item"><summary>Do I need a partner?</summary><div class="ans"><p>Yes. The Scrumptious Touch Reset is for women in a relationship. The group and the calls are women only, and once a week there's a short practice you do at home with him.</p></div></details>
-    <details class="item"><summary>What if he won't do it?</summary><div class="ans"><p>Every week starts with you, on your own, with what turns you on. Once a week there's a practice to invite him in. You don't need him to sign up to anything. You only need him to say yes to three minutes.</p></div></details>
+    <details class="item"><summary>I've tried everything already. Why would this be different?</summary><div class="ans"><p>I compare it to mango gummies out of a packet versus a fresh, sun-ripened mango. You bite into it, the juice drips down your face, and the pleasure just rises.</p><p><strong>What you've tried so far was the gummies. This is the mango.</strong></p></div></details>
+    <details class="item"><summary>Do I need a partner?</summary><div class="ans"><p>Yes. The Scrumptious Touch Reset is for women in a relationship. The group and the calls are women only, and once a week there's a short practice you do at home with your partner.</p></div></details>
+    <details class="item"><summary>What if he won't do it?</summary><div class="ans"><p>Every week starts with you, on your own, with what turns you on. Once a week there's a practice to invite him in. You don't need him to sign up to anything. <strong>You only need him to say yes to three minutes.</strong></p></div></details>
     <details class="item"><summary>Can I do this if I'm single?</summary><div class="ans"><p>This group is for women in a relationship, because once a week you practise with your partner. If you're single, start with <a href="/scrumptious-confessions">Scrumptious Confessions</a>, my membership for women and men. Everything there has a version for one, and when someone arrives, you'll already know what you like and how to say it.</p></div></details>
     <details class="item"><summary>Does this go into sex?</summary><div class="ans"><p>Yes. Most women I work with want more sex. More of the sex they actually want. We start with the Touch that comes before it, because that's where turn-on starts, and then we bring it into sex, at your pace.</p></div></details>
-    <details class="item"><summary>What if I have a history of trauma?</summary><div class="ans"><p>Then this is for you too. I've worked with trauma for well over 15 years, and I've lived it. I am passionate about helping women overcome sexual trauma, just as I did.</p><p>You will never be asked to push through a no, override your body or share anything you don't want to share. You choose your pace, your boundaries and what you take part in.</p><p>It's a group programme, so it doesn't replace therapy or medical care. If what's in the way is bigger than a group can hold, the Half Day VIP is where we clear it first, with my own method, <a href="/touch#rrrr" style="color:inherit;text-decoration:underline">Rapid Release Rewire Restore®</a>.</p></div></details>
+    <details class="item"><summary>What if I have a history of trauma?</summary><div class="ans"><p>Then this is for you too. I've worked with trauma for well over 15 years, and I've lived it. I am passionate about helping women overcome sexual trauma, just as I did.</p><p><strong>You will never be asked to push through a no, override your body or share anything you don't want to share.</strong> You choose your pace, your boundaries and what you take part in.</p><p>It's a group programme, so it doesn't replace therapy or medical care. If what's in the way is bigger than a group can hold, the Half Day VIP is where we clear it first, with my own method, <a href="/touch#rrrr" style="color:inherit;text-decoration:underline">Rapid Release Rewire Restore®</a>.</p></div></details>
     <details class="item"><summary>What if I'm nervous about being seen?</summary><div class="ans"><p>Most women are, at the start. Camera on or off, your choice, and you choose how much you share. The group goes gently, a little more each week.</p>
       <p class="q-quote">"In the beginning I didn't want to be visible at all, but then it got easier and easier due to being supported throughout… the pace of the exercises were good because they gradually asked a little more of us each time."<cite>Denise Stewart</cite></p>
       <p class="q-quote">"I am now OK in group situations and don't think others are out to get me."<cite>Claire B</cite></p>
@@ -720,8 +741,6 @@ footer{padding:36px 20px calc(36px + env(safe-area-inset-bottom,0px));text-align
     <details class="item"><summary>What if I miss a week?</summary><div class="ans"><p>Every call is recorded. You keep the modules for 12 months, along with your 12 months of Scrumptious Confessions.</p></div></details>
     <details class="item"><summary>How much is it?</summary><div class="ans"><p>£1,497 for the first three places, or 3 monthly payments of £555. The price goes up as places fill, to £2,997 for the last three. <a href="#price">See every price</a>.</p></div></details>
   </div>
-
-  <div class="midcta"><a class="btn" href="#price">See the price and join</a><span>The price, the dates and how to join.</span></div>
 </section>
 
 <!-- 5 STORIES FROM THE ROOM: collage -->
@@ -732,6 +751,7 @@ footer{padding:36px 20px calc(36px + env(safe-area-inset-bottom,0px));text-align
     </div>
     <div class="tx">
       <span class="eyebrow">Is this normal?</span>
+      <h2 style="font-size:clamp(1.8rem,3.4vw,2.6rem)">Feeling nothing is far more common than you think, and your body hasn't gone anywhere.</h2>
       <p class="big">A woman came up to me and said, "I feel I'm frigid."</p>
       <p>At two of my speaking events, four more came up to me after I took the room through a touch practice on the wrist. "I can't feel anything on the inside of my wrist." Then another: "I can't feel very much of my partner anymore either. Is this normal?"</p>
       <p class="big" style="font-size:clamp(1.25rem,2vw,1.55rem);color:var(--ink)">So yes, it's normal. Your body hasn't gone anywhere.</p>
@@ -739,7 +759,7 @@ footer{padding:36px 20px calc(36px + env(safe-area-inset-bottom,0px));text-align
     </div>
   </div>
 
-  <div class="midcta"><a class="btn" href="#price">See the price and join</a><span>The price, the dates and how to join.</span></div>
+  <div class="midcta"><a class="btn" href="#price">Take me to the price</a></div>
 </section>
 
 <!-- PRICE LADDER (draft 21 Dec 2026). To stamp a tier: add class "claimed" and move "now" to the next tier, then swap the Stripe buttons. -->
@@ -754,7 +774,7 @@ footer{padding:36px 20px calc(36px + env(safe-area-inset-bottom,0px));text-align
       <div class="tier"><span class="tag">Then</span><p class="pl">Places 7 to 9</p><p class="amt">£2,497</p><p class="pp">or 3 × £925</p></div>
       <div class="tier"><span class="tag">Last</span><p class="pl">Places 10 to 12</p><p class="amt">£2,997</p><p class="pp">or 3 × £1,111</p></div>
     </div>
-    <div class="ctas" style="justify-content:center;margin-top:36px"><a class="btn" href="https://buy.stripe.com/8x25kCbCjgty3Pv5aJ0co2D">Pay £1,497 in full</a><a class="btn ghost" href="https://buy.stripe.com/7sY4gyfSz1yE99PeLj0co2E">Pay in 3 × £555</a></div>
+    <div class="ctas" style="justify-content:center;margin-top:36px"><a class="btn" href="https://buy.stripe.com/8x25kCbCjgty3Pv5aJ0co2D">Yes, I'll take place 1 to 3 (£1,497)</a><a class="btn ghost" href="https://buy.stripe.com/7sY4gyfSz1yE99PeLj0co2E">I'll pay in 3 × £555</a></div>
     <ul class="incl">
       <li>The 8 modules, yours for 12 months</li>
       <li>A live call with me every Sunday, for all 12 weeks</li>
@@ -769,26 +789,26 @@ footer{padding:36px 20px calc(36px + env(safe-area-inset-bottom,0px));text-align
 <section class="onphoto close" id="join"><span id="waitlist"></span>
   <img class="bg" src="media/activation/garden-mustard.jpg" alt="Juliette in a garden, mustard shawl and green blouse, among heather and daffodils">
   <div class="wrap"><div class="panel">
-    <span class="eyebrow">Not ready to decide?</span>
-    <h2>If one of those sentences was yours, come and join me.</h2>
+    <span class="eyebrow">Not ready to say yes yet?</span>
+    <h2>Try 15 minutes with me first.</h2>
     <p>The first module goes live on <b>Monday 18 January 2027</b>. I'm keeping this group small on purpose: twelve women, so each of you gets my individual attention.</p>
     <p>You don't need to have all the answers before you come. That's what we're here to explore.</p>
-    <p>Leave your name and email, and I'll send you your Private Invite: everything about the group in one place, so you can come back to it when you're ready.</p>
+    <p>Leave your name and email, and I'll send you <b class="hl">my 15-Minute Touch Date</b>, free. A guided practice you do on your own, no partner needed, to feel what's actually there in your body. Your Private Invite to the group is waiting at the end of it.</p>
     <form id="wl" novalidate>
       <label for="wl-name" style="position:absolute;left:-9999px">First name</label>
       <input id="wl-name" type="text" placeholder="First name" autocomplete="given-name">
       <label for="wl-email" style="position:absolute;left:-9999px">Email</label>
       <input id="wl-email" type="email" placeholder="Email" autocomplete="email">
       <input id="wl-hp" type="text" name="hp_field" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
-      <button class="btn" type="submit">Send me my Private Invite</button>
+      <button class="btn" type="submit">Send me my Touch Date</button>
     </form>
-        <p class="done-msg" id="wl-done" hidden>It's on its way. Check your inbox for your Private Invite.</p>
+        <p class="done-msg" id="wl-done" hidden>It's on its way. Check your inbox for your Touch Date.</p>
     <p class="note">Questions first? Email me at <a href="mailto:support@feelfullyyou.com" style="color:var(--gold)">support@feelfullyyou.com</a>, or DM me on Instagram, <a href="https://www.instagram.com/juliettekaraman/" style="color:var(--gold)">@juliettekaraman</a>.</p>
     
   </div></div>
 </section>
 
-<footer>Feel Fully You · Juliette Karaman, touch and intimacy expert · The Touch Reset</footer>
+<footer>Feel Fully You · Juliette Karaman, Touch and Intimacy Expert · The Touch Reset</footer>
 
 <script>
 document.getElementById('wl').addEventListener('submit',function(e){
@@ -801,9 +821,9 @@ document.getElementById('wl').addEventListener('submit',function(e){
   fetch('/.netlify/functions/subscribe',{method:'POST',headers:{'Content-Type':'application/json'},
     body:JSON.stringify({email:email,firstName:name,hp_field:document.getElementById('wl-hp').value,tagIds:[25243380],sequenceIds:[2952316]})})
   .then(function(r){if(!r.ok)throw new Error(r.status);
-    f.hidden=true;done.textContent="It's on its way. Check your inbox for your Private Invite.";done.hidden=false;
+    f.hidden=true;done.textContent="It's on its way. Check your inbox for your Touch Date.";done.hidden=false;
     if(typeof gtag==='function')gtag('event','generate_lead',{form:'activation-waitlist'});})
-  .catch(function(){btn.disabled=false;btn.textContent='Send me my Private Invite';done.textContent="That didn't go through. Try again, or email support@feelfullyyou.com and I'll add you.";done.hidden=false;});
+  .catch(function(){btn.disabled=false;btn.textContent='Send me my Touch Date';done.textContent="That didn't go through. Try again, or email support@feelfullyyou.com and I'll add you.";done.hidden=false;});
 });
 </script>
 </body>
