@@ -668,13 +668,14 @@ try{if(localStorage.getItem('ffy-consent')==='yes')ffyLoadPixel();}catch(e){}
 .t31 .duo{max-width:1120px;margin:0 auto;display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
 .t31 .duo.flip{grid-template-columns:.9fr 1.1fr}
 .t31 .duo.flip .pic{order:-1}
-.t31 .pic img{display:block;width:100%;height:auto;max-height:620px;object-fit:cover;border-radius:22px;box-shadow:0 18px 44px rgba(7,7,7,.28)}
+.t31 .pic{max-width:430px;margin:0 auto;width:100%}.t31 .hero .pic{max-width:none}
+.t31 .pic img{display:block;width:100%;height:auto;border-radius:22px;box-shadow:0 18px 44px rgba(7,7,7,.28)}
 .t31 .pic figcaption{margin-top:10px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);text-align:center}
 .t31 .dark .pic figcaption,.t31 .black .pic figcaption{color:var(--pale)}
-@media(max-width:860px){.t31 .hero .duo .pic{order:2}.t31 .hero{padding:96px 20px 56px}.t31 .duo,.t31 .duo.flip{grid-template-columns:1fr;gap:30px}.t31 .duo .pic,.t31 .duo.flip .pic{order:-1}.t31 .pic img{max-height:440px}.t31 .sec{padding:64px 20px}}
+@media(max-width:860px){.t31 .hero .duo .pic{order:2}.t31 .hero{padding:96px 20px 56px}.t31 .duo,.t31 .duo.flip{grid-template-columns:1fr;gap:30px}.t31 .duo .pic,.t31 .duo.flip .pic{order:-1}.t31 .pic{max-width:340px}.t31 .hero .pic{max-width:none}.t31 .sec{padding:64px 20px}}
 .t31 .hero{padding:118px 24px 76px}
 .t31 .hero h1{font-family:var(--display);font-weight:700;font-size:clamp(1.95rem,3.6vw,2.9rem);line-height:1.1;letter-spacing:-.025em;margin:0 0 18px}
-.t31 .hero .sub{font-size:1.1rem;line-height:1.65;color:#e2dbcd;max-width:56ch}
+.t31 .hero .sub{font-size:1.1rem;line-height:1.6;color:#e2dbcd;max-width:52ch;margin:0 0 12px}
 .t31 .kick{font-size:12px;letter-spacing:.22em;text-transform:uppercase;font-weight:600;color:var(--pale);margin-bottom:14px}
 .t31 .btn.pulse{animation:t31p 2.6s ease-in-out infinite;background:var(--gold);color:#fff;border:0}
 .t31 .dark .btn.pulse,.t31 .black .btn.pulse{background:var(--pale);color:#070707}
@@ -718,6 +719,7 @@ try{if(localStorage.getItem('ffy-consent')==='yes')ffyLoadPixel();}catch(e){}
 .t31 .offer{max-width:640px;margin:0 auto;background:#fff;border:1px solid rgba(168,133,56,.4);border-top:5px solid var(--gold);border-radius:16px;padding:34px 30px;box-shadow:0 18px 44px rgba(7,7,7,.1);text-align:left}
 .t31 .price{font-family:var(--display);font-weight:800;font-size:3rem;color:#070707;margin:18px 0 4px;text-align:center}
 .t31 .price small{display:block;font:500 13px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#6b6358}
+.t31 .press{display:flex;flex-wrap:wrap;gap:14px 26px;align-items:center}.t31 .press img{height:22px;width:auto;max-width:110px;object-fit:contain;filter:brightness(0);opacity:.7}
 .t31 .faq details{border-bottom:1px solid rgba(7,7,7,.12);padding:16px 0}
 .t31 .faq summary{font-weight:700;cursor:pointer;font-size:1.05rem}
 .t31 .faq details p{margin:10px 0 0}
@@ -730,7 +732,9 @@ footer a[aria-label]{display:none!important}
     <div>
       <p class="kick">31 Touch Points &middot; on your phone</p>
       <h1>You love each other, but you&rsquo;ve been living like flatmates. <em>Bring the Touch back, and feel like lovers again.</em></h1>
-      <p class="sub">Small moments of Touch every day, with your partner leading and you simply receiving. They&rsquo;re the first touches, the ones that bring back the fun, the laughing and the closeness. Then they bring back the sex too, the kind you had when you couldn&rsquo;t keep your hands off each other.</p>
+      <p class="sub">Small moments of Touch every day. Your partner leads, you simply receive.</p>
+      <p class="sub">They&rsquo;re the first touches, the ones that bring back the fun, the laughing and the closeness.</p>
+      <p class="sub" style="color:var(--lemon);font-weight:600">Then they bring back the sex too, the kind you had when you couldn&rsquo;t keep your hands off each other.</p>
       <a href="https://buy.stripe.com/7sYeVceOvgtydq5av30co2o" class="btn pulse" style="margin-top:26px">I want to feel like lovers again &middot; &pound;27</a>
     </div>
     <figure class="pic"><img src="media/tp-hero-juliette-alex.jpg" alt="Juliette laughing as Alex kisses her cheek" fetchpriority="high"></figure>
@@ -757,8 +761,8 @@ footer a[aria-label]{display:none!important}
     <div class="story">
       <h2>When every Touch might lead to sex, your body braces, <em>and a braced body can&rsquo;t feel much at all.</em></h2>
       <p>I watch this in the couples I work with all the time. Every hug might be the start of something, so your body gets ready to say yes or no before you&rsquo;ve even felt his hand. It braces.</p>
-      <p>A braced body can&rsquo;t take sensation in. So Touch starts to feel flat, or like one more job on the list. So you avoid it, and it gets rarer, and the distance on that sofa gets a little wider every month.</p>
-      <p>If sex has gone off the table, look at the little moments first. They&rsquo;re the ones that quietly disappeared, and they&rsquo;re the ones that bring it back.</p>
+      <p><strong>A braced body can&rsquo;t take sensation in.</strong> So Touch starts to feel flat, or like one more job on the list. So you avoid it, and it gets rarer, and the distance on that sofa gets a little wider every month.</p>
+      <p><strong>If sex has gone off the table, look at the little moments first.</strong> They&rsquo;re the ones that quietly disappeared, and they&rsquo;re the ones that bring it back.</p>
       <p class="bigline">Nobody is doing anything wrong. <em>It&rsquo;s a pattern, and a pattern is something you can change.</em></p>
     </div>
     <figure class="pic"><img src="media/couples/couple-hand-hovering.jpg" alt="Alex's hand about to land on Juliette's shoulder, her eyes closed" loading="lazy"></figure>
@@ -798,10 +802,10 @@ footer a[aria-label]{display:none!important}
       <p>None of them are sex. They&rsquo;re the touches that come first, the ones that teach your body it&rsquo;s safe, so it stops bracing and starts feeling again. When your body can feel, the closeness comes back on its own, and so does the want, that ache to have his hands on you.</p>
       <p style="margin-top:18px;font-weight:700">By the end of the month:</p>
       <ul class="ticks">
-        <li>your partner knows how to Touch you so you actually feel it</li>
-        <li>you know how to let it in, without having to give anything back</li>
-        <li>you&rsquo;ve got a handful of Touch Points you both love, to keep going after day 31</li>
-        <li>a missed day doesn&rsquo;t mean you&rsquo;ve failed, you just pick up where you left off</li>
+        <li>when his hand lands, your shoulders drop, your breath slows, and you actually feel it</li>
+        <li>you can relax and receive, eyes closed, with nothing to give back and nothing to manage, and feel yourself melt into him</li>
+        <li>you&rsquo;ve got a handful of Touch Points you both crave, the ones you&rsquo;ll still be doing long after day 31</li>
+        <li>you&rsquo;re laughing again, flirting across the kitchen, and you catch yourself wanting him halfway through the washing-up</li>
       </ul>
       <a href="https://buy.stripe.com/7sYeVceOvgtydq5av30co2o" class="btn pulse" style="margin-top:26px">I want to feel like lovers again</a>
     </div>
@@ -864,7 +868,12 @@ footer a[aria-label]{display:none!important}
   <div class="duo flip">
     <div class="story">
       <h2>I&rsquo;m Juliette Karaman, <em>Touch and Intimacy Expert.</em></h2>
-      <p>For fifteen years I&rsquo;ve worked with couples and trauma. My method, The Touch Reset, starts where touch is hardest: a body that&rsquo;s busy keeping watch can&rsquo;t receive it. So it makes the body safe first, then lets the feeling in. I wrote the book on it, <em>Where Did the Touch Go?</em>, and I&rsquo;ve been seen on ITV, in Forbes, The Times, Marie Claire, The Telegraph and Newsweek.</p>
+      <p>For fifteen years I&rsquo;ve worked with couples and trauma.</p>
+      <p>My method, The Touch Reset, starts where touch is hardest: <span class="gold">a body that&rsquo;s busy keeping watch can&rsquo;t receive it.</span></p>
+      <p>So it makes the body safe first, then lets the feeling in.</p>
+      <p>I wrote the book on it, <em>Where Did the Touch Go?</em></p>
+      <p class="kick" style="color:var(--gold);margin:26px 0 12px">As seen on</p>
+      <div class="press"><img src="https://feelfullyyou.com/media/6722666030643409dd828ee6.png" alt="ITV" loading="lazy"><img src="https://feelfullyyou.com/media/672266601f25a7590d252591.png" alt="Forbes" loading="lazy"><img src="https://feelfullyyou.com/media/6722666046dc7a0bb395dcb1.png" alt="The Times" loading="lazy"><img src="https://feelfullyyou.com/media/672266609ccb72e4c5428c52.png" alt="Marie Claire" loading="lazy"><img src="https://feelfullyyou.com/media/672266637253cd083c119486.png" alt="The Telegraph" loading="lazy"><img src="https://feelfullyyou.com/media/672266609ccb72239f428c53.png" alt="Newsweek" loading="lazy"></div>
     </div>
     <figure class="pic" style="max-width:340px;margin:0 auto"><img src="media/6a26a7defc95b24549c0479e.jpg" alt="Juliette Karaman, hands crossed over her chest, smiling against a brick wall" loading="lazy"><figcaption>Juliette Karaman &middot; Touch and Intimacy Expert</figcaption></figure>
   </div>
