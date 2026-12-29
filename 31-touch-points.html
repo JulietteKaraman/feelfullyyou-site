@@ -653,225 +653,255 @@ try{if(localStorage.getItem('ffy-consent')==='yes')ffyLoadPixel();}catch(e){}
 </nav>
 </nav>
 
-<!-- HERO -->
-<header class="tp-hero">
-  <div class="tp-hero-in">
-    <div class="tp-copy">
-      <p class="kick">31 Touch Points · on your phone</p>
-      <!-- 6 Nov 2026, Juliette: what she hears most is "living like roommates" and "we don't make time". Headline matches the ad headline (Edward: same promise on ad and page). -->
-      <h1>Living like <em>roommates?</em></h1>
-      <p class="tp-sub"><strong>From roommates to touch mates in 31 days.</strong></p>
-      <p class="tp-sub">Remember when you couldn't keep your hands off each other?</p>
-      <!-- 9 Nov 2026, Juliette: "make these pop too... BOLD IN YELLOW... all in bold and underneath each other" -->
-      <p class="tp-sub" style="margin-top:14px;font-weight:800;font-size:clamp(1.5rem,4.2vw,1.9rem);line-height:1.2;color:#c9a227">31 days to get it back.</p>
-      <p class="tp-sub" style="margin-top:10px;font-weight:800;font-size:clamp(1.2rem,3.4vw,1.45rem);line-height:1.4">Through touch.<br>Through fun.<br>Through play.</p>
-      <p style="font-weight:700">He leads. She receives. Clothes on, no pressure, no big talk first.</p>
-      <p>No time? They start at three minutes. I talk you through it on your phone, and if you miss a day, it waits for you.</p>
-      <div class="tp-buy">
-        <span class="tp-price">£27</span>
-        <a href="https://buy.stripe.com/7sYeVceOvgtydq5av30co2o" class="btn">Buy now</a>
-      </div>
-      <p class="tp-small">Less than lunch out for two. Day one opens the minute you join. <strong>Money-back guarantee.</strong></p>
-      <!-- 5 Nov 2026 (Edward page audit): real 31 Touch Points proof up top. Verbatim from a current client's message (image lower down), name withheld. -->
-      <figure class="tp-quote"><blockquote>&ldquo;It took a minute for him to come around and want to do these, but I&rsquo;m so happy we did. We&rsquo;re connecting in a new way.&rdquo;</blockquote><figcaption>A client, doing 31 Touch Points with her husband</figcaption></figure>
+<!-- HERO (29 Dec 2026, Juliette: rewrite after Alli's review. Dark like STR/HELD, four things only: headline, subheadline, button, photo) -->
+<style>
+.t31{--g:#0D3535;--g2:#0a2a2a;--gold:#A88538;--pale:#DDC98E;--lemon:#EEDE80;--cream:#fefcfa;--blue:#D8DFE1}
+.t31 .dark{background:radial-gradient(120% 90% at 20% 0%,#134646 0%,var(--g) 45%,var(--g2) 100%);color:#efe9dc}
+.t31 .black{background:#070707;color:#efe9dc}
+.t31 .dark h2,.t31 .black h2,.t31 .dark h1{color:#fefcfa}
+.t31 .dark h2 em,.t31 .black h2 em,.t31 .dark h1 em{color:var(--pale);font-style:normal}
+.t31 .dark p,.t31 .black p,.t31 .dark li,.t31 .black li{color:#e2dbcd}
+.t31 .dark .bigline em,.t31 .black .bigline em{color:var(--lemon)}
+.t31 h2{font-size:clamp(1.7rem,3.3vw,2.5rem);line-height:1.12;letter-spacing:-.02em;margin-bottom:18px}
+.t31 h2 em{font-style:normal;color:var(--gold)}
+.t31 .sec{padding:84px 24px}
+.t31 .duo{max-width:1120px;margin:0 auto;display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.t31 .duo.flip{grid-template-columns:.9fr 1.1fr}
+.t31 .duo.flip .pic{order:-1}
+.t31 .pic img{display:block;width:100%;height:auto;max-height:620px;object-fit:cover;border-radius:22px;box-shadow:0 18px 44px rgba(7,7,7,.28)}
+.t31 .pic figcaption{margin-top:10px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);text-align:center}
+.t31 .dark .pic figcaption,.t31 .black .pic figcaption{color:var(--pale)}
+@media(max-width:860px){.t31 .hero .duo .pic{order:2}.t31 .hero{padding:96px 20px 56px}.t31 .duo,.t31 .duo.flip{grid-template-columns:1fr;gap:30px}.t31 .duo .pic,.t31 .duo.flip .pic{order:-1}.t31 .pic img{max-height:440px}.t31 .sec{padding:64px 20px}}
+.t31 .hero{padding:118px 24px 76px}
+.t31 .hero h1{font-family:var(--display);font-weight:700;font-size:clamp(1.95rem,3.6vw,2.9rem);line-height:1.1;letter-spacing:-.025em;margin:0 0 18px}
+.t31 .hero .sub{font-size:1.1rem;line-height:1.65;color:#e2dbcd;max-width:56ch}
+.t31 .kick{font-size:12px;letter-spacing:.22em;text-transform:uppercase;font-weight:600;color:var(--pale);margin-bottom:14px}
+.t31 .btn.pulse{animation:t31p 2.6s ease-in-out infinite;background:var(--gold);color:#fff;border:0}
+.t31 .dark .btn.pulse,.t31 .black .btn.pulse{background:var(--pale);color:#070707}
+@keyframes t31p{0%,100%{box-shadow:0 0 0 0 rgba(221,201,142,.55)}50%{box-shadow:0 0 0 14px rgba(221,201,142,0)}}
+@media(prefers-reduced-motion:reduce){.t31 .btn.pulse{animation:none}}
+.t31 .btn{transition:transform .2s}.t31 .btn:hover{transform:translateY(-2px)}
+.t31 .gold{color:var(--gold);font-weight:700}.t31 .dark .gold,.t31 .black .gold{color:var(--lemon)}
+.t31 .story p{font-size:1.06rem;line-height:1.75}
+.t31 .bigline{font-family:var(--display);font-weight:700;font-size:1.35rem;line-height:1.35;margin:22px 0}
+.t31 .bigline em{font-style:normal;color:var(--gold)}
+.t31 .wants{list-style:none;padding:0;margin:20px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.t31 .wants li{background:#fff;border:1px solid rgba(168,133,56,.35);border-top:3px solid var(--gold);border-radius:10px;padding:14px 16px;line-height:1.5;font-size:.98rem;transition:transform .2s}
+.t31 .wants li:hover{transform:translateY(-3px)}
+.t31 .wants li.wide{grid-column:1/-1;background:var(--g);color:#fefcfa;border-color:var(--g);font-weight:600;text-align:center}
+.t31 .wants li.wide strong{color:var(--lemon)}
+@media(max-width:600px){.t31 .wants{grid-template-columns:1fr}}
+.t31 .ticks{list-style:none;padding:0;margin:14px 0 0}
+.t31 .ticks li{position:relative;padding:9px 0 9px 32px;line-height:1.55;border-bottom:1px solid rgba(7,7,7,.08)}
+.t31 .dark .ticks li,.t31 .black .ticks li{border-color:rgba(255,255,255,.1)}
+.t31 .ticks li::before{content:"";position:absolute;left:4px;top:15px;width:12px;height:12px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px rgba(168,133,56,.18)}
+.t31 .phones{display:flex;gap:22px;justify-content:center;align-items:flex-end;flex-wrap:wrap;margin:10px auto 46px;max-width:1080px}
+.t31 .phone{width:230px;border-radius:34px;padding:10px;background:#070707;box-shadow:0 22px 50px rgba(0,0,0,.45),inset 0 0 0 2px #2a2a2a;position:relative}
+.t31 .phone img,.t31 .phone video{display:block;width:100%;border-radius:26px;background:#0a2a2a}
+.t31 .phone.hero-ph{width:270px}
+.t31 .phone .snd{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);border:0;border-radius:999px;padding:9px 14px;font:600 13px Inter,sans-serif;background:var(--pale);color:#070707;cursor:pointer;white-space:nowrap}
+.t31 .phone small{display:block;text-align:center;margin-top:12px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--pale)}
+@media(max-width:700px){.t31 .phone{width:44%}.t31 .phone.hero-ph{width:72%}}
+.t31 .cards3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;max-width:1080px;margin:0 auto}
+.t31 .card{border:1px solid rgba(221,201,142,.4);border-top:3px solid var(--pale);border-radius:12px;padding:20px 20px 18px;background:rgba(255,255,255,.04);transition:transform .2s}
+.t31 .card:hover{transform:translateY(-4px)}
+.t31 .card strong{display:block;font-family:var(--display);font-size:1.12rem;color:#fefcfa;margin-bottom:8px;line-height:1.3}
+.t31 .card p{margin:0;font-size:.97rem;line-height:1.6}
+.t31 .wall{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;max-width:820px;margin:28px auto 0;align-items:start}
+.t31 .wall figure{margin:0}.t31 .wall img{width:100%;display:block;border-radius:16px;box-shadow:0 10px 30px rgba(7,7,7,.16)}
+.t31 .wall figcaption{margin-top:10px;font-size:13px;color:#6b6358;text-align:center}
+@media(max-width:700px){.t31 .wall{grid-template-columns:1fr;max-width:440px}}
+.t31 .book{max-width:760px;margin:34px auto 0;padding:24px 26px;border-radius:16px;background:var(--g);color:#efe9dc;position:relative}
+.t31 .book p{margin:0;color:#efe9dc;line-height:1.7}.t31 .book .lab{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--pale);margin-bottom:8px}
+.t31 .band{text-align:center}
+.t31 .band h2{font-size:clamp(2rem,4.6vw,3.4rem)}
+.t31 .offer{max-width:640px;margin:0 auto;background:#fff;border:1px solid rgba(168,133,56,.4);border-top:5px solid var(--gold);border-radius:16px;padding:34px 30px;box-shadow:0 18px 44px rgba(7,7,7,.1);text-align:left}
+.t31 .price{font-family:var(--display);font-weight:800;font-size:3rem;color:#070707;margin:18px 0 4px;text-align:center}
+.t31 .price small{display:block;font:500 13px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#6b6358}
+.t31 .faq details{border-bottom:1px solid rgba(7,7,7,.12);padding:16px 0}
+.t31 .faq summary{font-weight:700;cursor:pointer;font-size:1.05rem}
+.t31 .faq details p{margin:10px 0 0}
+.topbar nav,.topbar .ham,.mobile-nav{display:none!important}
+footer a[aria-label]{display:none!important}
+</style>
+<div class="t31">
+<header class="sec dark hero">
+  <div class="duo">
+    <div>
+      <p class="kick">31 Touch Points &middot; on your phone</p>
+      <h1>You love each other, but you&rsquo;ve been living like flatmates. <em>Bring the Touch back, and feel like lovers again.</em></h1>
+      <p class="sub">Small moments of Touch every day, with your partner leading and you simply receiving. They&rsquo;re the first touches, the ones that bring back the fun, the laughing and the closeness. Then they bring back the sex too, the kind you had when you couldn&rsquo;t keep your hands off each other.</p>
+      <a href="https://buy.stripe.com/7sYeVceOvgtydq5av30co2o" class="btn pulse" style="margin-top:26px">I want to feel like lovers again &middot; &pound;27</a>
     </div>
-    <div class="tp-visual">
-      <div class="tp-vwrap">
-        <!-- 30 Oct 2026, Juliette: the neck-kiss steer reel (300K and climbing) is what people should see when they land. "You may" moved to the reels below. -->
-        <!-- 5 Nov 2026, Juliette: the steer reel "may be too much for them" (me adjusting him). Back to "You may" (Day 2 of the month), lighter and playful. Steer reel kept in media/ as an ad test candidate. -->
-        <video id="tpv" class="tp-video" src="media/tp-you-may.mp4" poster="media/tp-you-may-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Juliette and Alex: You may. May I?"></video>
-        <button type="button" id="tpsound" class="tp-sound" aria-label="Play with sound">&#128266; Tap for sound</button>
-      </div>
-      </div>
-    </div>
+    <figure class="pic"><img src="media/tp-hero-juliette-alex.jpg" alt="Juliette laughing as Alex kisses her cheek" fetchpriority="high"></figure>
   </div>
 </header>
-<!-- AS SEEN IN STRIP -->
-<style>.ffy-seen{background:linear-gradient(110deg,#9c7631 0%,#c9a65c 22%,#e6d099 40%,#b8913f 58%,#dcc184 78%,#a07a33 100%);padding:22px 20px 24px;text-align:center}.ffy-seen p{margin:0 0 12px;font:600 11px/1.4 Inter,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#fff;opacity:.92}.ffy-seen div{display:flex;flex-wrap:wrap;gap:14px 34px;align-items:center;justify-content:center;max-width:1100px;margin:0 auto}.ffy-seen img{height:22px;width:auto;max-width:104px;object-fit:contain;filter:brightness(0) invert(1);opacity:.95}@media(max-width:600px){.ffy-seen div{gap:12px 22px}.ffy-seen img{height:17px}}</style>
-<section class="ffy-seen" aria-label="As seen in"><p>As seen in</p><div><img src="https://feelfullyyou.com/media/672266601f25a7590d252591.png" alt="Forbes" loading="lazy" decoding="async"><img src="https://feelfullyyou.com/media/6722666046dc7a0bb395dcb1.png" alt="The Times" loading="lazy" decoding="async"><img src="https://feelfullyyou.com/media/672266637253cd083c119486.png" alt="The Telegraph" loading="lazy" decoding="async"><img src="https://feelfullyyou.com/media/672266609ccb72239f428c53.png" alt="Newsweek" loading="lazy" decoding="async"><img src="https://feelfullyyou.com/media/672266600ab7e4e765e90e7f.png" alt="NBC" loading="lazy" decoding="async"><img src="https://feelfullyyou.com/media/67226660306434f9c2828ee5.png" alt="ABC" loading="lazy" decoding="async"><img src="https://feelfullyyou.com/media/67226660e141300c3c4236e2.png" alt="Mindvalley" loading="lazy" decoding="async"><img src="https://feelfullyyou.com/media/672266609ccb72e4c5428c52.png" alt="Marie Claire" loading="lazy" decoding="async"><img src="https://feelfullyyou.com/media/6722666030643409dd828ee6.png" alt="ITV" loading="lazy" decoding="async"></div></section>
-
 
 <main class="ix">
 
-<!-- 30 Oct 2026, Juliette: "I dont think it should have that many". Reels row parked: just the blue one (neck kiss) at the top, then the free taste with Ferne. Restore from git 59ba62b if wanted. -->
-<div class="tp-lb" id="tplb"><button type="button" aria-label="Close">&times;</button><video id="tplbv" controls playsinline></video></div>
-<script>
-(function(){var lb=document.getElementById('tplb'),v=document.getElementById('tplbv'),hv=document.getElementById('tpv');
-document.querySelectorAll('.tp-reel').forEach(function(b){b.addEventListener('click',function(){if(hv)hv.pause();v.src=b.getAttribute('data-src');v.muted=false;lb.classList.add('on');v.play();});});
-function close(){v.pause();v.removeAttribute('src');v.load();lb.classList.remove('on');}
-lb.querySelector('button').addEventListener('click',close);lb.addEventListener('click',function(e){if(e.target===lb)close();});
-document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});})();
-</script>
-
-
-<!-- 6 Nov 2026: moved above the free taster so they feel the situation before trying one -->
-<!-- LIFE (trimmed 30 Oct 2026, Juliette: "do all what you said") -->
 <section class="sec">
-  <div class="tight center">
-    <p class="kick">Life got in the way</p>
-    <h2>You're still in love. <em>You're just out of practice.</em></h2>
-    <p>Nobody decided to stop touching. It just slipped. This is one way back in: three minutes a day, and some of them will make you laugh.</p>
-    <!-- 5 Nov 2026: the research's biggest finding, in their words ("just a cuddle may seem like you're trying to initiate...") -->
-    <p>Somewhere along the way, a cuddle started to feel like a question. So one of you stopped reaching, and the other stopped asking.</p>
-    <p>In a lot of couples she ends up leading everything, and he learns to wait for her cue. These Touch Points hand him the lead back, and she gets to do the thing she never gets to do: just receive.</p>
-    <p class="bigline" style="margin-top:14px">Every touch in here is just a touch. <em>It isn&rsquo;t asking for anything more.</em></p>
+  <div class="duo">
+    <div class="story">
+      <h2>Somewhere along the way you went from lovers to flatmates, <em>and neither of you decided it.</em></h2>
+      <p>Dinner&rsquo;s done. The plates are in the sink, and the two of you end up on the sofa, him at one end, you at the other, both scrolling, the telly on for company...</p>
+      <p>At some point his hand lands on your leg. It&rsquo;s sweet. It&rsquo;s also a question, and you both know it. Is this going somewhere? Do I have the energy for that right now? So you shift a little, or say &ldquo;not tonight, love&rdquo;, kindly, and he takes his hand back, and you both go back to your phones as if nothing happened.</p>
+      <p class="bigline">Nothing did happen. <em>That&rsquo;s the bit that hurts.</em></p>
+      <p>These days most of what you say to each other is about the bills, the school forms and whose turn it is to empty the dishwasher. You run the house together really well. You&rsquo;ve just forgotten how to be with each other... <span class="gold">You miss him, and he&rsquo;s sitting right there.</span></p>
+    </div>
+    <figure class="pic"><img src="media/couples/couple-face-to-face.jpg" alt="Juliette and Alex standing in their living room, facing each other, not touching" loading="lazy"></figure>
   </div>
 </section>
 
-<!-- 17 Nov 2026, Juliette approved: North Star Promise outline A, "old way vs new way". -->
-<section class="sec tp-blue" id="old-way">
-  <div class="tight center">
-    <p class="kick">Why date night didn&rsquo;t fix it</p>
-    <h2>Skip the date night, the lingerie and the spice-it-up advice.</h2>
-    <p>All of it starts where you used to be. A big night asks a lot of two people who can&rsquo;t share a cuddle without wondering what it means.</p>
-    <p>The way back starts smaller. One Touch Point a day, three minutes, on the couch. He leads, she receives.</p>
-    <p class="bigline" style="margin-top:14px">Do your first one today. <em>No sitter, no shopping, no big talk first.</em></p>
+<section class="sec black">
+  <div class="duo flip">
+    <div class="story">
+      <h2>When every Touch might lead to sex, your body braces, <em>and a braced body can&rsquo;t feel much at all.</em></h2>
+      <p>I watch this in the couples I work with all the time. Every hug might be the start of something, so your body gets ready to say yes or no before you&rsquo;ve even felt his hand. It braces.</p>
+      <p>A braced body can&rsquo;t take sensation in. So Touch starts to feel flat, or like one more job on the list. So you avoid it, and it gets rarer, and the distance on that sofa gets a little wider every month.</p>
+      <p>If sex has gone off the table, look at the little moments first. They&rsquo;re the ones that quietly disappeared, and they&rsquo;re the ones that bring it back.</p>
+      <p class="bigline">Nobody is doing anything wrong. <em>It&rsquo;s a pattern, and a pattern is something you can change.</em></p>
+    </div>
+    <figure class="pic"><img src="media/couples/couple-hand-hovering.jpg" alt="Alex's hand about to land on Juliette's shoulder, her eyes closed" loading="lazy"></figure>
   </div>
 </section>
 
-<!-- 2 Dec 2026, Juliette: the Try-it-first Fruit section is removed here. People now do the free Fruit on the strawberry page before they reach this page, and this page was very long. Restore from git history (before this commit) if wanted. -->
-
-<style>
-.tp-taste-vid video{display:block;width:100%;height:auto;border-radius:14px;background:#070707;box-shadow:0 8px 26px rgba(7,7,7,.12)}
-.tp-taste .fig.tp-taste-vid{max-width:460px}
-.tp-ready{margin:22px 0 18px;padding:16px 18px;border:1.5px solid rgba(168,133,56,.45);border-radius:14px;background:rgba(168,133,56,.06)}
-.tp-ready-h,.tp-listen-h{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-deep,#A88538);margin:0 0 10px;font-weight:600}
-.tp-ready label{display:flex;gap:10px;align-items:flex-start;margin:8px 0;cursor:pointer;line-height:1.5}
-.tp-ready input{margin-top:5px;width:18px;height:18px;accent-color:#A88538;flex:none}
-.tp-speed{display:flex;align-items:center;gap:8px;margin-top:10px;flex-wrap:wrap}
-.tp-speed span{font-size:13px;color:#6b6358;margin-right:2px}
-.tp-speed button{min-height:40px;min-width:56px;padding:0 12px;border-radius:999px;border:1.5px solid rgba(168,133,56,.55);background:transparent;color:#070707;font:600 14px var(--body,inherit);cursor:pointer}
-.tp-speed button.on{background:#A88538;border-color:#A88538;color:#fff}
-.tp-quote{margin:26px 0 0;padding:16px 18px;border-left:3px solid #A88538;background:rgba(168,133,56,.07);border-radius:0 10px 10px 0;max-width:520px}
-.tp-quote blockquote{margin:0;font-size:16px;line-height:1.55;font-style:italic;color:#070707}
-.tp-quote figcaption{margin-top:8px;font-size:13px;color:#6b6358}
-.tp-get{list-style:none;padding:0;margin:14px auto 0;max-width:560px;text-align:left}
-.tp-get li{position:relative;padding:8px 0 8px 30px;border-bottom:1px solid rgba(7,7,7,.08);line-height:1.5}
-.tp-get li::before{content:"";position:absolute;left:4px;top:15px;width:10px;height:10px;border-radius:50%;background:#A88538}
-.tp-for{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:18px}
-.tp-for-h{font-weight:700;margin:0 0 8px}
-.tp-for ul{margin:0;padding:0;list-style:none}
-.tp-for li{position:relative;margin:0 0 16px;padding-left:46px;line-height:1.55;min-height:34px}
-.tp-for li::before{position:absolute;left:0;top:-2px;font-size:30px;line-height:1}
-.tp-for ul.yes li::before{content:"\2705"}
-.tp-for ul.no li::before{content:"\274C"}
-@media(max-width:700px){.tp-for{grid-template-columns:1fr}}
-/* 5 Nov 2026 (Edward page audit): no ways off this page except buying. Logo, support email and terms stay. */
-.topbar nav,.topbar .ham,.mobile-nav{display:none!important}
-footer a[aria-label]{display:none!important}
-.tp-after{margin-top:18px}
-.tp-after p{margin:0 0 10px}
-.tp-wall2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;max-width:820px;margin:40px auto 0;align-items:start}
-.tp-wall2 img{width:100%;display:block;border-radius:14px;box-shadow:0 8px 26px rgba(7,7,7,.12);background:#070707}
-@media(max-width:700px){.tp-wall2{grid-template-columns:1fr;max-width:440px}}
-</style>
-<script>
-(function(){var a=document.getElementById('tpFruit');if(!a)return;var r=1;document.querySelectorAll('.tp-speed button').forEach(function(b){b.addEventListener('click',function(){r=parseFloat(b.getAttribute('data-r'));a.playbackRate=r;a.defaultPlaybackRate=r;document.querySelectorAll('.tp-speed button').forEach(function(x){x.classList.toggle('on',x===b);});});});a.addEventListener('loadedmetadata',function(){a.playbackRate=r;});a.addEventListener('play',function(){try{if(navigator.audioSession)navigator.audioSession.type='playback';}catch(e){}var h=document.getElementById('tpv');if(h&&!h.muted)h.pause();});})();
-</script>
-
-<!-- 30 Oct 2026: numbers strip removed (page trim) -->
-
-<!-- HOW IT WORKS (trimmed 30 Oct 2026) -->
-<section class="sec tp-blue">
-  <div class="tight center">
-    <p class="kick">What you get</p>
-    <ul class="tp-get">
-      <li>31 days. One Touch Point a day, a few minutes each.</li>
-      <li>My voice on most days, talking you both through it.</li>
-      <li>It lives on your phone. Day one opens the minute you join.</li>
-      <li>Miss a day, it waits for you.</li>
-      <li>Little messages to send your partner, when you want to invite them in.</li>
-      <li>None of it is sexual. Some of it will make you laugh.</li>
+<section class="sec">
+  <div class="duo">
+    <div class="story">
+      <h2>You want to want him again, <em>the way you did when one look across the room was enough.</em></h2>
+      <p>Remember the beginning? Kissing in the hallway with your coats still on. His hand finding your thigh under the table at dinner. Counting the hours until you&rsquo;d see him, and lying awake at 2am, talking, telling him things you&rsquo;d never told anyone, and feeling completely seen...</p>
+      <p class="bigline">That&rsquo;s still in there. <em>It&rsquo;s been buried under the school forms.</em></p>
+    </div>
+    <figure class="pic"><img src="media/couples/couple-kiss-on-shoulder.jpg" alt="Juliette and Alex holding each other in their kitchen" loading="lazy"></figure>
+  </div>
+  <div style="max-width:1120px;margin:34px auto 0">
+    <p style="font-weight:700;font-size:1.1rem">You want to:</p>
+    <ul class="wants">
+      <li>curl into him on that sofa without either of you wondering where it&rsquo;s going</li>
+      <li>be the one who gets looked after for once, so you can stop running everything and simply receive</li>
+      <li>talk again, properly, the way you do when you&rsquo;re lying close and nobody&rsquo;s in a hurry</li>
+      <li>laugh together again, the silly, can&rsquo;t-catch-your-breath kind</li>
+      <li>make memories again, instead of only running the house together</li>
+      <li>feel that flutter when he walks through the door, the one you used to get</li>
+      <li>have sex where you&rsquo;re completely there, wanting him, losing all track of time</li>
+      <li>feel chosen on an ordinary Tuesday, with no babysitter, no hotel and no new lingerie</li>
+      <li class="wide">have your friends look at the two of you and ask, <strong>&ldquo;What happened between you two?&rdquo;</strong></li>
     </ul>
-    <p class="bigline" style="margin-top:14px">Does the sexy stuff come back too? <em>Yes.</em></p>
   </div>
 </section>
 
-<!-- TESTIMONIALS -->
-<section class="sec">
-  <div class="in">
-    <div class="center"><p class="kick">What happens when touch comes back</p><h2>Their words, not mine.</h2></div>
-    <!-- 5 Nov 2026, Juliette: swap to the two touch-between-partners messages (was attention / receiving / pleasure, all 1:1 work) -->
-    <div class="tp-wall2">
-      <!-- 5 Nov 2026: a current client doing 31 Touch Points with her husband (Juliette confirmed real), replaces the cards message -->
-      <img src="media/tp-testimonial-touchpoint.jpg" alt="Client message: these days we look forward to looking up our new touch point. It took a minute for him to come around, but we're connecting in a new way" loading="lazy">
-      <img src="media/tp-testimonial-touch.jpg" alt="Client message: her husband slows down when she asks, and they are exploring more daily touch" loading="lazy">
-    </div>
-    <div class="center" style="margin-top:36px"><a href="https://buy.stripe.com/7sYeVceOvgtydq5av30co2o" class="btn">Buy now · £27</a></div>
-  </div>
-</section>
-
-<!-- WHO IT'S FOR (5 Nov 2026, Edward page audit) -->
-<section class="sec">
-  <div class="tight">
-    <div class="center"><p class="kick">Who it's for</p></div>
-    <div class="tp-for">
-      <div>
-        <p class="tp-for-h">For you if</p>
-        <ul class="yes">
-          <li>You still love each other, and somewhere along the way you stopped reaching.</li>
-          <li>One of you is keener than the other. That&rsquo;s most couples. It took one husband a minute to come around too.</li>
-          <li>You&rsquo;re the one who keeps reaching and keeps getting a polite no. This gives you a way in that isn&rsquo;t a question.</li>
-          <li>You want something small you can start today, with no big conversation first.</li>
-        </ul>
-      </div>
-      <div>
-        <p class="tp-for-h">Not for you if</p>
-        <ul class="no">
-          <li>Your relationship is in crisis. If trust between you has gone, a Touch Point a day won&rsquo;t hold that on its own.</li>
-          <li>You&rsquo;re looking for a sex course. These are the Touch Points that come before it, so sex becomes available again.</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ME (5 Nov 2026, Juliette: "doesn't look as good as the other pages, make it more dynamic, add a photo". Split + photo restored from before the 30 Oct trim, on light blue) -->
 <section class="sec tp-blue">
-  <div class="in split rev">
-    <div>
-      <p class="kick">Who I am</p>
-      <h2>I'm Juliette, <em>touch and intimacy expert.</em></h2>
-      <p>For 27 years I've worked with bodies and emotions, helping people get back in touch with themselves. For the last fifteen, that's been women and couples finding their way back to each other.</p>
-      <!-- 17 Nov 2026, Juliette: more personal. Her words: four children, raucous laugh, the block, Sunday Touch Date. Ex-husband never named. -->
-      <p>I&rsquo;m a mum of four young adults I&rsquo;m fiercely proud of. I live in England with my fianc&eacute;, Alex (yes, the man in the videos, with the long classical guitar nails on one hand). I have a big, raucous laugh, and you&rsquo;ll hear it in the app.</p>
-      <p>I&rsquo;ve also been the one who pulled away. For years I went hot and cold with my ex-husband and couldn&rsquo;t tell you why. My body was holding something my mind had blocked.</p>
-      <p>These days, Sunday morning is our Touch Date: 45 to 90 minutes of touch, planned and uninterrupted.</p>
-      <p class="tp-press">As seen on ITV, and in Forbes, The Times, Marie Claire, the Telegraph and Newsweek</p>
+  <div class="duo flip">
+    <div class="story">
+      <h2>It&rsquo;s the little Touch Points you share every day <em>that bring back the fun, the intimacy and the sex.</em></h2>
+      <p>Meet 31 Touch Points. Each day, one short Touch Point: a few minutes, clothes on, with me talking you both through most of them. <span class="gold">Your partner leads. You receive.</span></p>
+      <p>None of them are sex. They&rsquo;re the touches that come first, the ones that teach your body it&rsquo;s safe, so it stops bracing and starts feeling again. When your body can feel, the closeness comes back on its own, and so does the want, that ache to have his hands on you.</p>
+      <p style="margin-top:18px;font-weight:700">By the end of the month:</p>
+      <ul class="ticks">
+        <li>your partner knows how to Touch you so you actually feel it</li>
+        <li>you know how to let it in, without having to give anything back</li>
+        <li>you&rsquo;ve got a handful of Touch Points you both love, to keep going after day 31</li>
+        <li>a missed day doesn&rsquo;t mean you&rsquo;ve failed, you just pick up where you left off</li>
+      </ul>
+      <a href="https://buy.stripe.com/7sYeVceOvgtydq5av30co2o" class="btn pulse" style="margin-top:26px">I want to feel like lovers again</a>
     </div>
-    <div class="ph"><figure class="fig" style="max-width:240px;margin-left:auto;margin-right:auto"><img src="media/6a26a7defc95b24549c0479e.jpg" alt="Juliette Karaman, hands crossed over her chest, smiling against a brick wall" loading="lazy"><figcaption class="tag"><small>Juliette Karaman</small>Touch and Intimacy Expert</figcaption></figure></div>
+    <figure class="pic"><img src="media/couples/couple-hand-on-jaw.jpg" alt="Alex's hand on Juliette's jaw, her eyes closed, receiving" loading="lazy"></figure>
   </div>
 </section>
 
-<!-- FAQ -->
-<section class="sec tp-faq">
-  <div class="tight">
-    <p class="kick">Questions</p>
-    <details><summary>We're too busy for this.</summary><p>They start short, about three minutes. Miss a day and it waits for you, so there's nothing to fall behind on.</p></details>
-    <details><summary>What if we buy it and never do it?</summary><p>Most of us have a course or two sitting there unopened. Here's what I see: the couples who actually do the month are closer than ever, and yes, the physical intimacy comes back too. These days won't do themselves though &#128521; Put it in the diary. Same time every day. I'm domming you here now.</p></details>
-    <details><summary>What if my partner isn't keen?</summary><p>Send them this. It&rsquo;s one of mine, copy it as it is:</p><blockquote id="tpInvite" style="margin:12px 0;padding:14px 16px;border-left:3px solid var(--gold-deep,#A88538);border-radius:0;background:rgba(168,133,56,.08);font-style:italic">Hi love, I found us something. A month of little touch moments, a few minutes a day. Would you try one with me? No pressure, just a chance to feel closer.</blockquote><button type="button" id="tpInviteCopy" class="btn" style="margin:0 0 14px">Copy the message</button><p>Then try the free one together, <a href="#taste" style="text-decoration:underline">The Fruit</a>. One strawberry, three minutes. Inside the month there are more messages like this, for every mood.</p><script>(function(){var b=document.getElementById("tpInviteCopy");if(!b)return;b.addEventListener("click",function(){var t=document.getElementById("tpInvite").innerText;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent="Copied. Now send it";},function(){b.textContent="Press and hold the message to copy";});});})();</script></details>
-    <details><summary>Is this inside Scrumptious Confessions?</summary><p>Yes. Members of <a href="/scrumptious-confessions-membership" style="text-decoration:underline">Scrumptious Confessions</a>, my membership, get it as one of their monthly programmes. 7 days free, then £111 a month.</p></details>
-    <details><summary>Is there a money-back guarantee?</summary><p>Yes, with one condition: you actually try it. These days won&rsquo;t do themselves. Do at least 21 of the 31 days in the app, filling each one in, and if it still does nothing for you, email me at <a href="mailto:support@feelfullyyou.com" style="text-decoration:underline">support@feelfullyyou.com</a> any time between day 31 and day 60 after you bought it. I&rsquo;ll check which days you did and refund your £27. I only ever see which days you did, never what you wrote. Full wording in the <a href="/terms#31-touch-points-guarantee" style="text-decoration:underline">terms</a>.</p></details>
-    <details><summary>Is any of it sexual?</summary><p>No. Every one fits inside an ordinary day. Fair warning, though: when the small touches come back, the bigger ones tend to follow. With the couples I work with, the bedroom often warms up on its own, and nobody had to push for it.</p></details>
-    
-    
-  </div>
-</section>
-
-<!-- CLOSE -->
-<section class="sec tp-blue">
+<section class="sec dark">
   <div class="tight center">
-    <p>Same sofa, same peck by the kettle.</p>
-    <p class="bigline" style="margin-top:10px"><em>Or thirty-one days from now, laughing in the hallway.</em></p>
-    <p class="tp-price" style="margin:26px 0 6px">£27</p>
-    <a href="https://buy.stripe.com/7sYeVceOvgtydq5av30co2o" class="btn" style="margin-top:14px">Buy now · £27</a>
-    <!-- 9 Nov 2026: Juliette's "do the work" guarantee. 21 of 31 days, claim day 31 to day 60. -->
-    <p style="margin:26px auto 8px;display:inline-block;padding:6px 16px;border:1.5px solid var(--gold-deep,#A88538);border-radius:999px;font-size:.8rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-deep,#A88538)">Money-back guarantee</p>
-    <p class="tp-small" style="margin-top:8px;max-width:46ch;margin-left:auto;margin-right:auto"><strong>My guarantee has one condition: you actually try it.</strong> Do at least 21 of the 31 days, filled in, and if it still does nothing for you, email me between day 31 and day 60 and I&rsquo;ll refund you.</p>
+    <p class="kick">Inside the app</p>
+    <h2>Every day there&rsquo;s something new to try, <em>so neither of you has to work out what to do.</em></h2>
+  </div>
+  <div class="phones">
+    <figure class="phone"><img src="media/tp-app-month.jpg" alt="The 31 Touch Points month screen, with the days listed and a dot for each day done" loading="lazy"><small>Your month</small></figure>
+    <figure class="phone hero-ph"><video id="t31v" src="media/tp-app-walkthrough.mp4" poster="media/tp-app-walkthrough-poster.jpg" muted loop playsinline autoplay preload="metadata" aria-label="A walk through the 31 Touch Points app, in Juliette's voice"></video><button type="button" class="snd" id="t31s">&#128266; Tap for sound</button><small>A look inside, in my voice</small></figure>
+    <figure class="phone"><img src="media/tp-app-day1.jpg" alt="Day 1, The Menu, with Juliette's voice player" loading="lazy"><small>Press play</small></figure>
+  </div>
+  <div class="cards3">
+    <div class="card"><strong>Every day, something new that makes you feel wanted.</strong><p>31 Touch Points, one a day, from three minutes, clothes on. You never have to come up with an idea, or wonder if you&rsquo;re doing it right.</p></div>
+    <div class="card"><strong>You both get to stop thinking and just feel.</strong><p>Most days I&rsquo;m the one talking you both through it, so nobody has to read instructions out loud in the middle of the moment. Press play, and you&rsquo;re in it.</p></div>
+    <div class="card"><strong>Inviting him in stops being awkward.</strong><p>Little messages ready to send your partner, for every mood, so the invite never turns into a big talk.</p></div>
+    <div class="card"><strong>Busy weeks don&rsquo;t undo it.</strong><p>Miss a day and it waits for you, with nothing to catch up on.</p></div>
+    <div class="card"><strong>You can start today, free.</strong><p>The Fruit: one strawberry, three minutes. A free extra, on top of the 31.</p></div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="tight center"><h2>Couples doing 31 Touch Points look forward to it, <em>and say they&rsquo;re connecting in a new way.</em></h2></div>
+  <div class="wall">
+    <figure><img src="media/tp-testimonial-touchpoint.jpg" alt="These days we look forward to looking up what our new touch point is for today. It took a minute for him to come around and want to do these, but I'm so happy we did. We're connecting in a new way." loading="lazy"><figcaption>A client, doing 31 Touch Points with her husband</figcaption></figure>
+    <figure><img src="media/tp-testimonial-touch.jpg" alt="The Touch Exercises Juliette had me do opened up so much for me and my husband. Not only is he slowing down when I ask him, he's learned how to stay connected when he used to feel I was criticising him. We are exploring more daily touch and our intimacy has definitely improved because of that!" loading="lazy"><figcaption>A client</figcaption></figure>
+  </div>
+  <div class="book"><p class="lab">From my book, Where Did the Touch Go?</p><p>Claire and Jason (names changed). Claire has a really high-earning job. She managed everything, and Jason had stopped leading. They used to have one long night every six weeks or so. One small Touch Point a day for thirty days brought them much closer, and showed Jason what to do each day, far more than those long nights ever had.</p></div>
+</section>
+
+<section class="sec black band">
+  <div class="tight">
+    <h2>Two minutes at the front door <em>is enough to start.</em></h2>
+    <p style="font-size:1.1rem;line-height:1.7">Most of the 31 take about three minutes. Some are just his hand on the small of your back in the kitchen, or &ldquo;Hey, do you have a minute?&rdquo; before he goes out. You don&rsquo;t need a holiday or a free evening to choose each other again.</p>
+  </div>
+</section>
+
+<section class="sec tp-blue">
+  <div class="offer">
+    <h2 style="text-align:center">Here&rsquo;s everything you get <em>inside 31 Touch Points.</em></h2>
+    <ul class="ticks">
+      <li>31 Touch Points, one a day, from three minutes</li>
+      <li>I talk you both through most days, so there&rsquo;s nothing to read off the screen while you&rsquo;re trying to feel something</li>
+      <li>messages to send your partner when you want to invite them in</li>
+      <li>The Fruit, free, on top of the 31</li>
+      <li>day one opens the minute you join, so you can start today</li>
+      <li>a refund if it does nothing: do 21 of the 31 days, then email me between day 31 and day 60</li>
+    </ul>
+    <p class="price">&pound;27<small>One payment</small></p>
+    <div class="center"><a href="https://buy.stripe.com/7sYeVceOvgtydq5av30co2o" class="btn pulse">I want to feel like lovers again</a></div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="duo flip">
+    <div class="story">
+      <h2>I&rsquo;m Juliette Karaman, <em>Touch and Intimacy Expert.</em></h2>
+      <p>For fifteen years I&rsquo;ve worked with couples and trauma. My method, The Touch Reset, starts where touch is hardest: a body that&rsquo;s busy keeping watch can&rsquo;t receive it. So it makes the body safe first, then lets the feeling in. I wrote the book on it, <em>Where Did the Touch Go?</em>, and I&rsquo;ve been seen on ITV, in Forbes, The Times, Marie Claire, The Telegraph and Newsweek.</p>
+    </div>
+    <figure class="pic" style="max-width:340px;margin:0 auto"><img src="media/6a26a7defc95b24549c0479e.jpg" alt="Juliette Karaman, hands crossed over her chest, smiling against a brick wall" loading="lazy"><figcaption>Juliette Karaman &middot; Touch and Intimacy Expert</figcaption></figure>
+  </div>
+</section>
+
+<section class="sec tp-blue faq">
+  <div class="tight">
+    <h2>&ldquo;We&rsquo;re too busy&rdquo;, &ldquo;he won&rsquo;t be into it&rdquo;, <em>and the other things you might be thinking right now.</em></h2>
+    <details><summary>&ldquo;We&rsquo;re too busy.&rdquo;</summary><p>They start at about three minutes. Miss a day and it waits for you.</p></details>
+    <details><summary>&ldquo;My partner isn&rsquo;t keen.&rdquo;</summary><p>That&rsquo;s most couples. Send him this: &ldquo;Hi love, I found us something. A few minutes a day of little Touch moments. Would you try one with me? No pressure, just a chance to feel closer.&rdquo; Then do The Fruit together first, one strawberry, three minutes.</p></details>
+    <details><summary>&ldquo;Is any of it sexual?&rdquo;</summary><p>None of the Touch Points are sex. They&rsquo;re the small touches that come first, and they&rsquo;re what make the sex that follows feel sensational.</p></details>
+    <details><summary>&ldquo;What if we buy it and never do it?&rdquo;</summary><p>My guarantee has one condition: you actually try it. Do at least 21 of the 31 days in the app, and if it still does nothing for you, email me between day 31 and day 60 and I&rsquo;ll refund your &pound;27. Full wording in the <a href="/terms#31-touch-points-guarantee" style="text-decoration:underline">terms</a>.</p></details>
+  </div>
+</section>
+
+<section class="sec dark">
+  <div class="duo">
+    <div class="story">
+      <h2>Same sofa, same evening, <em>and this time you end up in each other&rsquo;s arms.</em></h2>
+      <p>You&rsquo;ll probably end up on that sofa again, phones out, at opposite ends. You can keep waiting for the closeness to come back on its own...</p>
+      <p>Or you can open 31 Touch Points, press play, and let him lead you somewhere warmer.</p>
+      <p class="bigline">A few weeks from now, you&rsquo;re laughing in the kitchen, and someone looks at the two of you and asks, <em>&ldquo;What happened between you two?&rdquo;</em></p>
+      <a href="https://buy.stripe.com/7sYeVceOvgtydq5av30co2o" class="btn pulse" style="margin-top:12px">I want to feel like lovers again &middot; &pound;27</a>
+    </div>
+    <figure class="pic"><img src="media/couples/juli34-kitchen-hug.jpg" alt="Juliette and Alex hugging in the kitchen, her head on his shoulder" loading="lazy"></figure>
   </div>
 </section>
 
 </main>
+</div>
+<script>
+(function(){var v=document.getElementById('t31v'),b=document.getElementById('t31s');if(!v||!b)return;
+function on(){v.muted=false;v.currentTime=0;v.loop=false;v.controls=true;v.play();b.style.display='none';}
+b.addEventListener('click',on);v.addEventListener('click',function(){if(v.muted)on();});})();
+</script>
+
+
 
 <script>
 (function(){var v=document.getElementById('tpv'),b=document.getElementById('tpsound');if(!v||!b)return;
@@ -880,7 +910,7 @@ b.addEventListener('click',on);v.addEventListener('click',function(){if(v.muted)
 </script>
 <div class="sticky" id="sticky">
   <span><b>31 Touch Points</b> &middot; &pound;27</span>
-  <a href="https://buy.stripe.com/7sYeVceOvgtydq5av30co2o">Buy now</a>
+  <a href="https://buy.stripe.com/7sYeVceOvgtydq5av30co2o">I want in</a>
 </div>
 <script>
 (function(){var s=document.getElementById('sticky');if(!s)return;window.addEventListener('scroll',function(){s.classList.toggle('show',window.scrollY>700)},{passive:true});})();
