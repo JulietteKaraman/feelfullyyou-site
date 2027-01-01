@@ -1296,7 +1296,11 @@ exports.handler = async function(event) {
     // card-engine webhook uses for a normal 31 Days Closer sale. card-engine
     // never sees this sale (it does not list the 31 Touch Points link), so no
     // double welcome.
-    if (paymentLink === 'plink_1ULQ4yCCw18geY15H3JjWZcy' && (session?.amount_subtotal || 0) >= 2700 + 1700) {
+    // 1 Jan 2027, Juliette: 31 Touch Points buyers get the cards for £10 (was £17).
+    // Match the exact totals so a future, different cross-sell can't grant the cards:
+    // £27 + £10 = 3700 (new buyer price) or £27 + £17 = 4400 (old price, still honoured).
+    const subtotal31 = session?.amount_subtotal || 0;
+    if (paymentLink === 'plink_1ULQ4yCCw18geY15H3JjWZcy' && (subtotal31 === 2700 + 1000 || subtotal31 === 2700 + 1700)) {
       try {
         console.log(`31 Days Closer bump on 31 Touch Points: tagging ${email}`);
         await addToKit(email, firstName, 23849459, 2903192, apiSecret, phone);
