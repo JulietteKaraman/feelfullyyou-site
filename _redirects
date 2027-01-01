@@ -5,6 +5,16 @@
 # Root only: the printed deck QR (shop.feelfullyyou.com/cards-1) still goes to the cards via the next line.
 https://shop.feelfullyyou.com/  https://feelfullyyou.com/  301!
 https://shop.feelfullyyou.com/*  https://feelfullyyou.com/my-cards/  301!
+# 1 Jan 2027, Juliette: "When She Goes Quiet" is now "Quiet Isn't Yes", which lives in the app (own sign-up and emails).
+/when-she-goes-quiet              https://app.feelfullyyou.com/practice/quiet-isnt-yes?src=site  301!
+/when-she-goes-quiet.html         https://app.feelfullyyou.com/practice/quiet-isnt-yes?src=site  301!
+/thankyou-when-she-goes-quiet       https://app.feelfullyyou.com/practice/quiet-isnt-yes?src=site  301!
+/thankyou-when-she-goes-quiet.html  https://app.feelfullyyou.com/practice/quiet-isnt-yes?src=site  301!
+# 1 Jan 2027, Juliette: Holiday Survival Kit gift retired, goes to the free resources page.
+/gift-holiday-survival-kit       https://feelfullyyou.com/free-resources  301!
+/gift-holiday-survival-kit.html  https://feelfullyyou.com/free-resources  301!
+/gift-holiday-thankyou           https://feelfullyyou.com/free-resources  301!
+/gift-holiday-thankyou.html      https://feelfullyyou.com/free-resources  301!
 # 1 Jan 2027, Juliette: Touch Base Experience binned. Her private no-sign-up link = the app free Touch Base with ?from=gift.
 /touch-base-experience       https://app.feelfullyyou.com/practice/touch-base?from=gift  301!
 /touch-base-experience.html  https://app.feelfullyyou.com/practice/touch-base?from=gift  301!
