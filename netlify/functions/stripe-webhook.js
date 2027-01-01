@@ -361,8 +361,9 @@ const PAYMENT_LINK_PRODUCTS = {
   // THE STEER £7 (2 Dec 2026, Juliette: "can you do that for me in stripe?"). Own payment link
   // buy.stripe.com/5kQfZg6hZdhmfyd8mV0co2H. The product is the open app page
   // (app.feelfullyyou.com/practice/the-steer), so delivery is the welcome email with the link.
-  // Cross-sell on this link: 31 Touch Points £27, handled below by amount_subtotal.
-  // Not yet a cross-sell on the Trace link; if added, match the new totals exactly like 31TP.
+  // Earlier cross-sell on this link: 31 Touch Points £27, handled below by amount_subtotal.
+  // Cross-sell on this link from 1 Jan 2027: The Trace £17 (£7 + £17 = 2400, matched exactly below).
+  // The old 31 Touch Points cross-sell (3400) is still honoured for earlier checkouts.
   'plink_1UiBX7CCw18geY15GzLdF24O': {
     tagId: 26747733,      // "The Steer buyer"
     sequenceId: 2995837,  // "The Steer buyers: welcome"
@@ -1360,6 +1361,23 @@ exports.handler = async function(event) {
         await addToKit(email, firstName, 20794225, 2817543, apiSecret, phone, [2912029]);
       } catch (err) {
         console.error('31 Touch Points cross-sell tagging failed:', err);
+      }
+    }
+
+    // The Trace £17 cross-sell on The Steer link (1 Jan 2027, Juliette: the Steer checkout
+    // now offers The Trace instead of 31 Touch Points). £7 + £17 = 2400 list price means the
+    // box was ticked. Exact match only, so the old £7 + £27 = 3400 (31 Touch Points) test
+    // above keeps working and a different future cross-sell can't grant The Trace. The Trace
+    // has no app deck: a normal Trace sale is the Kit tag and welcome sequence only
+    // (PAYMENT_LINK_PRODUCTS, plink_1Udy8MCCw18geY155vpQ03Qe), so this gives exactly that.
+    const steerTraceBump = paymentLink === 'plink_1UiBX7CCw18geY15GzLdF24O' && subtotal === 700 + 1700;
+    if (steerTraceBump) {
+      try {
+        const traceProduct = PAYMENT_LINK_PRODUCTS['plink_1Udy8MCCw18geY155vpQ03Qe'];
+        console.log(`The Trace cross-sell on The Steer: tagging ${email}`);
+        await addToKit(email, firstName, traceProduct.tagId, traceProduct.sequenceId, apiSecret, phone, traceProduct.extraSequenceIds);
+      } catch (err) {
+        console.error('The Trace cross-sell on The Steer tagging failed:', err);
       }
     }
 
